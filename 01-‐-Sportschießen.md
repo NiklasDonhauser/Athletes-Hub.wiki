@@ -1,0 +1,56 @@
+# Kurze Einführung in das Sportschießen
+
+**Da sich unsere Web-App _Athletes Hub_ an Sportschütz:innen richtet, möchten wir zu Beginn eine kurze Einführung in das Sportschießen geben, um die Grundlagen der App zu klären.**
+
+
+***
+Das Sportschießen ist eine Präzisionssportart und ist einer der beliebtesten Sportarten in Deutschland. Der Deutsche Schützenbund e.V. (DSB) zählt mit seinen 1,3 Millionen Mitgliedern zu den Mitgliedersstärksten Sportverbänden in Deutschland (statista, 2022). Der DSB unterteilt das Schießen in acht Hauptdisziplinen:
+* Flinte
+* Gewehr
+* Pistole
+* Armbrust
+* Laufende Scheibe
+* Target Sprint / Sommerbiathlon
+* Vorderlader
+* Blasrohr
+
+Im Rahmen unserer Web-App werden wir uns zunächst mit den olympischen Disziplinen Luftgewehr und Luftpistole beschäftigen.
+
+***
+## Luftgewehr und Luftpistole
+
+Im Sportschießen geht es generell darum, die Mitte einer Scheibe aus einer bestimmten Distanz zu treffen. Im Luftgewehr- und Luftpistolenschießen beträgt diese Distanz zehn Meter. Die Scheiben der beiden Disziplinen sind je in sogenannte _Ringe_ unterteilt, die unterschiedlich viele Punkte zum Gesamtergebnis addieren. Die Punktanzahl wird auf Grund der Ringunterteilung auch als _Ringe_ benannt. Es können zwischen null und zehn Ringe pro Schuss erzielt werden. Dabei zählt immer der vom Schuss durchbrochene Ring, der die höchste Punktzahl gibt. Ein Schuss in die Mitte ergibt zehn Ringe (Abbildung), der Schuss in Abbildung 2 ergibt 7 Ringe (Abbildung!).
+
+In der Luftgewehr-Disziplin wird weiterhin das Ergebnis auf sogenannte Zehntelringe unterteilt, d.h. am Beispiel der Zehn: Ein Schuss, der den innersten Ring gerade so unterbricht, ergibt eine 10,0. Ein Schuss der genau die Mitte der Scheibe getroffn hat, ergibt eine 10,9. (Abbildung!)
+
+Die Scheiben in der Disziplin Luftpistole sind etwas größer als die Luftgewehr-Scheiben, da die Luftpistole mit einer Hand gehalten wird und auf Grund des kürzeren Laufes eine ungenauere Schussleistung als das Luftgewehr besitzt. (Abbildung LG + LP Scheibe)
+
+| Disziplin | Durchmesser äußerster Ring | Durchmesser innerster Ring |
+| --- | --- | --- |
+| Luftgewehr | 45,5 mm | 0,5 mm |
+| Luftpistole | 155,5 mm | 11,5 mm | 
+
+Beide Sportgeräte sind pneumatische Waffen, welche das Geschoss mit maximal 7,5 Joule durch den Lauf treiben. Das Luftgewehr darf maximal 5,5 kg, die Luftpistole maximal 1,5 kg wiegen (siehe Sportordnung). Das Geschoss ist ein Diabolo aus Blei (Abbildung) mit einem Kaliber von 4,5 mm (Sportordnung). 
+
+Bei den Disziplinen wird je in eine Damen und in eine Herren-Klasse unteschieden.
+
+***
+## Ablauf eines Wettkampfes
+
+Ein Wettkampf ist in drei Phasen unterteilt:
+
+* Standbelegung:
+In dieser Phase dürfen die Schütz:innen den ihnen zugewiesenen Schießstand belegen, also ihr Sportgerät und weiteres Equipment (Munition, Trinkflasche, Meterstab, etc.) auszupacken. Diese Phase dauert zehn Minuten. 
+
+*  Probeschießen:
+Die Schütz:innen haben hier 15 Minuten Zeit sich auf die Schießstand-Umgebung zu gewöhnen. In dieser Phase dürfen beliebg viele Schüsse abgegeben werden. Diese werden nicht zum Gesamtergebnis gezählt.
+
+* Wettkampf:
+In dieser Phase geben die Sportschütz:innen eine gewisse Anzahl von Schüssen ab, die zum Gesamtergebnis zusammengezählt werden. Diese müssen in der disziplinspezifischen Zeitangabe abgegeben werden. Nach Ablauf der Zeit oder Abgabe der vorgebenen Schussanzahl gilt der Wettkampf als beendet. Folgend eine Übersicht der abzugebenden Schüsse der jeweiligen Disziplinen:
+
+| Disziplin | Schussanzahl | Zeit | 
+| --- | --- | --- |
+| Luftgewehr & Luftpistole (international) | 60 | 75 Minuten |
+| Luftgewehr & Luftpistole (Bundesliga) | 40 | 50 Minuten |
+
+Bei nationalen Meisterschaften und internationalen Wettbewerben folgt auf die Qualifikation ein Finale der besten acht Schütz:innen.
