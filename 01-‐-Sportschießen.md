@@ -54,3 +54,18 @@ In dieser Phase geben die Sportschütz:innen eine gewisse Anzahl von Schüssen a
 | Luftgewehr & Luftpistole (Bundesliga) | 40 | 50 Minuten |
 
 Bei nationalen Meisterschaften und internationalen Wettbewerben folgt auf die Qualifikation ein Finale der besten acht Schütz:innen.
+
+***
+## Training
+Im Training versuchen Sportschütz:innen den individuellen Handlungsablauf (Rituale, Zielaufnahme, etc.) zu finden und zu festigen, damit sie in Stresssituationen, wie ein wichtiger Wettkampf, diesen sicher abrufen können. Neben diesen schießtechnischen Training, wird auch oft _Schießspiele_ durchgeführt.
+
+### Trainingsspiele
+**Mensch Ärgere Dich Nicht:**
+Genau wie beim Brettspiel ist das Ziel die eigenen Spielsteine in das "Haus" zu bekommen. Die Regeln können sich nach Disziplin und Leistung leicht abändern. Beim mittleren bis hohen Luftgewehr-Niveau wird z.B. eine 10,5 oder besser gebraucht, um den Spielstein auf das Brett zu bringen. Pro Zug darf ein Schuss abgegeben werden, wobei für das vorankommen der Spielfigur die Nachkommastelle der 10 gilt. D.h.: Bei einer 9,5 darf die Figur nicht weitergeschoben werden. Bei einer 10,5 darf die Figur fünf Felder weiter, bei einer 10,4 vier Felder weiter Wird eine 10,9 erzielt, darf die Figur um neun Felder weiterziehen und der/die Schütz:in erneut einen Schuss abgeben. Die 10,9 ist also äquivalent zur gewürfelten sechs.
+Bei der Luftpistole werden oft Ereignisfelder eingebaut, wie z.B. 5 Liegestütze, mit der nicht-dominanten Hand schießen, etc.
+
+**Tennis:**
+
+**Mario Kart:**
+
+**Poker, Pyramidenschießen, Uno, ...**
