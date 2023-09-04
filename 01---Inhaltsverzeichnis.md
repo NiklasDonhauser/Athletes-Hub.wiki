@@ -21,3 +21,5 @@ Notiz: Reihenfolge kann/wird noch geändert
 11. [Use Cases](11---Use-Cases)
 12. [Entity Relationship Diagram](12---Entity-Relationship-Diagram)
 13. [MIT GSL](13---MIT-GSL)
+14. [Abbildungsverzeichnis](14---Abbildungsverzeichnis)
+15. [Literaturverzeichnis](15---Literaturverzeichnis)

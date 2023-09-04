@@ -1,1 +1,441 @@
 # Meeting Protokolle
+
+<hr>
+
+## Meeting I - Pitch Idee Präsentation & Definition “Athletes Hub”
+
+|                              |                                     |
+| ---------------------------- | ----------------------------------- |
+| Datum                        | 04.07.2023                          |
+| Dauer                        | 17:00 - 23:00	-> 6 h               |
+| Meeting-Leitung              | Sabrina Hößl                        |
+| Schriftführer*in             | Niklas Donhauser                    |
+| Teilnehmende                 | Christoph Wührl, Benedikt Strasser  |
+
+<hr>
+
+### Topic 1: Definition der Idee “Athletes Hub” 
+- Ausbau der Grundidee von Sabrina Hößl 
+- Besprechen von verschiedenen Features, Ideen etc für die App/Webanwendung
+- Einführung in den Schießsport für die restlichen Gruppenmitglieder 
+- Klären verschiedener Fragen zur Idee und der Sportart
+
+<hr>
+
+### Topic 2: Diskussion zum Beachhead Market und dem Total Addressable market 
+- Besprechen von verschiedenen Kundentypen (Junge Schützen, (Semi-) Profis, Vereine) 
+- Festlegung/ Eingrenzung auf unseren Beachhead Market 
+- Besprechen verschiedener Bezahlmodelle, Freemium, Monatsabo, Festpreis, Bezahlen für Features wie Statistiken
+
+-> Keine Festlegung, potenzielle Kunden, nach Favoriten fragen
+
+<hr>
+
+### Topic 3: Erstellen der Präsentation
+- Aufarbeitung der zuvor genannten Informationen in Stichpunkte
+- Erstellen der Folien für Einführung, Problem, Lösung, Markt und Zukunft (Ausbau des Produkts und des Marktes)
+- Besprechen des Foliendesigns und Planung des Vortrags 
+
+<hr>
+
+## Meeting II - Interviews und Personas 
+
+|                              |                                     |
+| ---------------------------- | ----------------------------------- |
+| Datum                        | 06.07.2023                          |
+| Dauer                        | 16:00 - 17:30	-> 1 h 30 min        |
+| Meeting-Leitung              | Benedikt Strasser                   |
+| Schriftführer*in             | Christoph Wührl                     |
+| Teilnehmende                 | Niklas Donhauser, Sabrina Hößl      |
+
+<hr>
+
+### Topic 1: Planung der Interviews auf der Bayerischen Meisterschaft 
+- Anzahl der Interviews
+- Welche Fragen sind relevant 
+- Erstellen der Einwilligungserklärung (siehe Google Forms)
+
+<hr>
+
+### Topic 2: Welche Customer soll unser Produkt haben?
+- Profis, Semi-Profis, Anfänger
+
+<hr>
+
+## Meeting III - Personas & Quantified Value Proposition
+
+|                              |                                     |
+| ---------------------------- | ----------------------------------- |
+| Datum                        | 09.07.2023                          |
+| Dauer                        | 16:00 - 18:00	-> 2 h               |
+| Meeting-Leitung              | Sabrina Hößl                   |
+| Schriftführer*in             | Niklas Donhauser                     |
+| Teilnehmende                 | Benedikt Strasser, Christoph Wührl      |
+
+<hr>
+
+### Topic 1: Personas 
+- Festlegung der Hauptzielgruppe Semi-Profi
+- Ausfüllen des Templates für Personas 
+- Besprechen der einzelnen Punkte Demographie, Psychographie, Technologie, Pain Points, Proxy Products, Typischer Tag und Prioritäten 
+
+<hr>
+
+### Topic 2: Quantified Value Proposition
+- Erstellen der Quantified Value Proposition
+- Festlegung des Hauptproblems 
+- Definition des “Ist Zustand” und des “Soll Zustand” 
+
+<hr>
+
+## Meeting IV - Interviews
+
+|                              |                                     |
+| ---------------------------- | ----------------------------------- |
+| Datum                        | 10.07.2023                          |
+| Dauer                        | 17:00 - 18:30	-> 1h 30 min               |
+| Meeting-Leitung              | Niklas Donhauser                   |
+| Schriftführer*in             | Benedikt Strasser                     |
+| Teilnehmende                 |      |
+
+<hr>
+
+### Topic 1: Interview 
+- Hinzufügen der Fragen für Demographie, Psychographie, Proxy Products
+- Interview Leitfaden ist in einem [Google Forms](https://docs.google.com/forms/d/1D_FNRa-O-VioSb1ZOd8IUBX_IBerHTdhq6v90I25i48/edit?usp=drive_web) gespeichert  
+- Spätere Prüfung durch Sabrina Hößl und Christoph Wührl für fachliche Richtigkeit und überarbeitung der Fragen 
+
+<hr>
+
+## Meeting V - Interview
+
+|                              |                                     |
+| ---------------------------- | ----------------------------------- |
+| Datum                        | 11.07.2023                          |
+| Dauer                        | 19:00 - 23:00	-> 4 h               |
+| Meeting-Leitung              | Sabrina Hößl                   |
+| Schriftführer*in             | Christoph Wührl                     |
+| Teilnehmende                 |      |
+
+<hr>
+
+## Topic 1: Interview 
+- Auswertung der Fragebögen, Ausfüllen der MIT-Tabelle für je eine interviewten Person
+- Erstellung einer High-Level-Specification (Brochure, Sketch)
+- Erneutes Interview mit vier Personen über Features der App und allgemeine Nachfragen zum Produkt auf Grund der High-Level-Specification
+
+<hr>
+
+## Meeting VI - Überarbeitung Personas
+
+|                              |                                     |
+| ---------------------------- | ----------------------------------- |
+| Datum                        | 12.07.2023                          |
+| Dauer                        | 20:00 - 22:00	-> 2h               |
+| Meeting-Leitung              | Christoph Wührl                   |
+| Schriftführer*in             | Sabrina Hößl                     |
+| Teilnehmende                 |      |
+
+<hr>
+
+### Topic 1: Überarbeitung Personas
+- Weitere Befragung der Teilnehmer
+- Verfeinern der Personas mit dem neuen Wissen
+
+<hr>
+
+### Meeting VI - DMU
+
+|                              |                                     |
+| ---------------------------- | ----------------------------------- |
+| Datum                        | 14.07.2023                          |
+| Dauer                        | 15:00 - 17:00	-> 2h              |
+| Meeting-Leitung              | Niklas Donhauser                   |
+| Schriftführer*in             | Benedikt Strasser                    |
+| Teilnehmende                 |      |
+
+<hr>
+
+### Topic 1: DMU
+- Persona End User (Cindy Schmid), Champion (Caroal Coach)
+- Ausfüllen der DMU (Decision Making Unit) Tabelle 
+
+<hr>
+
+### Topic 2: Peloton
+- Werbung für eher junge Erwachsene (Lifestyle-Leute), Sport überall nicht nur zuhause, Werbung für App
+
+<hr>
+
+## Meeting VIII - Finale Präsentation
+
+|                              |                                     |
+| ---------------------------- | ----------------------------------- |
+| Datum                        | 27.07.2023                          |
+| Dauer                        | 20:00 - 23:00	-> 3h              |
+| Meeting-Leitung              | Christoph Wührl                   |
+| Schriftführer*in             | Niklas Donhauser                    |
+| Teilnehmende                 | Sabrina Hößl     |
+
+<hr>
+
+### Topic 1: Präsentation
+- Arbeit an der Abschlusspräsentation
+- Analyse der Präsentationsanforderungen
+- Vorbereiten der Folien
+- Recherche über Mitbewerber
+- Erstellen eines Mockups
+- Ergebnis: erster Entwurf der Präsentationsfolien
+
+<hr>
+
+### Topic 2: Umfrage - Farbe
+- Verschiedene Farben für Athletes Hub
+- Fragebogen an Schützen, welche Farbe sie am meisten mit Schießsport assoziieren
+- Ergebnis: Rot
+
+<hr>
+
+## Meeting IX - Finale Präsentation
+
+|                              |                                     |
+| ---------------------------- | ----------------------------------- |
+| Datum                        | 27.07.2023                          |
+| Dauer                        | 18:00 - 1:00	-> 7h              |
+| Meeting-Leitung              | Sabrina Hößl                   |
+| Schriftführer*in             | Niklas Donhauser                    |
+| Teilnehmende                 | Christoph Wührl, Benedikt Strasser     |
+
+<hr>
+
+## Meeting X - Planung
+
+|                              |                                     |
+| ---------------------------- | ----------------------------------- |
+| Datum                        | 09.08.2023                          |
+| Dauer                        | 14:00 - 16:30	-> 2h 30min              |
+| Meeting-Leitung              | Benedikt Strasser                   |
+| Schriftführer*in             | Sabrina Hößl                    |
+| Teilnehmende                 | Niklas Donhauser, Christoph Wührl     |
+
+<hr>
+
+### Topic 1: Aktueller Stand
+Vorgestellt von Benni:
+- Firestore Database 
+- E-Mails verknüpfen
+- Login + Konto Erstellen Implementiert
+- Spiele 
+- Technologie: Typescript, React Router, React (Hooks (Logik)) , Firebase (Hooks mit Library), Tailwind (CSS), DaisyUI (CSS)
+- CICD in Github (durch Actions) 
+
+<hr>
+
+### Topic 2: ToDo
+- Spiele mit Dropdown ändern
+- Eventuell Notifications
+- Connection Lost eventuell beheben
+- Eventueller Linter (CICD) 
+- Sabrina: Einleitung Sportschießen (im Wiki) 
+- Competition (Eintragen der Serien) - Coming Soon (wenn API Key -> Money Reward)
+    - Disziplin
+    - Startzeit und Endzeit wichtig, da es eine Max Zeit gibt
+    - Serien (10 Schuss) anstatt Schüsse
+- Training
+    - Für einen Selbst, Disziplin
+    - Kategorie könnte Sinn machen
+    - Disziplin (Luftgewehr / Pistole)
+    - Schüsse Anzahl
+    - Beginn und Dauer / Endzeit (Fragen der Nutzenden)
+- Profil (Name, Email) eventuell Verein, NUR Luftgewehr / Pistole
+- Statistiken 
+    - Disziplin
+    - Uhrzeit
+    - Ort
+    - Bemerkungsfeld
+
+<hr>
+
+### Topic 3: Ablauf Competition
+- Fun and Play
+- Anpassbar (Anzahl der Serien) 
+- Teilnehmer Egal
+- Veranstalter drückt Knopf: Alle Teilnehmer haben jetzt eine bestimmte Zeit zum schießen 
+- Wenn Zeit um, 5 min um nachtragen 
+- Live Leaderboard oder danach (Frage an Nutzer) 
+
+<hr>
+
+### Topic 4: Nutzer Invite
+- Momentan: Dropdown ändern
+- Möglichkeit 1: Link schicken
+- Möglichkeit 2: QR Code
+
+### Topic 5: Ablauf Training
+- Ähnlich wie Competition
+- ohne Zeit und Datum
+- Bemerkungen
+
+### Topic 6: Games (Challenges)
+- Sabrina Nutzerfrage: Was wollt ihr?! (Mensch Ärger dich nicht)
+- Einladen wie Competition (QR und Link)
+
+### Topic 7: Statistik
+- Graphen (mit Library)
+- Competitions und Training
+- Anzahl Schüsse in X Wochen
+- Resultate (Gesamtpunkte/ Seriendurchschnitt) der letzten Competitions/Training (Lineplot)
+- Filter: Gewehrtyp, Training oder Competition, Zeitraum
+- Anzahl an Teilnahmen
+
+### Topic 8: Sonstiges
+- Modi: Competition (Wettkampf), Training, Spiele / Schießspiel (Mensch Ärgere dich nicht)
+- Serien (10 Schüsse), Schüsse auf zehntel (10,9 - 10,0)
+- **Wiki Sprache (Deutsch)**
+- Learn React Ohne Typescript, Tailwind (CSS), DaisyUI (CSS)
+
+<hr>
+
+### Bennis Todos:
+- Competitions
+    - Simples Punkteschießen, parallel, begrenzte Schuss (anpassbar normal 40).
+    - Disziplin angeben. (Man kann nur teilnehmen, wenn man einen Eintrag zur Disziplin hat)
+    - Punkte anderer sind einsehbar? (oder nicht, weil sie später eingetragen werden)
+    - Es werden Serien (Summe 10 Schuss), statt einzelner Schüsse eingetragen. (realitätsnäher)
+    - Maximalzeit (~10-15min)
+    - Zeit wird von Veranstalter über Button gestartet (mit Countdown)
+    - Wenn Zeit abgelaufen Meldung, dass nicht mehr geschossen werden darf anzeigen und 5 Minuten geben, damit man noch eintragen kann
+    - Sobald alle eingetragen haben, oder Zeit und Extrazeit abgelaufen sind, ist Competition vorbei
+    - Teilnehmer können über QR Code oder Link teilnehmen    
+- Training
+    - Funktioniert wie Competition, nur alleine
+    - Beginn Datum und Zeit
+    - Dauer oder End Datum und Zeit??? (Wenn Zeit negativ, dann 24h drauf rechnen)
+    - Eigene Bemerkungen
+- Challenge/Games
+    - In Games umbenennen
+    - Ein Spiel implementieren (noch erfragen, welches)
+    - Teilnehmer treten wie bei Competitions bei (QR Code und Link)
+- Statistiken
+    - Library zur Darstellung/Filtern/Asuwerten suchen
+    - Statistiken für Competitions und Trainings
+    - Metriken: Anzahl Schüsse, Gesamtpunkte, Seriendurchschnitt
+    - Filter: Disziplin (LG, Pistole), Competition/Training, Zeitraum (letzte Woche, von-bis Datum)
+    - Lineplot
+- Nutzerprofil ergänzen
+    - Vereine jeweils mit Disziplin (erstmal nur Pistole und Luftgewehr)
+    - Name
+
+<hr>
+
+## Meeting XI - Weiteres Vorgehen
+
+|                              |                                     |
+| ---------------------------- | ----------------------------------- |
+| Datum                        | 29.08.2023                          |
+| Dauer                        | 10:00 - 11:00	-> 1h              |
+| Meeting-Leitung              | Benedikt Strasser                   |
+| Schriftführer*in             | Sabrina Hößl                    |
+| Teilnehmende                 | Niklas Donhauser, Christoph Wührl     |
+
+<hr>
+
+### Topic 1: Aktueller Stand
+- Jetzt mit Statistiken
+- Neue Spiele (Vogelschießen)
+- Sidebar
+- Profil bearbeiten
+
+<hr>
+
+### Topic 2: Terminfindung 
+- Meeting Mi (29.08.2023 - 12:00 c.t)
+
+<hr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Projekt Meeting I - Thema Präsentation & Rücksprache
+
+|                              |                                     |
+| ---------------------------- | ----------------------------------- |
+| Datum                        | 11.07.2023                          |
+| Dauer                        | 12:15 - 13:00	->  45 min              |
+| Meeting-Leitung              | Sabrina Hößl & Jakob Fehle             |
+| Schriftführer*in             | Christoph Wührl                    |
+| Teilnehmende                 | Benedikt Strasser, Niklas Donhauser     |
+
+<hr>
+
+### Topic 1: Präsentation 
+- Präsentation der Projektidee von GSL
+
+<hr>
+
+### Rückfragen: 
+- Projektumfang (Fertige App, Klick Prototyp, App mit Grundlegenden Funktionen)
+- Wann muss das Projekt abgegeben werden
+- Welche Dokumente, Dinge, Code wird erwartet
+- Muss es eine Dokumentation geben (Overleaf Template -> wenn ja wie viele Seiten)
+- Sprache für Dokumente 
+
+### Ergebnis:
+- Prototypische Ausarbeitung (mehr als Klick-Prototyp, aber nur auf Basic Funktionen konzentrieren)
+- Log, Wiki, GitHub-Pages (bisher noch keine konkreten Angaben für die Abgabe)
+
+<hr>
+
+## Projekt Meeting II - Rücksprache
+
+|                              |                                     |
+| ---------------------------- | ----------------------------------- |
+| Datum                        | 30.08.2023                          |
+| Dauer                        | 12:00 - 12:15	->  15 min              |
+| Meeting-Leitung              | Benedikt Strasser & Jakob Fehle         |
+| Schriftführer*in             | Christoph Wührl                    |
+| Teilnehmende                 | Sabrina Hößl , Niklas Donhauser     |
+
+<hr>
+
+### Topic 1: Stand der Dinge
+- Vorstellung was bisher passiert ist.
+
+<hr>
+
+### Rückfragen: 
+- Präsentation halten ja nein? (siehe Grips)
+- Was wir gemacht haben
+- Was wir noch machen wollen
+- Was sind die Anforderungen an uns?
+- Kleine Studie zum test des Prototypen
+- Was soll in der Präsi drinnen sein und wann ist die Präsi
+- Nochmals Interviews oder Prototyp testen?
+
+
+### Ergebnis:
+- Kleine Präsentation für nächste Woche
+- Abgabe?: Mitte Oktober
+- Abschlusspräsentation (eventuell Oktober) 
+- **Ausarbeitung:** Arbeitsschwerpunkte, Wie zusammengearbeitet, Welche Tools, - Wie haben wir alles gemacht
+
+<hr>
