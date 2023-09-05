@@ -21,13 +21,13 @@ Im Rahmen unserer Web-App werden wir uns zunächst mit den olympischen Disziplin
 
 Im Sportschießen geht es generell darum, die Mitte einer Scheibe aus einer bestimmten Distanz zu treffen. Im Luftgewehr- und Luftpistolenschießen beträgt diese Distanz zehn Meter. Die Scheiben der beiden Disziplinen sind je in sogenannte _Ringe_ unterteilt, die unterschiedlich viele Punkte zum Gesamtergebnis addieren. Die Punktanzahl wird auf Grund der Ringunterteilung auch als _Ringe_ benannt. Es können zwischen null und zehn Ringe pro Schuss erzielt werden. Dabei zählt immer der vom Schuss durchbrochene Ring, der die höchste Punktzahl gibt. Ein Schuss in die Mitte ergibt zehn Ringe (Abbildung), der Schuss in Abbildung 2 ergibt 7 Ringe (siehe Abbildung 1).
 
-![](https://drive.google.com/file/d/1Y4cKUj1jOYcTsd10xVWdCwxNuhTGdwuX/view?usp=drive_link)
+![](https://drive.google.com/uc?export=view&id=1Y4cKUj1jOYcTsd10xVWdCwxNuhTGdwuX)
 
 In der Luftgewehr-Disziplin wird weiterhin das Ergebnis auf sogenannte Zehntelringe unterteilt, d.h. am Beispiel der Zehn: Ein Schuss, der den innersten Ring gerade so unterbricht, ergibt eine 10,0. Ein Schuss der genau die Mitte der Scheibe getroffn hat, ergibt eine 10,9.
 
 Die Scheiben in der Disziplin Luftpistole sind etwas größer als die Luftgewehr-Scheiben (siehe Abbildung 2), da die Luftpistole mit einer Hand gehalten wird und auf Grund des kürzeren Laufes eine ungenauere Schussleistung als das Luftgewehr besitzt.
 
-![](https://drive.google.com/file/d/1TL7EmYXYqvoH-uecFY_Bq_7XyZiE_-Lv/view?usp=drive_link)
+![](https://drive.google.com/uc?export=view&id=1TL7EmYXYqvoH-uecFY_Bq_7XyZiE_-Lv)
 
 | Disziplin | Durchmesser äußerster Ring | Durchmesser innerster Ring |
 | --- | --- | --- |
@@ -36,7 +36,7 @@ Die Scheiben in der Disziplin Luftpistole sind etwas größer als die Luftgewehr
 
 Beide Sportgeräte sind pneumatische Waffen, welche das Geschoss mit maximal 7,5 Joule durch den Lauf treiben. Das Luftgewehr darf maximal 5,5 kg, die Luftpistole maximal 1,5 kg wiegen (siehe Sportordnung). Das Geschoss ist ein Diabolo aus Blei (siehe Abbildung 3) mit einem Kaliber von 4,5 mm (Sportordnung). 
 
-![](https://drive.google.com/file/d/16dLHtVG68kcXa2x9VURnVEzcB_4VBC00/view?usp=drive_link)
+![](https://drive.google.com/uc?export=view&id=16dLHtVG68kcXa2x9VURnVEzcB_4VBC00)
 
 Bei den Disziplinen wird je in eine Damen und in eine Herren-Klasse unteschieden.
 
