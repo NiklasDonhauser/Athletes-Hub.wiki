@@ -71,6 +71,20 @@ Genau wie beim Brettspiel ist das Ziel die eigenen Spielsteine in das "Haus" zu 
 Bei der Luftpistole werden oft Ereignisfelder eingebaut, wie z.B. 5 Liegestütze, mit der nicht-dominanten Hand schießen, etc.
 
 **Tennis:**
+Schütz:in A schießt einen Schuss, Schütz:in B muss mindestens den gleichen Wert schießen um das einen Punktverlust zu vermeiden. Beispiel: A schießt eine 10,0. B eine 10,5. A wieder eine 10,0. Somit geht der Punkt an Schütz:in B. 
+Dieses Schießspiel kann auch an ein Teamspiel angepasst werden, solange beide Teams gleich groß sind. Hierbei würden die Schusswerte des gesamten Teams zusammengerechnet werden. 
+Allgemein gilt hier die Regel, dass der Schuss innerhalb von 50 Sekunden abgegeben werden muss.
+
+**Stufenschießen**
+Hier kommt es darauf an, möglichst viele Stufen in kürzester Zeit zu erfüllen. Man kann vor Beginn entscheiden, ob man eine Begrenzung durch Schussanzahl (bsp. insgesamt maximal 60 Schüsse) oder durch Zeit (bsp. maximale Spielzeit 30 Minuten) möchte. Die Stufen unterscheiden sich je nach Leistungsstärke, da aber jeder ca. für sich selbst gleich schwierige Aufgaben hat, können verschiedene Leistungsgruppen miteinander trainieren. Die Stufe wird so lange wiederholt, bis das Ziel erreicht ist, alternativ kann auch mit Leben gespielt werden. D.h. nach wiederholtem "Scheitern" verliert man ein Leben, darf aber die nächste Stufe beginnen.
+Beispiel Luftgewehr:
+| Stufe | Ziel Leistungsstufe 1 | Ziel Leistungsstufe 2 |
+| --- | --- | --- |
+| 1 | 3 Schüsse: 25 Ringe | 3 Schüsse: 29 Ringe |
+| 2 | 5 Schüsse: Alle Schüsse > 9,2 | 5 Schüsse: Alle Schüsse > 10.3 |
+| 3 | Schusswert > 10,2 | Schusswert > 10,7 | 
+| ... | ... | ... |
+| 15 | Schusswert = 10,6 | Schusswert = 10,9 |
 
 **Mario Kart:**
 
