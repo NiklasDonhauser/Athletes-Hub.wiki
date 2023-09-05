@@ -4,7 +4,7 @@
 
 
 ***
-Das Sportschießen ist eine Präzisionssportart und ist einer der beliebtesten Sportarten in Deutschland. Der Deutsche Schützenbund e.V. (DSB) zählt mit seinen 1,3 Millionen Mitgliedern zu den Mitgliedersstärksten Sportverbänden in Deutschland (statista, 2022). Der DSB unterteilt das Schießen in acht Hauptdisziplinen:
+Das Sportschießen ist eine Präzisionssportart und ist einer der beliebtesten Sportarten in Deutschland. Der Deutsche Schützenbund e.V. (DSB) zählt mit seinen 1,3 Millionen Mitgliedern zu den Mitgliedersstärksten Sportverbänden in Deutschland (Deutscher Olympischer Sportbund, 2022). Der DSB unterteilt das Schießen in acht Hauptdisziplinen:
 * Flinte
 * Gewehr
 * Pistole
@@ -19,7 +19,7 @@ Im Rahmen unserer Web-App werden wir uns zunächst mit den olympischen Disziplin
 ***
 ## Luftgewehr und Luftpistole
 
-Im Sportschießen geht es generell darum, die Mitte einer Scheibe aus einer bestimmten Distanz zu treffen. Im Luftgewehr- und Luftpistolenschießen beträgt diese Distanz zehn Meter. Die Scheiben der beiden Disziplinen sind je in sogenannte _Ringe_ unterteilt, die unterschiedlich viele Punkte zum Gesamtergebnis addieren. Die Punktanzahl wird auf Grund der Ringunterteilung auch als _Ringe_ benannt. Es können zwischen null und zehn Ringe pro Schuss erzielt werden. Dabei zählt immer der vom Schuss durchbrochene Ring, der die höchste Punktzahl gibt. Ein Schuss in die Mitte ergibt zehn Ringe (Abbildung), der Schuss in Abbildung 2 ergibt 7 Ringe (siehe Abbildung 1).
+Im Sportschießen geht es generell darum, die Mitte einer Scheibe aus einer bestimmten Distanz zu treffen. Im Luftgewehr- und Luftpistolenschießen beträgt diese Distanz zehn Meter. Die Scheiben der beiden Disziplinen sind je in sogenannte _Ringe_ unterteilt, die unterschiedlich viele Punkte zum Gesamtergebnis addieren. Die Punktanzahl wird auf Grund der Ringunterteilung auch als _Ringe_ benannt. Es können zwischen null und zehn Ringe pro Schuss erzielt werden. Dabei zählt immer der vom Schuss durchbrochene Ring, der die höchste Punktzahl gibt. Ein Schuss in die Mitte ergibt zehn Ringe (siehe Abbildung 1a), der Schuss in Abbildung 1b ergibt 7 Ringe.
 
 ![](https://drive.google.com/uc?export=view&id=1Y4cKUj1jOYcTsd10xVWdCwxNuhTGdwuX)
 
@@ -34,7 +34,7 @@ Die Scheiben in der Disziplin Luftpistole sind etwas größer als die Luftgewehr
 | Luftgewehr | 45,5 mm | 0,5 mm |
 | Luftpistole | 155,5 mm | 11,5 mm | 
 
-Beide Sportgeräte sind pneumatische Waffen, welche das Geschoss mit maximal 7,5 Joule durch den Lauf treiben. Das Luftgewehr darf maximal 5,5 kg, die Luftpistole maximal 1,5 kg wiegen (siehe Sportordnung). Das Geschoss ist ein Diabolo aus Blei (siehe Abbildung 3) mit einem Kaliber von 4,5 mm (Sportordnung). 
+Beide Sportgeräte sind pneumatische Waffen, welche das Geschoss mit maximal 7,5 Joule durch den Lauf treiben. Das Luftgewehr darf maximal 5,5 kg, die Luftpistole maximal 1,5 kg wiegen. Das Geschoss ist ein Diabolo aus Blei (siehe Abbildung 3) mit einem Kaliber von 4,5 mm (weitere Regelungen siehe Deutscher Schützenbund e.V., 2022 und ISSF, 2022). 
 
 ![](https://drive.google.com/uc?export=view&id=16dLHtVG68kcXa2x9VURnVEzcB_4VBC00)
 
@@ -75,3 +75,21 @@ Bei der Luftpistole werden oft Ereignisfelder eingebaut, wie z.B. 5 Liegestütze
 **Mario Kart:**
 
 **Poker, Pyramidenschießen, Uno, ...**
+
+
+***
+### Quellen
+Deutscher Olympischer Sportbund (2022). Bestandserhebung 2022. Retrieved from https://www.dosb.de/medienservice/statistiken.
+
+Deutscher Schützenbund e.V. (2022). Sportordnung des Deutschen Schützenbundes e.V
+
+ISSF (2022). 10m AIR RIFLE an 10m AIR PISTOL. Individual events. Retrieved from https://www.issf-sports.org/theissf/rules_and_regulations/ristol_rules.ashx
+
+Statista (2023).
+
+**Abbildungen**
+Abbildung 1a, 1b und 2: ISSF 10 meter air rifle (n.d.) In Wikipedia. Retrieved from https://en.wikipedia.org/w/index.php?title=ISSF_10_meter_air_rifle&oldid=1150799968.
+
+Abbildung 2b: ISSF 10 meter air pistol (n.d.) In Wikipedia. Retrieved from https://en.wikipedia.org/w/index.php?title=ISSF_10_meter_air_pistol&oldid=1085958421.
+
+Abbildung 3: Diabolo (Projektil) (n.d.). In Wikipedia. Retrieved from https://de.wikipedia.org/w/index.php?title=Diabolo_(Projektil)&oldid=220629048.
