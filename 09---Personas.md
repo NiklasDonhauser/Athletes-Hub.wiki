@@ -2,14 +2,13 @@
 
 ## Cindy Schmidt
 ![](https://drive.google.com/uc?export=view&id=1pLeKx3R_7u6RRGkdkMfVLF2qT6HeUWBH)
-**Alter:** 20 years
-**Beruf:** Studentin (Psychologie)
-**Wohnort:** Luckenpaint, Regensburg
 
-**Rolle:** Zweites Jahr im Bayernkader
-**Bestrebungen:** Teilnahme an einem Luftgewehr-Finale, Erreichen eines höheren Kaderstatus
-**Hobbies:** Training (Schießen), Freunde treffen
-**Treffpunkte:** Schützenhaus, Trainingscamp/Lehrgänge, Universität
+20 Jahre | Studentin (Psychologie) | Luckenpaint, Regensburg
+
+- **Rolle:** Zweites Jahr im Bayernkader
+- **Bestrebungen:** Teilnahme an einem Luftgewehr-Finale, Erreichen eines höheren Kaderstatus
+- **Hobbies:** Training (Schießen), Freunde treffen
+- **Treffpunkte:** Schützenhaus, Trainingscamp/Lehrgänge, Universität
 
 **Möchte:**
 1. effizienter trainieren
@@ -22,6 +21,7 @@
 2. Trainingsbuch (Stift und Papier)
 
 **Typischer Tag:**
+
 Nach ihren Kursen an der Universität Regensburg fährt sie nach München (ca. 1 Stunde Fahrt) um effizient mit anderen Athlet:innen mit ihrem Leistungsniveau zu trainieren. Ein typisches Training dauert ca. 2 Stunden, die Analyse und Dokumentation des Trainings ca. eine halbe Stunde. Manchmal werden Schießspiele durchgeführt um das Training spaßiger zu gestalten oder einen witzigen Trainingsabschluss zu finden. Sie postet ihre Ergebnisse und ihren Fortschritt regelmäßig auf ihren Social-Media-Plattformen.
 
 **Watering Holes:**
