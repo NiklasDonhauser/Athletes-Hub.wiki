@@ -168,7 +168,7 @@
 
 <hr>
 
-## Meeting IX (28.07.2023) - Finale Präsentation
+## Meeting IX (28.07.2023) - Finale Präsentation II
 
 |                              |                                     |
 | ---------------------------- | ----------------------------------- |
@@ -186,7 +186,7 @@
 
 <hr>
 
-## Meeting X (01.08.2023) - Finale Präsentation II
+## Meeting X (01.08.2023) - Finale Präsentation III
 
 |                              |                                     |
 | ---------------------------- | ----------------------------------- |
