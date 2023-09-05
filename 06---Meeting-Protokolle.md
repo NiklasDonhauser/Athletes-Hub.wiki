@@ -2,7 +2,7 @@
 
 <hr>
 
-## Meeting I - Pitch Idee Präsentation & Definition “Athletes Hub”
+## Meeting I (04.07.2023) - Pitch Idee Präsentation & Definition “Athletes Hub”
 
 |                              |                                     |
 | ---------------------------- | ----------------------------------- |
@@ -12,15 +12,11 @@
 | Schriftführer*in             | Niklas Donhauser                    |
 | Teilnehmende                 | Christoph Wührl, Benedikt Strasser  |
 
-<hr>
-
 ### Topic 1: Definition der Idee “Athletes Hub” 
 - Ausbau der Grundidee von Sabrina Hößl 
 - Besprechen von verschiedenen Features, Ideen etc für die App/Webanwendung
 - Einführung in den Schießsport für die restlichen Gruppenmitglieder 
 - Klären verschiedener Fragen zur Idee und der Sportart
-
-<hr>
 
 ### Topic 2: Diskussion zum Beachhead Market und dem Total Addressable market 
 - Besprechen von verschiedenen Kundentypen (Junge Schützen, (Semi-) Profis, Vereine) 
@@ -29,8 +25,6 @@
 
 -> Keine Festlegung, potenzielle Kunden, nach Favoriten fragen
 
-<hr>
-
 ### Topic 3: Erstellen der Präsentation
 - Aufarbeitung der zuvor genannten Informationen in Stichpunkte
 - Erstellen der Folien für Einführung, Problem, Lösung, Markt und Zukunft (Ausbau des Produkts und des Marktes)
@@ -38,7 +32,7 @@
 
 <hr>
 
-## Meeting II - Interviews und Personas 
+## Meeting II (06.07.2023) - Interviews und Personas 
 
 |                              |                                     |
 | ---------------------------- | ----------------------------------- |
@@ -48,21 +42,17 @@
 | Schriftführer*in             | Christoph Wührl                     |
 | Teilnehmende                 | Niklas Donhauser, Sabrina Hößl      |
 
-<hr>
-
 ### Topic 1: Planung der Interviews auf der Bayerischen Meisterschaft 
 - Anzahl der Interviews
 - Welche Fragen sind relevant 
 - Erstellen der Einwilligungserklärung (siehe Google Forms)
-
-<hr>
 
 ### Topic 2: Welche Customer soll unser Produkt haben?
 - Profis, Semi-Profis, Anfänger
 
 <hr>
 
-## Meeting III - Personas & Quantified Value Proposition
+## Meeting III (09.07.2023) - Personas & Quantified Value Proposition
 
 |                              |                                     |
 | ---------------------------- | ----------------------------------- |
@@ -72,14 +62,10 @@
 | Schriftführer*in             | Niklas Donhauser                     |
 | Teilnehmende                 | Benedikt Strasser, Christoph Wührl      |
 
-<hr>
-
 ### Topic 1: Personas 
 - Festlegung der Hauptzielgruppe Semi-Profi
 - Ausfüllen des Templates für Personas 
 - Besprechen der einzelnen Punkte Demographie, Psychographie, Technologie, Pain Points, Proxy Products, Typischer Tag und Prioritäten 
-
-<hr>
 
 ### Topic 2: Quantified Value Proposition
 - Erstellen der Quantified Value Proposition
@@ -88,7 +74,7 @@
 
 <hr>
 
-## Meeting IV - Interviews
+## Meeting IV (10.07.2023) - Interviews
 
 |                              |                                     |
 | ---------------------------- | ----------------------------------- |
@@ -98,8 +84,6 @@
 | Schriftführer*in             | Benedikt Strasser                     |
 | Teilnehmende                 |      |
 
-<hr>
-
 ### Topic 1: Interview 
 - Hinzufügen der Fragen für Demographie, Psychographie, Proxy Products
 - Interview Leitfaden ist in einem [Google Forms](https://docs.google.com/forms/d/1D_FNRa-O-VioSb1ZOd8IUBX_IBerHTdhq6v90I25i48/edit?usp=drive_web) gespeichert  
@@ -107,7 +91,7 @@
 
 <hr>
 
-## Meeting V - Interview
+## Meeting V (11.07.2023) - Interview
 
 |                              |                                     |
 | ---------------------------- | ----------------------------------- |
@@ -117,8 +101,6 @@
 | Schriftführer*in             | Christoph Wührl                     |
 | Teilnehmende                 |      |
 
-<hr>
-
 ## Topic 1: Interview 
 - Auswertung der Fragebögen, Ausfüllen der MIT-Tabelle für je eine interviewten Person
 - Erstellung einer High-Level-Specification (Brochure, Sketch)
@@ -126,7 +108,7 @@
 
 <hr>
 
-## Meeting VI - Überarbeitung Personas
+## Meeting VI (12.07.2023) - Überarbeitung Personas
 
 |                              |                                     |
 | ---------------------------- | ----------------------------------- |
@@ -136,15 +118,13 @@
 | Schriftführer*in             | Sabrina Hößl                     |
 | Teilnehmende                 |      |
 
-<hr>
-
 ### Topic 1: Überarbeitung Personas
 - Weitere Befragung der Teilnehmer
 - Verfeinern der Personas mit dem neuen Wissen
 
 <hr>
 
-### Meeting VI - DMU
+### Meeting VII (14.07.2023) - DMU
 
 |                              |                                     |
 | ---------------------------- | ----------------------------------- |
@@ -154,20 +134,16 @@
 | Schriftführer*in             | Benedikt Strasser                    |
 | Teilnehmende                 |      |
 
-<hr>
-
 ### Topic 1: DMU
 - Persona End User (Cindy Schmid), Champion (Caroal Coach)
 - Ausfüllen der DMU (Decision Making Unit) Tabelle 
-
-<hr>
 
 ### Topic 2: Peloton
 - Werbung für eher junge Erwachsene (Lifestyle-Leute), Sport überall nicht nur zuhause, Werbung für App
 
 <hr>
 
-## Meeting VIII - Finale Präsentation
+## Meeting VIII (27.07.2023) - Finale Präsentation
 
 |                              |                                     |
 | ---------------------------- | ----------------------------------- |
@@ -177,8 +153,6 @@
 | Schriftführer*in             | Niklas Donhauser                    |
 | Teilnehmende                 | Sabrina Hößl     |
 
-<hr>
-
 ### Topic 1: Präsentation
 - Arbeit an der Abschlusspräsentation
 - Analyse der Präsentationsanforderungen
@@ -187,8 +161,6 @@
 - Erstellen eines Mockups
 - Ergebnis: erster Entwurf der Präsentationsfolien
 
-<hr>
-
 ### Topic 2: Umfrage - Farbe
 - Verschiedene Farben für Athletes Hub
 - Fragebogen an Schützen, welche Farbe sie am meisten mit Schießsport assoziieren
@@ -196,19 +168,45 @@
 
 <hr>
 
-## Meeting IX - Finale Präsentation
+## Meeting IX (28.07.2023) - Finale Präsentation
 
 |                              |                                     |
 | ---------------------------- | ----------------------------------- |
-| Datum                        | 27.07.2023                          |
-| Dauer                        | 18:00 - 1:00	-> 7h              |
+| Datum                        | 28.07.2023                          |
+| Dauer                        | 15:00 - 18:00	-> 3h              |
 | Meeting-Leitung              | Sabrina Hößl                   |
 | Schriftführer*in             | Niklas Donhauser                    |
 | Teilnehmende                 | Christoph Wührl, Benedikt Strasser     |
 
+### Topic 1: Präsentation
+- Ausbau der Gliederung
+- Bearbeiten von verschiedenen Folien
+- Design Entscheidungen
+- Besprechen des Vortrages 
+
 <hr>
 
-## Meeting X - Planung
+## Meeting X (01.08.2023) - Finale Präsentation II
+
+|                              |                                     |
+| ---------------------------- | ----------------------------------- |
+| Datum                        | 01.08.2023                          |
+| Dauer                        | 18:00 - 1:00	-> 7h              |
+| Meeting-Leitung              | Christoph Wührl                  |
+| Schriftführer*in             | Benedikt Strasser                   |
+| Teilnehmende                 | Sabrina Hößl, Niklas Donhauser    |
+
+### Topic 1: Präsentation überarbeiten
+- Design verbessern
+- Einfügen von Bildern
+- Zuweisung der verschiedenen Sektionen an die Teammitglieder
+- Prüfen auf Richtigkeit der Folien
+- Planung des Vortrages
+- Erstellen des Appendix
+
+<hr>
+
+## Meeting XI (09.08.2023) - Planung
 
 |                              |                                     |
 | ---------------------------- | ----------------------------------- |
@@ -218,8 +216,6 @@
 | Schriftführer*in             | Sabrina Hößl                    |
 | Teilnehmende                 | Niklas Donhauser, Christoph Wührl     |
 
-<hr>
-
 ### Topic 1: Aktueller Stand
 Vorgestellt von Benni:
 - Firestore Database 
@@ -228,8 +224,6 @@ Vorgestellt von Benni:
 - Spiele 
 - Technologie: Typescript, React Router, React (Hooks (Logik)) , Firebase (Hooks mit Library), Tailwind (CSS), DaisyUI (CSS)
 - CICD in Github (durch Actions) 
-
-<hr>
 
 ### Topic 2: ToDo
 - Spiele mit Dropdown ändern
@@ -254,8 +248,6 @@ Vorgestellt von Benni:
     - Ort
     - Bemerkungsfeld
 
-<hr>
-
 ### Topic 3: Ablauf Competition
 - Fun and Play
 - Anpassbar (Anzahl der Serien) 
@@ -263,8 +255,6 @@ Vorgestellt von Benni:
 - Veranstalter drückt Knopf: Alle Teilnehmer haben jetzt eine bestimmte Zeit zum schießen 
 - Wenn Zeit um, 5 min um nachtragen 
 - Live Leaderboard oder danach (Frage an Nutzer) 
-
-<hr>
 
 ### Topic 4: Nutzer Invite
 - Momentan: Dropdown ändern
@@ -293,8 +283,6 @@ Vorgestellt von Benni:
 - Serien (10 Schüsse), Schüsse auf zehntel (10,9 - 10,0)
 - **Wiki Sprache (Deutsch)**
 - Learn React Ohne Typescript, Tailwind (CSS), DaisyUI (CSS)
-
-<hr>
 
 ### Bennis Todos:
 - Competitions
@@ -328,7 +316,7 @@ Vorgestellt von Benni:
 
 <hr>
 
-## Meeting XI - Weiteres Vorgehen
+## Meeting XII (29.08.2023) - Weiteres Vorgehen
 
 |                              |                                     |
 | ---------------------------- | ----------------------------------- |
@@ -338,15 +326,11 @@ Vorgestellt von Benni:
 | Schriftführer*in             | Sabrina Hößl                    |
 | Teilnehmende                 | Niklas Donhauser, Christoph Wührl     |
 
-<hr>
-
 ### Topic 1: Aktueller Stand
 - Jetzt mit Statistiken
 - Neue Spiele (Vogelschießen)
 - Sidebar
 - Profil bearbeiten
-
-<hr>
 
 ### Topic 2: Terminfindung 
 - Meeting Mi (29.08.2023 - 12:00 c.t)
@@ -375,7 +359,7 @@ Vorgestellt von Benni:
 
 
 
-## Projekt Meeting I - Thema Präsentation & Rücksprache
+## Projekt Meeting I (11.07.2023) - Thema Präsentation & Rücksprache
 
 |                              |                                     |
 | ---------------------------- | ----------------------------------- |
@@ -385,12 +369,8 @@ Vorgestellt von Benni:
 | Schriftführer*in             | Christoph Wührl                    |
 | Teilnehmende                 | Benedikt Strasser, Niklas Donhauser     |
 
-<hr>
-
 ### Topic 1: Präsentation 
 - Präsentation der Projektidee von GSL
-
-<hr>
 
 ### Rückfragen: 
 - Projektumfang (Fertige App, Klick Prototyp, App mit Grundlegenden Funktionen)
@@ -405,7 +385,7 @@ Vorgestellt von Benni:
 
 <hr>
 
-## Projekt Meeting II - Rücksprache
+## Projekt Meeting II (30.08.2023) - Rücksprache
 
 |                              |                                     |
 | ---------------------------- | ----------------------------------- |
@@ -415,12 +395,8 @@ Vorgestellt von Benni:
 | Schriftführer*in             | Christoph Wührl                    |
 | Teilnehmende                 | Sabrina Hößl , Niklas Donhauser     |
 
-<hr>
-
 ### Topic 1: Stand der Dinge
 - Vorstellung was bisher passiert ist.
-
-<hr>
 
 ### Rückfragen: 
 - Präsentation halten ja nein? (siehe Grips)
@@ -430,7 +406,6 @@ Vorgestellt von Benni:
 - Kleine Studie zum test des Prototypen
 - Was soll in der Präsi drinnen sein und wann ist die Präsi
 - Nochmals Interviews oder Prototyp testen?
-
 
 ### Ergebnis:
 - Kleine Präsentation für nächste Woche
