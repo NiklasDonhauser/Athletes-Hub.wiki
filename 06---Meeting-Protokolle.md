@@ -337,6 +337,20 @@ Vorgestellt von Benni:
 
 <hr>
 
+## Meeting XIII (07.09.2023) - Weiteres Vorgehen
+
+|                              |                                     |
+| ---------------------------- | ----------------------------------- |
+| Datum                        | 07.09.2023                          |
+| Dauer                        | 10:00 - 12:00	-> 2h              |
+| Meeting-Leitung              | Niklas Donhauser                   |
+| Schriftführer*in             | Sabrina Hößl                    |
+| Teilnehmende                 | Benedikt Strasser, Christoph Wührl     |
+
+### Topic 1: Aktueller Stand
+
+
+<hr>
 
 
 
@@ -412,5 +426,24 @@ Vorgestellt von Benni:
 - Abgabe?: Mitte Oktober
 - Abschlusspräsentation (eventuell Oktober) 
 - **Ausarbeitung:** Arbeitsschwerpunkte, Wie zusammengearbeitet, Welche Tools, - Wie haben wir alles gemacht
+
+<hr>
+
+## Projekt Meeting III (07.09.2023) - Präsentation
+
+|                              |                                     |
+| ---------------------------- | ----------------------------------- |
+| Datum                        | 07.09.2023                          |
+| Dauer                        | 12:00 - 12:20	->  20 min              |
+| Meeting-Leitung              | Christoph Wührl & Jakob Fehle         |
+| Schriftführer*in             | Benedikt Strasser                    |
+| Teilnehmende                 | Sabrina Hößl , Niklas Donhauser     |
+
+### Topic 1: Präsentation
+- Vorstellung aktueller Stand
+
+### Topic 2: Fragen
+
+### Topic 3: Antworten
 
 <hr>

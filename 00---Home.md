@@ -1,14 +1,14 @@
 # Welcome to the Athletes-Hub wiki!
 
 ToDo (Sabi):
-- [ ] Intro Sportschießen
+- [x] Intro Sportschießen
 - [ ] Recap GSL
 
 ToDo (Niklas):
 - [ ] Inhaltsverzeichnis
-- [ ] Protokolle
+- [x] Protokolle
 - [ ] Issues Git (Projects)
-- [ ] Inhalte für die Doku
+- [x] Inhalte für die Doku
 
 ## Fortschritt:
 
@@ -21,3 +21,4 @@ ToDo (Niklas):
 | Evaluation                   | ![](https://geps.dev/progress/0)  |
 | **Gesamt**                   | ![](https://geps.dev/progress/18) |
 
+\* Dokumentationsfortschritt über *markdown-progress [a](15---Literaturverzeichnis#softwareverzeichnis)*
