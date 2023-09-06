@@ -348,7 +348,11 @@ Vorgestellt von Benni:
 | Teilnehmende                 | Benedikt Strasser, Christoph Wührl     |
 
 ### Topic 1: Aktueller Stand
+- Wiki Fortschritt, Code etc
+- Diskussion über Readme
 
+### Topic 2: Präsentation morgen
+- Wie präsentieren wir? (Aktueller Stand wird vorgestellt, Projektmanagement)
 
 <hr>
 
@@ -443,6 +447,8 @@ Vorgestellt von Benni:
 - Vorstellung aktueller Stand
 
 ### Topic 2: Fragen
+- Wann ist Abgabe? 
+
 
 ### Topic 3: Antworten
 
