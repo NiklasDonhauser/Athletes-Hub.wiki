@@ -4,7 +4,7 @@
 
 
 ***
-Das Sportschießen ist eine Präzisionssportart und ist einer der beliebtesten Sportarten in Deutschland. Der Deutsche Schützenbund e.V. (DSB) zählt mit seinen 1,3 Millionen Mitgliedern zu den Mitgliedersstärksten Sportverbänden in Deutschland (statista, 2022). Der DSB unterteilt das Schießen in acht Hauptdisziplinen:
+Das Sportschießen ist eine Präzisionssportart und ist einer der beliebtesten Sportarten in Deutschland. Der Deutsche Schützenbund e.V. (DSB) zählt mit seinen 1,3 Millionen Mitgliedern zu den Mitgliedersstärksten Sportverbänden in Deutschland (Deutscher Olympischer Sportbund, 2022). Der DSB unterteilt das Schießen in acht Hauptdisziplinen:
 * Flinte
 * Gewehr
 * Pistole
@@ -19,18 +19,24 @@ Im Rahmen unserer Web-App werden wir uns zunächst mit den olympischen Disziplin
 ***
 ## Luftgewehr und Luftpistole
 
-Im Sportschießen geht es generell darum, die Mitte einer Scheibe aus einer bestimmten Distanz zu treffen. Im Luftgewehr- und Luftpistolenschießen beträgt diese Distanz zehn Meter. Die Scheiben der beiden Disziplinen sind je in sogenannte _Ringe_ unterteilt, die unterschiedlich viele Punkte zum Gesamtergebnis addieren. Die Punktanzahl wird auf Grund der Ringunterteilung auch als _Ringe_ benannt. Es können zwischen null und zehn Ringe pro Schuss erzielt werden. Dabei zählt immer der vom Schuss durchbrochene Ring, der die höchste Punktzahl gibt. Ein Schuss in die Mitte ergibt zehn Ringe (Abbildung), der Schuss in Abbildung 2 ergibt 7 Ringe (Abbildung!).
+Im Sportschießen geht es generell darum, die Mitte einer Scheibe aus einer bestimmten Distanz zu treffen. Im Luftgewehr- und Luftpistolenschießen beträgt diese Distanz zehn Meter. Die Scheiben der beiden Disziplinen sind je in sogenannte _Ringe_ unterteilt, die unterschiedlich viele Punkte zum Gesamtergebnis addieren. Die Punktanzahl wird auf Grund der Ringunterteilung auch als _Ringe_ benannt. Es können zwischen null und zehn Ringe pro Schuss erzielt werden. Dabei zählt immer der vom Schuss durchbrochene Ring, der die höchste Punktzahl gibt. Ein Schuss in die Mitte ergibt zehn Ringe (siehe Abbildung 1a), der Schuss in Abbildung 1b ergibt 7 Ringe.
 
-In der Luftgewehr-Disziplin wird weiterhin das Ergebnis auf sogenannte Zehntelringe unterteilt, d.h. am Beispiel der Zehn: Ein Schuss, der den innersten Ring gerade so unterbricht, ergibt eine 10,0. Ein Schuss der genau die Mitte der Scheibe getroffn hat, ergibt eine 10,9. (Abbildung!)
+![](https://drive.google.com/uc?export=view&id=1Y4cKUj1jOYcTsd10xVWdCwxNuhTGdwuX)
 
-Die Scheiben in der Disziplin Luftpistole sind etwas größer als die Luftgewehr-Scheiben, da die Luftpistole mit einer Hand gehalten wird und auf Grund des kürzeren Laufes eine ungenauere Schussleistung als das Luftgewehr besitzt. (Abbildung LG + LP Scheibe)
+In der Luftgewehr-Disziplin wird weiterhin das Ergebnis auf sogenannte Zehntelringe unterteilt, d.h. am Beispiel der Zehn: Ein Schuss, der den innersten Ring gerade so unterbricht, ergibt eine 10,0. Ein Schuss der genau die Mitte der Scheibe getroffn hat, ergibt eine 10,9.
+
+Die Scheiben in der Disziplin Luftpistole sind etwas größer als die Luftgewehr-Scheiben (siehe Abbildung 2), da die Luftpistole mit einer Hand gehalten wird und auf Grund des kürzeren Laufes eine ungenauere Schussleistung als das Luftgewehr besitzt.
+
+![](https://drive.google.com/uc?export=view&id=1TL7EmYXYqvoH-uecFY_Bq_7XyZiE_-Lv)
 
 | Disziplin | Durchmesser äußerster Ring | Durchmesser innerster Ring |
 | --- | --- | --- |
 | Luftgewehr | 45,5 mm | 0,5 mm |
 | Luftpistole | 155,5 mm | 11,5 mm | 
 
-Beide Sportgeräte sind pneumatische Waffen, welche das Geschoss mit maximal 7,5 Joule durch den Lauf treiben. Das Luftgewehr darf maximal 5,5 kg, die Luftpistole maximal 1,5 kg wiegen (siehe Sportordnung). Das Geschoss ist ein Diabolo aus Blei (Abbildung) mit einem Kaliber von 4,5 mm (Sportordnung). 
+Beide Sportgeräte sind pneumatische Waffen, welche das Geschoss mit maximal 7,5 Joule durch den Lauf treiben. Das Luftgewehr darf maximal 5,5 kg, die Luftpistole maximal 1,5 kg wiegen. Das Geschoss ist ein Diabolo aus Blei (siehe Abbildung 3) mit einem Kaliber von 4,5 mm (weitere Regelungen siehe Deutscher Schützenbund e.V., 2022 und ISSF, 2022). 
+
+![](https://drive.google.com/uc?export=view&id=16dLHtVG68kcXa2x9VURnVEzcB_4VBC00)
 
 Bei den Disziplinen wird je in eine Damen und in eine Herren-Klasse unteschieden.
 
@@ -65,7 +71,39 @@ Genau wie beim Brettspiel ist das Ziel die eigenen Spielsteine in das "Haus" zu 
 Bei der Luftpistole werden oft Ereignisfelder eingebaut, wie z.B. 5 Liegestütze, mit der nicht-dominanten Hand schießen, etc.
 
 **Tennis:**
+Schütz:in A schießt einen Schuss, Schütz:in B muss mindestens den gleichen Wert schießen um das einen Punktverlust zu vermeiden. Beispiel: A schießt eine 10,0. B eine 10,5. A wieder eine 10,0. Somit geht der Punkt an Schütz:in B. 
+Dieses Schießspiel kann auch an ein Teamspiel angepasst werden, solange beide Teams gleich groß sind. Hierbei würden die Schusswerte des gesamten Teams zusammengerechnet werden. 
+Allgemein gilt hier die Regel, dass der Schuss innerhalb von 50 Sekunden abgegeben werden muss.
+
+**Stufenschießen**
+Hier kommt es darauf an, möglichst viele Stufen in kürzester Zeit zu erfüllen. Man kann vor Beginn entscheiden, ob man eine Begrenzung durch Schussanzahl (bsp. insgesamt maximal 60 Schüsse) oder durch Zeit (bsp. maximale Spielzeit 30 Minuten) möchte. Die Stufen unterscheiden sich je nach Leistungsstärke, da aber jeder ca. für sich selbst gleich schwierige Aufgaben hat, können verschiedene Leistungsgruppen miteinander trainieren. Die Stufe wird so lange wiederholt, bis das Ziel erreicht ist, alternativ kann auch mit Leben gespielt werden. D.h. nach wiederholtem "Scheitern" verliert man ein Leben, darf aber die nächste Stufe beginnen.
+Beispiel Luftgewehr:
+| Stufe | Ziel Leistungsstufe 1 | Ziel Leistungsstufe 2 |
+| --- | --- | --- |
+| 1 | 3 Schüsse: 25 Ringe | 3 Schüsse: 29 Ringe |
+| 2 | 5 Schüsse: Alle Schüsse > 9,2 | 5 Schüsse: Alle Schüsse > 10.3 |
+| 3 | Schusswert > 10,2 | Schusswert > 10,7 | 
+| ... | ... | ... |
+| 15 | Schusswert = 10,6 | Schusswert = 10,9 |
 
 **Mario Kart:**
 
 **Poker, Pyramidenschießen, Uno, ...**
+
+
+***
+### Quellen
+Deutscher Olympischer Sportbund (2022). Bestandserhebung 2022. Retrieved from https://www.dosb.de/medienservice/statistiken.
+
+Deutscher Schützenbund e.V. (2022). Sportordnung des Deutschen Schützenbundes e.V
+
+ISSF (2022). 10m AIR RIFLE an 10m AIR PISTOL. Individual events. Retrieved from https://www.issf-sports.org/theissf/rules_and_regulations/ristol_rules.ashx
+
+Statista (2023).
+
+**Abbildungen**
+Abbildung 1a, 1b und 2: ISSF 10 meter air rifle (n.d.) In Wikipedia. Retrieved from https://en.wikipedia.org/w/index.php?title=ISSF_10_meter_air_rifle&oldid=1150799968.
+
+Abbildung 2b: ISSF 10 meter air pistol (n.d.) In Wikipedia. Retrieved from https://en.wikipedia.org/w/index.php?title=ISSF_10_meter_air_pistol&oldid=1085958421.
+
+Abbildung 3: Diabolo (Projektil) (n.d.). In Wikipedia. Retrieved from https://de.wikipedia.org/w/index.php?title=Diabolo_(Projektil)&oldid=220629048.
