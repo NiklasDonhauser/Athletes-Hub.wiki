@@ -1,14 +1,11 @@
 # Team
 
-![](https://drive.google.com/uc?export=view&id=1G9dyti7qF2u_9nw0e7ejGrWiOUmzZBRe)
+<img src="https://drive.google.com/uc?export=view&id=1yqsZ9vG4AD9A5GN1kaHHsKGfojd2CZHq" alt="Bennedikt Strasser">
 
-Beide Sportgeräte sind pneumatische Waffen, welche das Geschoss mit maximal 7,5 Joule durch den Lauf treiben. Das Luftgewehr darf maximal 5,5 kg, die Luftpistole maximal 1,5 kg wiegen. Das Geschoss ist ein Diabolo aus Blei (siehe Abbildung 3) mit einem Kaliber von 4,5 mm (weitere Regelungen siehe Deutscher Schützenbund e.V., 2022 und ISSF, 2022). 
-Beide Sportgeräte sind pneumatische Waffen, welche das Geschoss mit maximal 7,5 Joule durch den Lauf treiben. Das Luftgewehr darf maximal 5,5 kg, die Luftpistole maximal 1,5 kg wiegen. Das Geschoss ist ein Diabolo aus Blei (siehe Abbildung 3) mit einem Kaliber von 4,5 mm (weitere Regelungen siehe Deutscher Schützenbund e.V., 2022 und ISSF, 2022). 
-Beide Sportgeräte sind pneumatische Waffen, welche das Geschoss mit maximal 7,5 Joule durch den Lauf treiben. Das Luftgewehr darf maximal 5,5 kg, die Luftpistole maximal 1,5 kg wiegen. Das Geschoss ist ein Diabolo aus Blei (siehe Abbildung 3) mit einem Kaliber von 4,5 mm (weitere Regelungen siehe Deutscher Schützenbund e.V., 2022 und ISSF, 2022). 
-![](https://drive.google.com/uc?export=view&id=1YmAajB8iSGfARgMjsCnEeI2AhW_4cL9E)
+<img src="https://drive.google.com/uc?export=view&id=1GPY7UI0Vq2dtNSQZG3Ac8ELWbqy4CS9-" alt="Sabrina Hößl" width="50%">
 
-![](https://drive.google.com/uc?export=view&id=1X-ug1fcb4cp7S9qD3V25eOXjueUi28mj)
+<img src="https://drive.google.com/uc?export=view&id=1tGyUXhZdkTPsSoInMug0mUaZK0275kyD" alt="Niklas Donhauser" width="50%">
 
-![](https://drive.google.com/uc?export=view&id=1RJZDYgKlTMP1ZlN9kQ4DLqI54uvXl3Oc)
+<img src="https://drive.google.com/uc?export=view&id=1PnhzfRavr1LXvRjwAZ3NIWvFxEPky3nL" alt="Christoph Wührl" width="50%">
 
 # Aufgabenbereiche
