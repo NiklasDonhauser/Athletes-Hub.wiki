@@ -373,9 +373,19 @@ Vorgestellt von Benni:
 ### Topic 2: Issues
 - Startseite Blaues Feld über Navigation
 - Skalierung der Seite
+- Ein Bild wird immer nicht geladen Team 
 
 ### Topic 3: Technologien
 - Was haben wir noch benutzt
+
+### Topic 4: Nächstes Meeting
+- Kein Meeting geplant
+
+### Topic 5: Weiteres Vorgehen
+- Niklas: Dokumentation
+- Christoph: Statistik
+- Benedikt: Training / Games
+- Sabrina: MIT, Interviews
 
 <hr>
 
