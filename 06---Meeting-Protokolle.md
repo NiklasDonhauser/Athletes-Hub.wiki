@@ -356,7 +356,28 @@ Vorgestellt von Benni:
 
 <hr>
 
+## Meeting XIV (11.09.2023) - Weiteres Vorgehen
 
+|                              |                                     |
+| ---------------------------- | ----------------------------------- |
+| Datum                        | 07.09.2023                          |
+| Dauer                        | 10:00 - 12:00	-> 2h              |
+| Meeting-Leitung              | Christoph Wührl                  |
+| Schriftführer*in             | Sabrina Hößl                    |
+| Teilnehmende                 | Benedikt Strasser, Niklas Donhauser     |
+
+### Topic 1: ER-Diagram
+- Wiki Fortschritt, Code etc
+- Diskussion über Readme
+
+### Topic 2: Issues
+- Startseite Blaues Feld über Navigation
+- Skalierung der Seite
+
+### Topic 3: Technologien
+- Was haben wir noch benutzt
+
+<hr>
 
 
 

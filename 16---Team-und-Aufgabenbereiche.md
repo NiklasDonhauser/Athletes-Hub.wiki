@@ -1,11 +1,52 @@
 # Team
 
-<img src="https://drive.google.com/uc?export=view&id=1yqsZ9vG4AD9A5GN1kaHHsKGfojd2CZHq" alt="Bennedikt Strasser">
+**Benedikt Strasser**
+
+- Master of Science Medieninformatik
+- Universität Regensburg 
+
+<img src="https://drive.google.com/uc?export=view&id=1yqsZ9vG4AD9A5GN1kaHHsKGfojd2CZHq" alt="Bennedikt Strasser" width="50%">
+
+**Sabrina Hößl**
+
+- Master of Science Medieninformatik
+- Universität Regensburg 
 
 <img src="https://drive.google.com/uc?export=view&id=1GPY7UI0Vq2dtNSQZG3Ac8ELWbqy4CS9-" alt="Sabrina Hößl" width="50%">
 
+**Niklas Donhauser**
+
+- Master of Science Medieninformatik
+- Universität Regensburg 
+
 <img src="https://drive.google.com/uc?export=view&id=1tGyUXhZdkTPsSoInMug0mUaZK0275kyD" alt="Niklas Donhauser" width="50%">
+
+**Christoph Wührl**
+
+- Master of Science Medieninformatik
+- Universität Regensburg 
 
 <img src="https://drive.google.com/uc?export=view&id=1PnhzfRavr1LXvRjwAZ3NIWvFxEPky3nL" alt="Christoph Wührl" width="50%">
 
+<hr>
+
 # Aufgabenbereiche
+
+| **Aufgabe**                    | **Beschreibung**                                                                                                          | **Zuständige Person** |
+|--------------------------------|---------------------------------------------------------------------------------------------------------------------------|-----------------------|
+| Datenbank                      | Erstellung, Erweiterung und Aufbau der Firebase Datenbank.                                                                | Benedikt Strasser     |
+| User Interface                 | Aussehen und Benutzerfreundlichkeit von Athletes Hub                                                                      | Christoph Wührl       |
+| Sicherheit                     | Einloggen, Speicherung der Daten, Kritische Systeme                                                                       |                       |
+| Projekt Management             | Meeting Protokolle, Planung und Dokumentation                                                                            | Niklas Donhauser      |
+| MIT GLS Aufarbeitung           | Aufarbeitung, Anpassung und Integration der Erkenntnisse aus dem MIT GLS                                                   | Sabrina Hößl          |
+| Einführung in den  Schießsport | Erklären von Regeln, Equipment und Turnieren im Schießsport                                                                | Sabrina Hößl          |
+| Prototypen                     | Erstellen der ersten Prototypen mit Axure/ Figma                                                                          | Christoph Wührl       |
+| Nutzeranforderungen            | Erstellen von Use Cases, Requirement Document, Personas,  Hierarchical Task Analysis, ER-diagram und Competition Analysis | Niklas Donhauser      |
+| Startseite und  Navigation     | Erstellen der Startseite und der Navigation in Athletes Hub                                                               |                       |
+| Nutzerprofil                   | Anlegen und Verwalten des eigenen Nutzerprofils                                                                           |                       |
+| Statistik                      | Erstellen einer Statistik, Darstellung der Daten und Datenverwaltung                                                      |                       |
+| Challenges                     | Erstellen, Spielen und Speicherung von Challenges                                                                         |                       |
+| Games                          | Erstellen, Spielen, Speicherung, Interaktionen mit anderen Spielern                                                       |                       |
+| Nutzerstudie                   | Planung, Umsetzung und Auswertung der Nutzerstudie um den finalen Prototypen zu bewerten                                   |                       |
+
+**Notiz** Alle Aufgaben wurden als Team bearbeitet und die zuständige Person, stellt hierbei immer die oder den Hauptverantwortliche*n dar.
