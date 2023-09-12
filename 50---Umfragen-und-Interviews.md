@@ -107,7 +107,7 @@ Frage: "Welche der Farben verbindest du mit dem Sportschießen? | Which colour d
 | Blau (1)        | 39      | 20      |
 | Grün (2)       | 36      | 19      |
 | Gelb-Orange (3) | 25      | 13      |
-| Rot-Orange (4)  | 92      | 28      |
+| Rot-Orange (4)  | 92      | 48      |
 
 ## Schießspiel-Umfrage
 
