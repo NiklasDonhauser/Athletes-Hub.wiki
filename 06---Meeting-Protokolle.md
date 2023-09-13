@@ -360,8 +360,8 @@ Vorgestellt von Benni:
 
 |                              |                                     |
 | ---------------------------- | ----------------------------------- |
-| Datum                        | 07.09.2023                          |
-| Dauer                        | 10:00 - 12:00	-> 2h              |
+| Datum                        | 11.09.2023                          |
+| Dauer                        | 11:00 - 13:00	-> 2h              |
 | Meeting-Leitung              | Christoph Wührl                  |
 | Schriftführer*in             | Sabrina Hößl                    |
 | Teilnehmende                 | Benedikt Strasser, Niklas Donhauser     |

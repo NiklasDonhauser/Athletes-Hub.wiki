@@ -8,12 +8,12 @@ Im folgenden Abschnitt werden alle Technologien und Programme genannt, die zur E
 | Firebase         | Datenbank von Athletes Hub                        | https://firebase.google.com/                     |
 | GitHub           | Codeverwaltung und Dokumentation                  | https://github.com/                              |
 | VSC              | Programmierung                                    | https://code.visualstudio.com/                   |
+| WebStorm       | Programmierung              | https://www.jetbrains.com/de-de/webstorm/ |
 | React            | Library für Web Interfaces                           | https://react.dev/                               |
 | Typescript       | Programmiersprache: javascript mit Syntax für Typen  | https://www.typescriptlang.org/                  |
 | tailwind         | CSS Framework                                        | https://tailwindcss.com/                         |
 | daisy UI         | Library für CSS Komponenten                          | https://daisyui.com/                             |
-| GitHub Copilot | AI Tool zur Codegenerierung | https://github.com/features/copilot |
-|**Prototype**    |                                                   |                                                  |
+**Prototype**    |                                                   |                                                  |
 | Figma            | Erstellung des ersten Prototypen für das MIT GSL  | https://www.figma.com/de/                        |
 | Axure            | Erstellung des zweiten Prototypen                 | https://www.axure.com/                           |
 |**Sonstiges**    |                                                   |                                                  |
