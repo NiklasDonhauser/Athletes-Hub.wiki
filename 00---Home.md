@@ -14,7 +14,7 @@ ToDo (Niklas):
 | Aufgabe                      | Fortschritt                       |
 | ---------------------------- | --------------------------------- |
 | Dokumentation                | ![](https://geps.dev/progress/6)  |
-| GSL Aufarbeitung             | ![](https://geps.dev/progress/10)  |
+| GSL Aufarbeitung             | ![](https://geps.dev/progress/70)  |
 | Nutzeranforderungen          | ![](https://geps.dev/progress/40) |
 | Prototyp                     | ![](https://geps.dev/progress/60) |
 | Evaluation                   | ![](https://geps.dev/progress/0)  |
