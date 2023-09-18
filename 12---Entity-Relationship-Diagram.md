@@ -1,9 +1,9 @@
 # Entity Relationship Diagram
 
-Das folgende Entity-Relationship Diagram zeigt den Aufbau von Ahtletes Hub auf Firebase. 
+Das folgende Entity-Relationship Diagram zeigt den Aufbau von Athletes Hub auf Firebase. 
 
-Die Primary keys werden immer zuerst genannt und sind mit einem Strich von den anderen Attributen getrennt.
-Die Foreign keys werden mit einem roten Viereck gekennzeichnet.
+Die *Primary keys* werden immer zuerst genannt und sind mit einem Strich von den anderen Attributen getrennt.
+Die *Foreign keys* werden mit einem roten Viereck gekennzeichnet.
 
 **Allgemein:**
 
@@ -15,9 +15,9 @@ Diese Werte sind in allen Entitäten enthalten.
 
 **Club Discipline:**
 
-- *string userId `FK` -* Einzigartiger Identifyer für einen User. 
+- *string userId `FK` -* Einzigartiger Identifier für einen User. 
 - *string club -* Name des Schützenclubs.
-- *Diciplines discipline -* Disziplin, die man als Schüze auswählen kann. Im Moment gibt es Luftgewehr und Pistole.
+- *Disciplines discipline -* Disziplin, die man als Schütze auswählen kann. Im Moment gibt es Luftgewehr und Pistole.
 
 | Element     | Typ         | Einzigartig | Benötigt |
 |-------------|-------------|-------------|----------|
@@ -43,8 +43,8 @@ Diese Werte sind in allen Entitäten enthalten.
 
 **Training Entry:**
 
-- *string userId `FK`-* Einzigartiger Identifyer für einen User
-- *Disciplines discipline -* Disziplin, die man als Schüze auswählen kann. Im Moment gibt es Luftgewehr und Pistole.
+- *string userId `FK`-* Einzigartiger Identifier für einen User
+- *Disciplines discipline -* Disziplin, die man als Schütze auswählen kann. Im Moment gibt es Luftgewehr und Pistole.
 - *Date startDate -* Begin des Trainings.
 - *Date endDate -* Ende des Trainings.
 - *{String | null} notes -* Notizen zum Training: Auffälligkeiten, Probleme, Erfolge etc.
@@ -66,9 +66,9 @@ Diese Werte sind in allen Entitäten enthalten.
 
 - *number seriesCount -* Anzahl an Serien für das Schießen.
 - *number shootingTimeLimitMillis -* Zeitliche Begrenzung für die Competition.
-- *Disciplines discipline -* Disziplin, die man als Schüze (für die Competition) auswählen kann. Im Moment gibt es Luftgewehr und Pistole.
-- *string creatorId `FK` -* Ersteller der Competition. Einzigartiger Identifyer für einen Nutzer.
-- *string[] participantIds `FK` -* Abgabe der Teilnehmer. Einzigartiger Identifyer für einen Nutzer.
+- *Disciplines discipline -* Disziplin, die man als Schütze (für die Competition) auswählen kann. Im Moment gibt es Luftgewehr und Pistole.
+- *string creatorId `FK` -* Ersteller der Competition. Einzigartiger Identifier für einen Nutzer.
+- *string[] participantIds `FK` -* Abgabe der Teilnehmer. Einzigartiger Identifier für einen Nutzer.
 - *number startTimeMillis | null -* Startzeit für die Competition.
 - *{Participant participant, number[] series}[] participantSeries -* Punkte die von den einzelnen Teilnehmern erzielt wurden.
 
@@ -79,7 +79,7 @@ Diese Werte sind in allen Entitäten enthalten.
 | updatedAt               | Date                                          | Ja          | Ja       |
 | seriesCount             | number                                        | Ja          | Ja       |
 | shootingTimeLimitMillis | number                                        | Ja          | Ja       |
-| dicipline               | Diciplines                                    | Ja          | Ja       |
+| discipline               | Disciplines                                    | Ja          | Ja       |
 | creatorId `FK`          | string                                        | Ja          | Ja       |
 | participantIds `FK`     | string[]                                      | Ja          | Ja       |
 | startTimeMillis         | number                                        | Ja          | Ja       |
@@ -87,8 +87,8 @@ Diese Werte sind in allen Entitäten enthalten.
 
 **Step Climbing Game:**
 
-- *string creatorId `FK`-* Ersteller des Spiels. Einzigartiger Identifyer für einen Nutzer.
-- *string[] participantIds `FK` -* Abgabe der Teilnehmer. Einzigartiger Identifyer für einen Nutzer.
+- *string creatorId `FK`-* Ersteller des Spiels. Einzigartiger Identifier für einen Nutzer.
+- *string[] participantIds `FK` -* Abgabe der Teilnehmer. Einzigartiger Identifier für einen Nutzer.
 - *number shootingTimeLimitMillies -* Zeitliche Begrenzung für das Spiel.
 - *StepGoal[] steps -* Anzahl an Stufen die man bewältigen muss, um das Spiel zu gewinnen. Außerdem Aufgabe die pro Stufe erfüllt werden muss.
 - *{Participant participant, number stepIndex}[] participantSteps -* Angabe der Stufe, die die Teilnehmenden erreicht haben.

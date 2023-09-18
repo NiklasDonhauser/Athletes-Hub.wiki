@@ -424,14 +424,53 @@ Vorgestellt von Benni:
 
 <hr>
 
+## Meeting XV (18.09.2023) - Weiteres Vorgehen
+
+|                              |                                     |
+| ---------------------------- | ----------------------------------- |
+| Datum                        | 18.09.2023                          |
+| Dauer                        | 11:00 - 13:00	-> 2h                |
+| Meeting-Leitung              | Niklas Donhauser                    |
+| Schriftführer*in             | Benedikt Strasser                   |
+| Teilnehmende                 | Sabrina Hößl, Christoph Wührl       |
+
+## Topic 1: Aktueller Stand
+
+- Ladefehler wurde behoben
+- Kleine Designänderungen
+
+## Topic 2: ER-Diagram
+
+- Aktualisieren der Unique und mandatory Spalten in der Tabelle
+
+## Topic 3: Glossar
+
+- Competition (BirdShooterGame), Serie
+
+## Topic 4: Statistik
+
+- Abfrage der Daten -> mittels einen Hook
+
+## Topic 5: Issues
+
+- Wird noch erweitert
+
+<hr>
+
+
+
+
+
+
+
 ## Projekt Meeting I (11.07.2023) - Thema Präsentation & Rücksprache
 
 |                   |                                     |
 | ----------------- | ----------------------------------- |
 | Datum             | 11.07.2023                          |
 | Dauer             | 12:15 - 13:00	->  45 min            |
-| Meeting-Leitung   | Sabrina Hößl & Jakob Fehle        |
-| Schriftführer*in | Christoph Wührl                    |
+| Meeting-Leitung   | Sabrina Hößl & Jakob Fehle          |
+| Schriftführer*in | Christoph Wührl                      |
 | Teilnehmende      | Benedikt Strasser, Niklas Donhauser |
 
 ### Topic 1: Präsentation
