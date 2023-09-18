@@ -22,11 +22,11 @@ Diese Werte sind in allen Entitäten enthalten.
 | Element     | Typ         | Einzigartig | Benötigt |
 |-------------|-------------|-------------|----------|
 | id `PK`     | String      | Ja          | Ja       |
-| createdAt   | Date        | Ja          | Ja       |
-| updatedAt   | Date        | Ja          | Ja       |
-| userId `FK` | string      | Ja          | Ja       |
-| club        | string      | Ja          | Ja       |
-| discipline  | Disciplines | Ja          | Ja       |
+| createdAt   | Date        | Nein        | Ja       |
+| updatedAt   | Date        | Nein        | Ja       |
+| userId `FK` | string      | Nein        | Ja       |
+| club        | string      | Nein        | Ja       |
+| discipline  | Disciplines | Nein        | Ja       |
 
 **User:**
 
@@ -36,9 +36,9 @@ Diese Werte sind in allen Entitäten enthalten.
 | Element     | Typ    | Einzigartig | Benötigt |
 |-------------|--------|-------------|----------|
 | id `PK`     | string | Ja          | Ja       |
-| createdAt   | Date   | Ja          | Ja       |
-| updatedAt   | Date   | Ja          | Ja       |
-| displayName | string | Ja          | Ja       |
+| createdAt   | Date   | Nein        | Ja       |
+| updatedAt   | Date   | Nein        | Ja       |
+| displayName | string | Nein        | Ja       |
 | email       | string | Ja          | Ja       |
 
 **Training Entry:**
@@ -53,14 +53,14 @@ Diese Werte sind in allen Entitäten enthalten.
 | Element     | Typ         | Einzigartig | Benötigt |
 |-------------|-------------|-------------|----------|
 | id `Pk`     | string      | Ja          | Ja       |
-| createdAt   | Date        | Ja          | Ja       |
-| updatedAt   | Date        | Ja          | Ja       |
-| userId `Fk` | string      | Ja          | Ja       |
-| discipline  | Disciplines | Ja          | Ja       |
-| startDate   | Date        | Ja          | Ja       |
-| endDate     | Date        | Ja          | Ja       |
-| notes       | string      | Ja          | Ja       |
-| series      | number[]    | Ja          | Ja       |
+| createdAt   | Date        | Nein        | Ja       |
+| updatedAt   | Date        | Nein        | Ja       |
+| userId `Fk` | string      | Nein        | Ja       |
+| discipline  | Disciplines | Nein        | Ja       |
+| startDate   | Date        | Nein        | Ja       |
+| endDate     | Date        | Nein        | Ja       |
+| notes       | string      | Nein        | Nein     |
+| series      | number[]    | Nein        | Ja       |
 
 **Competition:**
 
@@ -75,15 +75,15 @@ Diese Werte sind in allen Entitäten enthalten.
 | Element                 | Typ                                           | Einzigartig | Benötigt |
 |-------------------------|-----------------------------------------------|-------------|----------|
 | id `Pk`                 | string                                        | Ja          | Ja       |
-| createdAt               | Date                                          | Ja          | Ja       |
-| updatedAt               | Date                                          | Ja          | Ja       |
-| seriesCount             | number                                        | Ja          | Ja       |
-| shootingTimeLimitMillis | number                                        | Ja          | Ja       |
-| discipline               | Disciplines                                    | Ja          | Ja       |
-| creatorId `FK`          | string                                        | Ja          | Ja       |
-| participantIds `FK`     | string[]                                      | Ja          | Ja       |
-| startTimeMillis         | number                                        | Ja          | Ja       |
-| participantSeries       | {Participant participant, number[] series}[] | Ja          | Ja       |
+| createdAt               | Date                                          | Nein        | Ja       |
+| updatedAt               | Date                                          | Nein        | Ja       |
+| seriesCount             | number                                        | Nein        | Ja       |
+| shootingTimeLimitMillis | number                                        | Nein        | Ja       |
+| dicipline               | Diciplines                                    | Nein        | Ja       |
+| creatorId `FK`          | string                                        | Nein        | Ja       |
+| participantIds `FK`     | string[]                                      | Nein        | Ja       |
+| startTimeMillis         | number                                        | Nein        | Nein     |
+| participantSeries       | {Participant participant, number[] series}[]  | Nein        | Ja       |
 
 **Step Climbing Game:**
 
@@ -96,17 +96,18 @@ Diese Werte sind in allen Entitäten enthalten.
 | Element             | Typ                                           | Einzigartig | Benötigt |
 |---------------------|-----------------------------------------------|-------------|----------|
 | id `Pk`             | string                                        | Ja          | Ja       |
-| createdAt           | Date                                          | Ja          | Ja       |
-| updatedAt           | Date                                          | Ja          | Ja       |
-| creatorId `FK`      | string                                        | Ja          | Ja       |
-| participantIds `FK` | string[]                                      | Ja          | Ja       |
-| shootingtimeMillis  | number                                        | Ja          | Ja       |
-| steps               | stepGoals[]                                   | ja          | Ja       |
-| participantSteps    | {Participant participant, number stepIndex}[] | Ja          | Ja       |
+| createdAt           | Date                                          | Nein        | Ja       |
+| updatedAt           | Date                                          | Nein        | Ja       |
+| creatorId `FK`      | string                                        | Nein        | Ja       |
+| participantIds `FK` | string[]                                      | Nein        | Ja       |
+| shootingtimeMillis  | number                                        | Nein        | Ja       |
+| startTimeMillis     | number                                        | Nein        | Nein     |
+| steps               | stepGoals[]                                   | Nein        | Ja       |
+| participantSteps    | {Participant participant, number stepIndex}[] | Nein        | Ja       |
 
 ## Grafische Darstellung der Datenstruktur
 
-![Entity Relationship Diagram made with PlantText](http://www.plantuml.com/plantuml/svg/lLHDJyCm3BttL_WE_Gz30qsJ025jd127RB70KZwgV4XCQ_yxRjEkQISnE8nUcZudzlFpInS-21UYLWMQGE40MoV8aFbuCC4Tu5X0_zpuu1W687d2od8Ctuk007k7_9PtOHw8bSm2vP0iUdHhMQIDvFTKAJBe0UJfeyYoT6JRPGwYaIDqx3FNOA9I3O2n0NsAcQXtwDxU0RWgCTeKnT3sKiNTIE1V-nwmFLFuKOcSxoidk0xBB1cNhfGuF0kDqm1gGMeYdzKLyegikHghDBvXU4iRpJpmQMtWUblI-4YQmXCfHVw2k_AnT5GiJoQ7MyDKmWNY8yA4jPpOgJTbMpELwwtNsn5UnfDvbbiukJ7rqypARCuikWbOBHNf7NDQ2Nrza_vHZSj3w3QsRQoiKDqzvBN_fLBTvhMH-7Kc5GUIKjsjQEgodFx64bxNPQpAsKtFZcGUpj2vwiK2ZOnQVGC0)
+![Entity Relationship Diagram made with PlantText](http://www.plantuml.com/plantuml/svg/pLNVIyCm47xlNv5txVymcJ86AiBca_YGBOSUv4T9Bk1O-xzxhQrfimaLOTYNPVbwb---kozT19AUej65u0Si8Ht4rakqQD_kBFc3E3AKdgj0dY4XK4tsotBwsgqa46BlWN_L3Pq3OwKoi1oInm1-hOeKW66FbKOBGGZr_QV8CdR5jCiS0AkcsyV-f5hOg7KZX7K48U4scXtubrVE2Hvxf2cAiKnB7NU9sB_GQTZVCxLPwkKrFNF22rQIaZEjIil3epHm2eAHgC-sm9aAU8NENenr6ezXE9OksdFWktF47BPeu1uDqWDgZM5ENx8sT_GSTpg7sW6jf2VaK6bfhKv6k3T5o-7h-7xaHrOGJod3EDkr65pGrzbansr-jCQ6e5fgD3lck9BcykRuesepcZTJtkxTLewLaxgxJtWTVg5-5x2s2ZvEv6TWgdxdtgOko-aLdh2wBcDLPZTN5ZhoL8RaNUtW1LZLVZy-0G00)
 
 <!---
     Source code für das Diagram:
@@ -170,6 +171,7 @@ Diese Werte sind in allen Entitäten enthalten.
         -string  creatorId
         -string[]  participantIds
         +number  shootingTimeLimitMillis
+        +number  startTimeMillis | null
             +StepGoal[]  steps
         +{ Participant participant, number stepIndex}[]  participantSteps
     }
