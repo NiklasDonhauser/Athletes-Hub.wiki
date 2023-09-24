@@ -24,7 +24,7 @@ Athletes Hub sieht als Beachhead Market die 260.000 junge Schütz:innen des Deut
 
 Um aktuelle und spezifische Einblicke in die Bedürfnisse und Ziele unserer Zielgruppe zu erhalten, wurde Primary Market Research betrieben. Hierbei haben wir Interviews und Online-Fragebögen verwendet, welche Fragen über die Demographie, das Trainingsverhalten, Hilfsmittel/Tools im/für das Sportschießen und das Kaufverhalten beinhalteten. 
 
-Da diese Inhalte mit dem MIT-GSL-Kurs verbunden waren, musste der Fragebogen in wenigen Tagen erstellt, verteilt und ausgewertet werden. In dieser kurzen Zeit konnten wir sieben Personen aus dem Schießsport erreichen und befragen. 
+Da diese Inhalte mit dem MIT-GSL-Kurs verbunden waren, musste der Fragebogen in wenigen Tagen erstellt, verteilt und ausgewertet werden. In dieser kurzen Zeit konnten wir sieben Personen aus dem Schießsport erreichen und befragen. Nachfolgend haben wir vier Personen detaillierter interviewt und Sie spezifisch auf unsere Idee befragt. Hierfür wurde eine High Level Product Specification erstellt. Die Ergebnisse wurden anschließend in Customer Forms zusammengefasst.
 
 Aus diesen Erkenntnissen konnten wir einen typischen User für unserere App erstellen:
 
@@ -68,38 +68,43 @@ Um die Markposition von Athletes Hub zu untersuchen, wurde eine Konkurrenzanalys
 
 Zwei Features von Athletes Hub sind die Gamification des Trainings und die Dokumentation der Schießspiele und Ergebnisse. Die genannten Konkurrenzprodukte bieten jeweils nur eines dieser Features. Somit kann Athletes Hub eine einzigartige Position im Markt einnehmen.
 
-(Abbildung Competitive Position)
 ![](https://drive.google.com/uc?export=view&id=1l9V6BbHs6KrBkdeBfrnNnH9AVNK76dVm) 
-
-
-(Full Lifecycle Use Case, High Level Product Specification, Value Proposition, 10 Customers, Core, Competitive Position)
 
 ## Phase 3 - How does your customer acquire your product?
 
 Die Decision-Making-Unit (DMU) für Athletes Hub besteht aus den folgenden Rollen:
 
-(Abbildung DMU)
 ![](https://drive.google.com/uc?export=view&id=1qd18oEf8X_Koy2LROEZmkRUhxt1s3ZA4) 
 
-ToDo: Life Cycle vs Acquisition Process
+**ToDo: Life Cycle vs Acquisition Process**
 
 ## Phase 4 - How do you make money off your product?
+
+### Business Model
 
 Die Marktstrategie für Athlets Hub wird in zwei Phasen unterteilt:
 In der ersten Phase wird Field Sales und Product Led Growth (PLG) verwendet. Athletes Hub wird zu Beginn auf Wettbewerben und Trainingslagern beworben, um eine erste Kundenbasis zu schaffen. In der späteren Phase wird die Marktstrategie auf Product Led Growth umgestellt.  
 
 Athlet:innen können sich immer kostenlos auf der Plattform registieren und einzelne Features nutzen, wobei Werbung auf der Web-App angezeigt wird. Für die Nutzung aller Features ohne Werbung wird ein monatliches Abonnement von 5 $ fällig. Eine weitere Einnahmequelle sind die Athletes-Hub-Tournaments, die von Athletes Hub organisiert werden, wobei eine Teilnahmegebühr erhoben wird. Somit sind die Business Models für Athletes Hub folgende:
 
-(Abbildung Business Models)
 ![](https://drive.google.com/uc?export=view&id=1_ezhjHPq3it46-32TuqtSfkjrzyXfTHj) 
 
-Lifetime Value: 425 $ (auf 7 Jahre)
-Kosten für Anwerbung von 1000 User (COCA): 15 $
--> ToDo
+### Revenue
+
+![](https://drive.google.com/uc?export=view&id=1TtHddMIy_uWYPKZ24ttRQQFLWLP6k1Iw) 
+
+In unserer Revenue-Berechnung beziehung wir uns auf die beiden Business-Models Freemium und Advertisments. Demnach sind bis zu 784.723 $ Umsatz möglich. 
+Die Berechnung dazu sieht folgender Maßen aus - es werden je die Useranzahl der beiden Modelle angezeigt. Die User des Freemium-Models zeigt diejenigen an, die für die Premium-Featurs ein Abonnement von 5 $ pro Monat zahlen. Die Advertisment-Einnahmen werden auf 0.18 $ pro 1000 User berechnet. Unsere Churn-Rate ( = User, die wir pro Quartal verlieren) beträgt 3 %. 
+
+| Source | Y1 - Q1 | Y1 - Q2 | Y1 - Q3 | Y1 - Q4 | Y2 - Q1 | Y2 - Q2 | Y2 - Q3 | Y2- Q4 | Y3 - Q1 | Y3 - Q2 | Y3 - Q3 | Y3 - Q4 | Y4 - Q1 | Y4 - Q2 | Y4 - Q3 | Y4 - Q4  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Advertisment-Model | 100 | 1000 | 5000 | 10000 | 15000 | 20000 | 25000 | 30000 | 35000 | 40000 | 45000 | 50000 | 60000 | 80000 | 100000 | 130000  |
+| Freemium/Premium-Model | 10 | 100 | 500 | 1000 | 1500 | 2000 | 2500 | 3000 | 3500 | 4000 | 4500 | 5000 | 6000 | 8000 | 10000 | 13000 |
+
+Weiterhin beträgt das Lifetime Value 425 $ für jeden zahlenden User (gerechnet auf 7 Jahre). Die Kosten für die Acquirierung von 1000 zahlenden Usern (Cost of Customer Acquisition) beträgt 15 $.
 
 ## Phase 5 - How do you design & build your product?
 
-(Abbildung Design) 
 ![](https://drive.google.com/uc?export=view&id=14RCPvILNN8BhppgX8HXNHF8Kn_ZWBu4R) 
 
 ## Phase 6 - How do you scale your business?
