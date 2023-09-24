@@ -98,8 +98,8 @@ Die Berechnung dazu sieht folgender Maßen aus - es werden je die Useranzahl der
 
 | Source | Y1 - Q1 | Y1 - Q2 | Y1 - Q3 | Y1 - Q4 | Y2 - Q1 | Y2 - Q2 | Y2 - Q3 | Y2- Q4 | Y3 - Q1 | Y3 - Q2 | Y3 - Q3 | Y3 - Q4 | Y4 - Q1 | Y4 - Q2 | Y4 - Q3 | Y4 - Q4  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Advertisment-Model | 100 | 1000 | 5000 | 10000 | 15000 | 20000 | 25000 | 30000 | 35000 | 40000 | 45000 | 50000 | 60000 | 80000 | 100000 | 130000  |
-| Freemium/Premium-Model | 10 | 100 | 500 | 1000 | 1500 | 2000 | 2500 | 3000 | 3500 | 4000 | 4500 | 5000 | 6000 | 8000 | 10000 | 13000 |
+| Advertisment-Model | 100 | 1.000 | 5.000 | 10.000 | 15.000 | 20.000 | 25.000 | 30.000 | 35.000 | 40.000 | 45.000 | 50.000 | 60.000 | 80.000 | 100.000 | 130.000  |
+| Freemium/Premium-Model | 10 | 100 | 500 | 1.000 | 1.500 | 2.000 | 2.500 | 3.000 | 3.500 | 4.000 | 4.500 | 5.000 | 6.000 | 8.000 | 10.000 | 13.000 |
 
 Weiterhin beträgt das Lifetime Value 425 $ für jeden zahlenden User (gerechnet auf 7 Jahre). Die Kosten für die Acquirierung von 1000 zahlenden Usern (Cost of Customer Acquisition) beträgt 15 $.
 
