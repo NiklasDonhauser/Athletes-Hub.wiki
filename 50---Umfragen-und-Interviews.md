@@ -2,7 +2,7 @@
 
 ## PMR-Fragebogen
 
-Dieser Fragebogen wurde im Rahmen des MIT-GSL-Kurses durchgeführt. Wir konnten sieben Personen aus dem Schützensport hinsichtlich ihrer Demographie, Trainings- und Kaufverhaltens befragen. Die Personen wurden persönlich für die Umfrage angefragt und per Link zum Fragebogen geführt. Für weitere Kommentare oder Fragen konnten die Personen sich an unser Team wenden. 
+Dieser Fragebogen wurde im Rahmen des MIT-GSL-Kurses durchgeführt. Wir konnten sieben Personen aus dem Schützensport hinsichtlich ihrer Demographie, Trainings- und Kaufverhaltens befragen. Die Personen wurden persönlich für die Umfrage angefragt und per Link zum Fragebogen geführt. Für weitere Kommentare oder Fragen konnten die Personen sich an unser Team wenden.
 
 Zu Beginn des Fragebogens wurde eine Einverständniserklärung zur Studienteilnahme vorgelegt und von allen Personen ausgefüllt.
 
@@ -42,19 +42,20 @@ Zu Beginn des Fragebogens wurde eine Einverständniserklärung zur Studienteilna
 
 **Demographie**
 
-Die Umfrage wurde von sieben Personen ausgefüllt, von denen fünf weiblich und zwei männlich sind. Das Durchschnittsalter beträgt 22,57 Jahre, hierbei ist die jüngste Person 19 Jahre und die älteste Person 26 Jahre alt. Die Befragten setzten sich aus vier Studierenden, zwei Vollzeit-Erwerbstätigen und einer Person mit einem anderen Beruf zusammen. 
+Die Umfrage wurde von sieben Personen ausgefüllt, von denen fünf weiblich und zwei männlich sind. Das Durchschnittsalter beträgt 22,57 Jahre, hierbei ist die jüngste Person 19 Jahre und die älteste Person 26 Jahre alt. Die Befragten setzten sich aus vier Studierenden, zwei Vollzeit-Erwerbstätigen und einer Person mit einem anderen Beruf zusammen.
 
 Alle Personen gaben an, dass mindestens eine weitere Person in ihrer Familie Mitglied in einem Schützenverein ist. Weiterhin besitzen alle Befragten ein eigenes Auto. Vier Personen gaben an, dass sie in einem Ort mit weniger als 40.000 Einwohnern wohnen (57,14 %).
 
 **Psychographie**
 
-Die Angaben zu Hobbies können sich in weitere sportliche Aktivitäten (Reiten, Wandern, Laufen, Rettungsschwimmer), soziale Aktivitäten (Freunde treffen, Katzen) und kreative Aktivitäten (Zeichnen, Lesen, Programmieren, Pflanzen) unterteilen. Fünf Personen gaben an durch ein Familienmitglied, eine Person durch ein Mitglied eines Schützenvereins und eine Person durch das Dorfleben auf den Schützensport aufmerksam geworden zu sein. 
+Die Angaben zu Hobbies können sich in weitere sportliche Aktivitäten (Reiten, Wandern, Laufen, Rettungsschwimmer), soziale Aktivitäten (Freunde treffen, Katzen) und kreative Aktivitäten (Zeichnen, Lesen, Programmieren, Pflanzen) unterteilen. Fünf Personen gaben an durch ein Familienmitglied, eine Person durch ein Mitglied eines Schützenvereins und eine Person durch das Dorfleben auf den Schützensport aufmerksam geworden zu sein.
 
 *Todo: Trainingsalltag*
 
 Im Durchschnitt trainieren die Personen 10 Stunden pro Woche (fünf Personen 5 - 10 Stunden pro Woche, eine Person 10 - 15 Stunden pro Woche und eine Person über 15 Stunden pro Woche).
 
 Als die größten Probleme im Training wurden genannt:
+
 * Innerer Frust (Probleme mit Technik, schlechtes Ergebnis, hadnwerkliches Ungeschick bei Anpassungen)
 * Fokus von reinem Techniktraining driftet in ein Ergebnis-orientiertes Denken ab
 * Kadertrainingsplan mit unsinnigen Dingen bestückt
@@ -71,20 +72,23 @@ Als die größten Probleme im Training wurden genannt:
 **Hilfsmittel und Programme für den Schützensport**
 
 Als Nachrichtenquelle für den Schützensport wurden genannt:
+
 * Social Media (Shooting Team Germany, German Shooting News, DSB)
 * DSB-Website
 * Podcast (Rostig & Lehrreich)
 * Freunde
 
-Alle Befragten gaben an ihre Trainingsdaten zu dokumentieren (sechs Personen über IDA, eine Online; zusätzlich dokumentieren drei Personen analog in einem Journal). 
+Alle Befragten gaben an ihre Trainingsdaten zu dokumentieren (sechs Personen über IDA, eine Online; zusätzlich dokumentieren drei Personen analog in einem Journal).
 
 Als Plattformen für den Austausch mit anderen Schütz:innen wurden genannt:
+
 * Instagram
 * Snapchat
 * WhatsApp
 * Facebook
 
 Als weitere Apps oder Webseiten, die sich mit dem Schießsport beschäftigen, wurden genannt:
+
 * shoot report
 * YouTube (Livestreams, archivierte Aufzeichnungen)
 * Sporthilfe
@@ -97,68 +101,88 @@ Fünf Personen gaben an für bis zu drei Dienstleistungen, eine Person für mehr
 
 Es wurden insgesamt vier Personen (3 w / 1 m) befragt. Diese Umfrage ähnelt sich hinsichtlich der Demographie und Psychographie mit der PMR-Fragebogen-Umfrage, jedoch wurde zusätzlich nach Feedback zu unserer Idee (High Level Product Specification, Quantified Value und Full Life Cycle Use Case) gefragt. Die Umfrage wurde über WhatsApp-VoiceCalls und Discord-Voicecalls durchgeführt, wobei Notizen in Form von Customer Forms erstellt wurden. Die Customer Forms können hier als PDF eingesehen werden: [Customer Forms PDF](https://drive.google.com/file/d/1xwiEEkwn_O-ZEHeXgtdumN2Y2rjg2Opa/view?usp=drive_link)
 
-### Priorities 
+![](https://drive.google.com/uc?export=view&id=1iuDhiWZRxImMVrLHNbbOONgJR09cKlGJ)
+
+
+### Fragen
+
+1. Nutzen Sie Apps/Tools, die Ihr Training unterstützen? Wenn ja, welche?
+2. Wie sind Sie Apps/Tools, die Ihr Training unterstützen, aufmerksam geworden?
+3. Hier sehen Sie die Beschreibung eines Produkts. Lesen Sie es sich in Ruhe durch. Was halten Sie von den beschriebenen Funktionen?
+4. Haben Sie Wünsche für weitere Funktionen?
+5. Haben Sie Kritik an den beschriebenen Funktionen?
+6. Können Sie sich vorstellen, dass die App ihr Training effizienter gestalten könnte?
+7. Können Sie sich vorstellen, dass die App ihre Motivation für das Schießen im Allgemeinen fördern könnte?
+8. Haben Sie sonstige Anmerkungen, die noch nicht angesprochen wurden?
+
+### Priorities
 
 Als zusätzliche Erkenntnis zu den bisherigen PMR-Ergebnissen konnten wir die jeweiligen Prioritäten der vier Customer identifizieren und gewichten.
 
 **Customer 1**
-| Prio | Description | weight |
-|---|---|---|
-| 1 | Sport-Life-Balance | 0.4 |
-| 2 | Having fun at the shooting range | 0.3 |
-| 3 | Good results | 0.3 |
+
+| Prio | Description          | weight |
+| ---- | -------------------- | ------ |
+| 1    | Sport-Life-Balance   | 0.4    |
+| 2    | Spaß beim Schießen | 0.3    |
+| 3    | Gute Ergebnisse      | 0.3    |
 
 **Customer 2**
-| Prio | Description | weight |
-|---|---|---|
-| 1 | University | 0.4 |
-| 2 | Sport-Life-Balance | 0.35 |
-| 3 | Getting better | 0.25 |
+
+| Prio | Description        | weight |
+| ---- | ------------------ | ------ |
+| 1    | Universität       | 0.4    |
+| 2    | Sport-Life-Balance | 0.35   |
+| 3    | Besser werden      | 0.25   |
 
 **Customer 3**
-| Prio | Description | weight |
-|---|---|---|
-| 1 | University | 0.5 |
-| 2 | Sport (shooting) | 0.4 |
-| 3 | Sport (equestrian) | 0.1 |
+
+| Prio | Description       | weight |
+| ---- | ----------------- | ------ |
+| 1    | Universität      | 0.5    |
+| 2    | Sport (Schießen) | 0.4    |
+| 3    | Sport (Reiten)    | 0.1    |
 
 **Customer 4**
-| Prio | Description | weight |
-|---|---|---|
-| 1 | Family & Friends | 0.5 |
-| 2 | University | 0.3 |
-| 3 | Sport | 0.2 |
+
+| Prio | Description       | weight |
+| ---- | ----------------- | ------ |
+| 1    | Familie & Freunde | 0.5    |
+| 2    | Universität      | 0.3    |
+| 3    | Sport             | 0.2    |
 
 ### Feedback
 
-**on High Level Product Specification:**
-- Customer 1: likes the features (finally not waiting for a coach to help out with games), especially the remote function (mostly training alone). Will there be more games, how does result tracking work. 
-- Customer 2: Likes it very much that she can train at her shooting range without a coach or other shooters; Thinks it could be a good application for preparing for competitions when you can train against someone else; (There could be a feature where you can train with someone remotely under simulated competition rules); Would add more variety to the training
-- Customer 3: likes the “challenge (random) person” the most 
-- Customer 4: nice idea (likes the feature of the remote challenge), but doesn’t know how the input could work best
+**zu High Level Product Specification:**
+
+- Customer 1: mag die Features, dass kein Trainer mehr für Schießspiele gebraucht wird & dass man remote Challenges starten kann (trainiert meistens alleine); Wird es mehr Spiele geben und wie wird das Ergebnis-Tracking funktionieren
+- Customer 2: Mag es sehr, dass das Training ohne weiteren Schützen und Trainer stattfindetn kann; Denkt, dass es eine gute App sein kann, um sich auf Wettkämpfe vorzubereiten, wenn man sonst nicht die Möglichkeit hat gegen andere zu schießen; App würde mehr Vielfalt ins Training bringen
+- Customer 3: mag das "challenge (random) person" Feature am liebsten
+- Customer 4: gute Idee; mag das "challenge (random) person" Feature; Frage nach wie Ergebnis-Input funktioniert
 
 
-**on Quantified Value:**
-- Customer 1: Would make training more entertaining if its time for a fun training session (training alone); Session can be more efficient because no third person needed (training together)
-- Customer 2: Doesn’t see the higher efficiency in training (time saving); But thinks that with the app the training would be more motivating
-- Customer 3: personally would benefit from the app, because training wouldn’t be lonely
-- Customer 4: would need to test it to see if it has a positive effect on efficient training, could see the higher motivation for training in general with the app
+**zu Quantified Value:**
+
+- Customer 1: App würde das Training spaßiger gestalten (v.a. Training alleine); Schießspiele wären effizienter, da keine dritte Person gebraucht wird, um das Spiel anzusagen
+- Customer 2: Sieht keine höhere Effizienz im Training (Zeitersparnis), aber denkt dass die App die Trainingsmotivation steigert
+- Customer 3: Würde persönlich sehr profitieren von der App, da sie meistens alleine trainiert und es nicht mag
+- Customer 4: Müsste es testen, um zu sehen ob es das Training effizienter gestaltet; App wird die Motivation fürs Training steigern
 
 
-**on Full Life Cycle Use Case:**
-- Customer 1: see some post on social media, maybe flyer on championship or competition, google what it is (social-media channel!), download, test it out. If it looks + feels good righ away → good chance to continue using the product. Every now and then random challenges (first with friends, maybe try out the random ones). Get catched with win-statistics and try to rank up. 
-- Customer 2: Notices the product through social media (Posts, stories of friends)/Maybe flyers, posters; Test of the application; Pay for the subscription; Uses the application during training
-- Customer 3: Ads through Instagram; One-time payment (best case would be a trial time)
-- Customer 4: sees ad somewhere or hears from friends, looks it up, wants a free version to test, test it for a few days, maybe not every training session. Doesn’t know if a payment for more features or at all would be a reason to not use it anymore.
+**zu Full Life Cycle Use Case:**
+
+- Customer 1: Posts auf Social Media, vielleicht Flyer während Meisterschaftern oder Wettkämpfen; Googlen, anmelden, testen; Wenn es gut aussieht und persönlich nützlich ist, ergibt sich das längere Nutzen der App; ab und an Challenges (zuerst mit Freunden, eher weniger die "random Challenge"); Statistiken werden oft gecheckt, wodurch sich eine höhere Trainingsmotivation entwickelt
+- Customer 2: Bemerkt das Produkt durch Social Media (Posts, Stories, Flyers, Posters); Testen der Applikation; Zahlen des Abonnements; Stetige Nutzung der App während des Trainings
+- Customer 3: Werbung durch Social Media; Einmalie Zahlung (am Besten mit Testphase)
+- Customer 4: Wird durch Freunde darauf aufmerksam, testet eine kostenlose Version für einige Tage;
 
 
-**Thoughts, Conclusions, Questions from users**
-- How to get results in to app (Customer 1)
-- Payment: likes to use it for free, but certain features can be behind paywall (for cool stats or games user would pay) (Customer 1)
-- Generally, thinks that this application would be a good idea (Customer 2)
-- stresses the payment question (Customer 4)
-- is considering to stop the sport on high level and notes that a payment or abo would probably too much for the usage (Customer 4)
+**Gedanken und Fazit der Customer**
 
+- Wie man die Ergebnisse in die App eingibt (Customer 1)
+- Zahlung: möchte es gerne kostenlos nutzen, aber zusätzliche Spiele und Statistiken können hinter einer Paywall sein (Customer 1)
+- Die App ist eine gute Idee (Customer 2)
+- Zahlungsmethoden könnten abschrecken (Customer 4)
 
 ## Design-Umfrage
 
