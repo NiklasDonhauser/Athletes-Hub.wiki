@@ -24,7 +24,7 @@ Athletes Hub sieht als Beachhead Market die 260.000 junge Schütz:innen des Deut
 
 Um aktuelle und spezifische Einblicke in die Bedürfnisse und Ziele unserer Zielgruppe zu erhalten, wurde Primary Market Research betrieben. Hierbei haben wir Interviews und Online-Fragebögen verwendet, welche Fragen über die Demographie, das Trainingsverhalten, Hilfsmittel/Tools im/für das Sportschießen und das Kaufverhalten beinhalteten. 
 
-Da diese Inhalte mit dem MIT-GSL-Kurs verbunden waren, musste der Fragebogen in wenigen Tagen erstellt, verteilt und ausgewertet werden. In dieser kurzen Zeit konnten wir sieben Personen aus dem Schießsport erreichen und befragen. Nachfolgend haben wir vier Personen detaillierter interviewt und Sie spezifisch auf unsere Idee befragt. Hierfür wurde eine High Level Product Specification erstellt. Die Ergebnisse wurden anschließend in Customer Forms zusammengefasst.
+Da diese Inhalte mit dem MIT-GSL-Kurs verbunden waren, musste der Fragebogen in wenigen Tagen erstellt, verteilt und ausgewertet werden. In dieser kurzen Zeit konnten wir sieben Personen aus dem Schießsport erreichen und befragen. Nachfolgend haben wir vier Personen detaillierter interviewt und Sie spezifisch auf unsere Idee befragt. Hierfür wurde eine High Level Product Specification erstellt. Die Ergebnisse wurden anschließend in Customer Forms zusammengefasst. Siehe: [Customer Forms](50---Umfragen-und-Interviews.md#pmr---feedback-umfrage)
 
 Aus diesen Erkenntnissen konnten wir einen typischen User für unserere App erstellen:
 
@@ -76,7 +76,9 @@ Die Decision-Making-Unit (DMU) für Athletes Hub besteht aus den folgenden Rolle
 
 ![](https://drive.google.com/uc?export=view&id=1qd18oEf8X_Koy2LROEZmkRUhxt1s3ZA4) 
 
-**ToDo: Life Cycle vs Acquisition Process**
+Eine genauere Beschreibung der Rollen ist in folgender Tabelle zu sehen:
+
+![](https://drive.google.com/uc?export=view&id=14wu8SsTRNv7PQO1zeV5QmsNZzdj-256o)
 
 ## Phase 4 - How do you make money off your product?
 

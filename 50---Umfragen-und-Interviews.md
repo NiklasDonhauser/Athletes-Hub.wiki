@@ -95,60 +95,69 @@ Fünf Personen gaben an für bis zu drei Dienstleistungen, eine Person für mehr
 
 ## PMR - Feedback Umfrage
 
-Es wurden insgesamt vier Personen (3 w / 1 m) befragt. Diese Umfrage ähnelt sich hinsichtlich der Demographie und Psychographie mit der PMR-Fragebogen-Umfrage, jedoch wurde zusätzlich nach Feedback zu unserer Idee (High Level Product Specification, Quantified Value und Full Life Cycle Use Case) gefragt. Die Umfrage wurde über WhatsApp-VoiceCalls und Discord-Voicecalls durchgeführt, wobei Notizen in Form von Customer Forms erstellt wurden. 
+Es wurden insgesamt vier Personen (3 w / 1 m) befragt. Diese Umfrage ähnelt sich hinsichtlich der Demographie und Psychographie mit der PMR-Fragebogen-Umfrage, jedoch wurde zusätzlich nach Feedback zu unserer Idee (High Level Product Specification, Quantified Value und Full Life Cycle Use Case) gefragt. Die Umfrage wurde über WhatsApp-VoiceCalls und Discord-Voicecalls durchgeführt, wobei Notizen in Form von Customer Forms erstellt wurden. Die Customer Forms können hier als PDF eingesehen werden: [Customer Forms PDF](https://drive.google.com/file/d/1xwiEEkwn_O-ZEHeXgtdumN2Y2rjg2Opa/view?usp=drive_link)
 
-### Customer Form 1
+### Priorities 
 
-**Demographie**
-| gender | age | education | geography | job | income | mobility |
-| --- | --- | --- | --- | --- | --- | --- |
-| female | 26 | Bachelor degree | village | student | sidejob (500 €) | own car |
+Als zusätzliche Erkenntnis zu den bisherigen PMR-Ergebnissen konnten wir die jeweiligen Prioritäten der vier Customer identifizieren und gewichten.
 
-
-**Psychographie**
-| background | motivation | aspiration | hobbies | training-time | problems during training |
-| --- | --- | --- | --- | --- | --- |
-| came to shootingsport throiugh family | intrinsic, feeling of having talent | be one of the best semi-profis, find a way to combine university life with sport | shooting, gaming | 5-10h a week | displeasure, feeling too much pressure |
-
-
-**Personal**
-| Proxy Products | Watering Holes |
-| --- | --- |
-| IDA, Journaling (Paper) | shooting range (locally -> once a week), social media (Instagram -> every day), university (4 days a week) |
-
-
-**Day in Life**
-uni day:
-drive to university, do stuff, drive back home, work, sleep
-
-training day:
-probably uni before, come to shooting range, change, decide what to shoot and what to train, execute, documenting (+ analysing)
-bavarian team training: all day long training with coaches (they say what to do), sometimes a bit boring if its plain shooting just to get some shots done. Midday pause and after 16h training day stops, then to hotel room, get clean, all athletes gather and go to eat. sometimes some gather and play boardgames or cardgames (preferably Wizard)
-
-
-**Priorities**
+**Customer 1**
 | Prio | Description | weight |
 |---|---|---|
 | 1 | Sport-Life-Balance | 0.4 |
 | 2 | Having fun at the shooting range | 0.3 |
 | 3 | Good results | 0.3 |
 
+**Customer 2**
+| Prio | Description | weight |
+|---|---|---|
+| 1 | University | 0.4 |
+| 2 | Sport-Life-Balance | 0.35 |
+| 3 | Getting better | 0.25 |
 
-**Feedback**
-on High Level Product Specification:
-likes the features (finally not waiting for a coach to help out with games), especially the remote function (mostly training alone). Will there be more games, how does result tracking work. 
+**Customer 3**
+| Prio | Description | weight |
+|---|---|---|
+| 1 | University | 0.5 |
+| 2 | Sport (shooting) | 0.4 |
+| 3 | Sport (equestrian) | 0.1 |
 
-on Quantified Value:
-Would make training more entertaining if its time for a fun training session (training alone).
-Session can be more efficient because no third person needed (training together)
+**Customer 4**
+| Prio | Description | weight |
+|---|---|---|
+| 1 | Family & Friends | 0.5 |
+| 2 | University | 0.3 |
+| 3 | Sport | 0.2 |
 
-on Full Life Cycle Use Case:
-see some post on social media, maybe flyer on championship or competition, google what it is (social-media channel!), download, test it out. If it looks + feels good righ away → good chance to continue using the product. Every now and then random challenges (first with friends, maybe try out the random ones). Get catched with win-statistics and try to rank up. 
+### Feedback
+
+**on High Level Product Specification:**
+- Customer 1: likes the features (finally not waiting for a coach to help out with games), especially the remote function (mostly training alone). Will there be more games, how does result tracking work. 
+- Customer 2: Likes it very much that she can train at her shooting range without a coach or other shooters; Thinks it could be a good application for preparing for competitions when you can train against someone else; (There could be a feature where you can train with someone remotely under simulated competition rules); Would add more variety to the training
+- Customer 3: likes the “challenge (random) person” the most 
+- Customer 4: nice idea (likes the feature of the remote challenge), but doesn’t know how the input could work best
 
 
-**Thoughts, Conclusions, Questions from user**
-- How to get results in to app
-- Payment: likes to use it for free, but certain features can be behind paywall (for cool stats or games user would pay)
+**on Quantified Value:**
+- Customer 1: Would make training more entertaining if its time for a fun training session (training alone); Session can be more efficient because no third person needed (training together)
+- Customer 2: Doesn’t see the higher efficiency in training (time saving); But thinks that with the app the training would be more motivating
+- Customer 3: personally would benefit from the app, because training wouldn’t be lonely
+- Customer 4: would need to test it to see if it has a positive effect on efficient training, could see the higher motivation for training in general with the app
+
+
+**on Full Life Cycle Use Case:**
+- Customer 1: see some post on social media, maybe flyer on championship or competition, google what it is (social-media channel!), download, test it out. If it looks + feels good righ away → good chance to continue using the product. Every now and then random challenges (first with friends, maybe try out the random ones). Get catched with win-statistics and try to rank up. 
+- Customer 2: Notices the product through social media (Posts, stories of friends)/Maybe flyers, posters; Test of the application; Pay for the subscription; Uses the application during training
+- Customer 3: Ads through Instagram; One-time payment (best case would be a trial time)
+- Customer 4: sees ad somewhere or hears from friends, looks it up, wants a free version to test, test it for a few days, maybe not every training session. Doesn’t know if a payment for more features or at all would be a reason to not use it anymore.
+
+
+**Thoughts, Conclusions, Questions from users**
+- How to get results in to app (Customer 1)
+- Payment: likes to use it for free, but certain features can be behind paywall (for cool stats or games user would pay) (Customer 1)
+- Generally, thinks that this application would be a good idea (Customer 2)
+- stresses the payment question (Customer 4)
+- is considering to stop the sport on high level and notes that a payment or abo would probably too much for the usage (Customer 4)
 
 
 ## Design-Umfrage
