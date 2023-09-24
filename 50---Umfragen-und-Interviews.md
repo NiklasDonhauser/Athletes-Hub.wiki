@@ -93,6 +93,63 @@ Als weitere Apps oder Webseiten, die sich mit dem Schießsport beschäftigen, wu
 
 Fünf Personen gaben an für bis zu drei Dienstleistungen, eine Person für mehr als drei Dienstleistungen und eine Person für keine Dienstleistung Geld auszugeben. Als bevorzugtes Zahlungsmodell wurde dreimal ein Einmaliger Kauf, zweimal ein Abonnement, einmal ein Einmaliger Kauf mit Testphase und einmal ein werbefinanziertes Modell genannt.
 
+## PMR - Feedback Umfrage
+
+Es wurden insgesamt vier Personen (3 w / 1 m) befragt. Diese Umfrage ähnelt sich hinsichtlich der Demographie und Psychographie mit der PMR-Fragebogen-Umfrage, jedoch wurde zusätzlich nach Feedback zu unserer Idee (High Level Product Specification, Quantified Value und Full Life Cycle Use Case) gefragt. Die Umfrage wurde über WhatsApp-VoiceCalls und Discord-Voicecalls durchgeführt, wobei Notizen in Form von Customer Forms erstellt wurden. 
+
+### Customer Form 1
+
+**Demographie**
+| gender | age | education | geography | job | income | mobility |
+| --- | --- | --- | --- | --- | --- | --- |
+| female | 26 | Bachelor degree | village | student | sidejob (500 €) | own car |
+
+
+**Psychographie**
+| background | motivation | aspiration | hobbies | training-time | problems during training |
+| --- | --- | --- | --- | --- | --- |
+| came to shootingsport throiugh family | intrinsic, feeling of having talent | be one of the best semi-profis, find a way to combine university life with sport | shooting, gaming | 5-10h a week | displeasure, feeling too much pressure |
+
+
+**Personal**
+| Proxy Products | Watering Holes |
+| --- | --- |
+| IDA, Journaling (Paper) | shooting range (locally -> once a week), social media (Instagram -> every day), university (4 days a week) |
+
+
+**Day in Life**
+uni day:
+drive to university, do stuff, drive back home, work, sleep
+
+training day:
+probably uni before, come to shooting range, change, decide what to shoot and what to train, execute, documenting (+ analysing)
+bavarian team training: all day long training with coaches (they say what to do), sometimes a bit boring if its plain shooting just to get some shots done. Midday pause and after 16h training day stops, then to hotel room, get clean, all athletes gather and go to eat. sometimes some gather and play boardgames or cardgames (preferably Wizard)
+
+
+**Priorities**
+| Prio | Description | weight |
+|---|---|---|
+| 1 | Sport-Life-Balance | 0.4 |
+| 2 | Having fun at the shooting range | 0.3 |
+| 3 | Good results | 0.3 |
+
+
+**Feedback**
+on High Level Product Specification:
+likes the features (finally not waiting for a coach to help out with games), especially the remote function (mostly training alone). Will there be more games, how does result tracking work. 
+
+on Quantified Value:
+Would make training more entertaining if its time for a fun training session (training alone).
+Session can be more efficient because no third person needed (training together)
+
+on Full Life Cycle Use Case:
+see some post on social media, maybe flyer on championship or competition, google what it is (social-media channel!), download, test it out. If it looks + feels good righ away → good chance to continue using the product. Every now and then random challenges (first with friends, maybe try out the random ones). Get catched with win-statistics and try to rank up. 
+
+
+**Thoughts, Conclusions, Questions from user**
+- How to get results in to app
+- Payment: likes to use it for free, but certain features can be behind paywall (for cool stats or games user would pay)
+
 
 ## Design-Umfrage
 
