@@ -429,7 +429,7 @@ Vorgestellt von Benni:
 |                              |                                     |
 | ---------------------------- | ----------------------------------- |
 | Datum                        | 18.09.2023                          |
-| Dauer                        | 11:00 - 13:00	-> 2h                |
+| Dauer                        | 11:00 - 12:00	-> 1h                |
 | Meeting-Leitung              | Niklas Donhauser                    |
 | Schriftführer*in             | Benedikt Strasser                   |
 | Teilnehmende                 | Sabrina Hößl, Christoph Wührl       |
