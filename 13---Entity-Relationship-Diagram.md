@@ -107,13 +107,13 @@ Diese Werte sind in allen Entitäten enthalten.
 
 ## Grafische Darstellung der Datenstruktur
 
-![Entity Relationship Diagram made with PlantText](http://www.plantuml.com/plantuml/svg/pLNVIyCm47xlNv5txVymcJ86AiBca_YGBOSUv4T9Bk1O-xzxhQrfimaLOTYNPVbwb---kozT19AUej65u0Si8Ht4rakqQD_kBFc3E3AKdgj0dY4XK4tsotBwsgqa46BlWN_L3Pq3OwKoi1oInm1-hOeKW66FbKOBGGZr_QV8CdR5jCiS0AkcsyV-f5hOg7KZX7K48U4scXtubrVE2Hvxf2cAiKnB7NU9sB_GQTZVCxLPwkKrFNF22rQIaZEjIil3epHm2eAHgC-sm9aAU8NENenr6ezXE9OksdFWktF47BPeu1uDqWDgZM5ENx8sT_GSTpg7sW6jf2VaK6bfhKv6k3T5o-7h-7xaHrOGJod3EDkr65pGrzbansr-jCQ6e5fgD3lck9BcykRuesepcZTJtkxTLewLaxgxJtWTVg5-5x2s2ZvEv6TWgdxdtgOko-aLdh2wBcDLPZTN5ZhoL8RaNUtW1LZLVZy-0G00)
+![Entity Relationship Diagram made with PlantText](http://www.plantuml.com/plantuml/svg/pLHDJyCm3BttL_WE_Gz30qsJ025jd127RB70KZwgn96OrlvtqjAIDXjIkGnsQPONEyz-Vbbu5ew3LWKQ9Zx0rWaoPDxk3Bi370iO_QuykmW1a9pib-NqsArW1DWxZ5zvm-V0KCaCB8VamQDRoo85aDzJfSYW1v3VVueiOrT8kym1D7AwVUnlgi44fHe0OnbzmatGEtGlhm2H2VL8KnJTjs_JKeLT8lOl-ZJixoErMTtBQtgE2IzOIKeUQLLA71w5nbCGjI1rLWAhAumhikPYhDDu3CEnjC6S0z-jvSXXInhlIHC_a5BaP-YIozpHir7f76e7j1AEAOOAmsjvCiAzALeENzVt8p-o0Zob3EDirp2ueA-poQxR_6YD3MErLAHtaUDAwBynn_okpTTalhfp-z-TRVkria9r3qvS-r_8qmMiZSIF4tqYC9MditTJb-NqZKzONPUXAhEdBGiTcIv3SjcB1HePjFe4)
 
 <!---
     Source code für das Diagram:
 
-    @startuml
-    entity TrainingEntry {
+@startuml
+entity TrainingEntry {
             +string  id
             --
             +Date  createdAt
@@ -170,6 +170,7 @@ Diese Werte sind in allen Entitäten enthalten.
             +Date  updatedAt
         -string  creatorId
         -string[]  participantIds
+        +Disciplines  discipline
         +number  shootingTimeLimitMillis
         +number  startTimeMillis | null
             +StepGoal[]  steps
@@ -181,6 +182,6 @@ Diese Werte sind in allen Entitäten enthalten.
     User ||-up- ClubDiscipline
     User }|-- Competition
     User }|-- StepClimbingGame
-    @enduml
+@enduml
 
 --->
