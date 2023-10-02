@@ -457,6 +457,48 @@ Vorgestellt von Benni:
 
 <hr>
 
+## Meeting XVI (26.09.2023) - Endpräsentation
+
+|                              |                                     |
+| ---------------------------- | ----------------------------------- |
+| Datum                        | 26.09.2023                          |
+| Dauer                        | 17:00 - 19:00	-> 2h                |
+| Meeting-Leitung              | Sabrina Hößl                        |
+| Schriftführer*in             | Christoph Wührl                     |
+| Teilnehmende                 | Benedikt Strasser, Niklas Donhauser |
+
+## Topic 1: Aktueller Stand
+
+- Treppensteigen-Spiel 
+- Statistiken
+  - Filter Optionen
+  - Scroll oder letzten 5 Notizen
+
+## Topic 2: Probleme
+
+- Passwort vergessen
+  - Ausgeblendet, 
+- Disziplin entfernen
+  - Update der Disziplin
+- Trainingsdaten entfernen
+  - Entfernbar machen
+- Artefakte bei den Buttons
+  - Kommt vom Gerät / Eigene Skalierung
+- Neues Spiel anlegen
+  - Design Entscheidungen noch verbessern.
+
+## Topic 3: Stufenschießen 
+- Wie viele Stufen
+  - Umfrage
+- was macht man bei den Stufen
+  - Umfrage
+
+## Topic 4: Zukunft
+- Abschlusspräsentation
+- Video zum präsentieren
+- Usability Test (vor bzw. nach Abschlusspräsentation)
+
+<hr>
 
 
 
