@@ -100,6 +100,7 @@ Diese Werte sind in allen Entitäten enthalten.
 | updatedAt           | Date                                          | Nein        | Ja       |
 | creatorId `FK`      | string                                        | Nein        | Ja       |
 | participantIds `FK` | string[]                                      | Nein        | Ja       |
+| dicipline           | Diciplines                                    | Nein        | Ja       |
 | shootingtimeMillis  | number                                        | Nein        | Ja       |
 | startTimeMillis     | number                                        | Nein        | Nein     |
 | steps               | stepGoals[]                                   | Nein        | Ja       |
