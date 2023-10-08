@@ -500,7 +500,57 @@ Vorgestellt von Benni:
 
 <hr>
 
+## Meeting XVII (02.10.2023) - Endpräsentation II
 
+|                              |                                     |
+| ---------------------------- | ----------------------------------- |
+| Datum                        | 02.10.2023                          |
+| Dauer                        | 11:00 - 13:00	-> 2h                |
+| Meeting-Leitung              | Christoph Wührl                     | 
+| Schriftführer*in             | Benedikt Strasser                   |
+| Teilnehmende                 | Sabrina Hößl, Niklas Donhauser      |
+
+## Topic 1: Aktueller Stand
+
+- Statistik, Filter und Prozentuale K / D
+
+## Topic 2: Stufenschießen
+
+- Werte in Google Docs
+- Schießen mit Dezimalzahl 10.5 (nicht relevant für die Datenbank)
+- Update Datenbank-Model mit Disziplin
+
+## Topic 3: Terminsprechstunde
+
+- E-Mail an Jakob Sprechstunde, Hinweis auf Abschlusspräsentation, da dort Kurs
+
+## Meeting XVII (08.10.2023) - Endpräsentation III
+
+|                              |                                     |
+| ---------------------------- | ----------------------------------- |
+| Datum                        | 08.10.2023                          |
+| Dauer                        | 19:00 - 22:00	-> 3h                |
+| Meeting-Leitung              | Christoph Wührl                     | 
+| Schriftführer*in             | Benedikt Strasser                   |
+| Teilnehmende                 | Sabrina Hößl, Niklas Donhauser      |
+
+## Topic 1: Aktueller Stand
+
+- Competition falsche Punkte
+  - 40/60 Schuss -> Freie Eingabe der Serien-Werte
+- Statistik: von-bis (DatePicker)
+- Stufenschießen 
+  - Wer ist dabei, Spielleiter ist nicht dabei -> besser Visualisieren
+  - Gewinner wer alle Stufen hat | Wenn Zeit aus -> Höchste Stufe gewinnt
+
+## Topic 2: Endpräsentation
+
+- Verbesserung der Präsentation
+- Erstellen von Technologie und Projektmanagement, MIT GLS
+- Farbdiskussion
+
+
+<hr>
 
 
 
