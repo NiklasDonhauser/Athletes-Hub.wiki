@@ -552,8 +552,84 @@ Vorgestellt von Benni:
 
 <hr>
 
+## Meeting XVII (20.10.2023) - Endpräsentation und Nutzerstudie
 
+|                              |                                     |
+| ---------------------------- | ----------------------------------- |
+| Datum                        | 20.10.2023                          |
+| Dauer                        | 10:00 - 12:00	-> 2h                |
+| Meeting-Leitung              | Benedikt Strasser
+| Schriftführer*in             | Sabrina Hößl                   |
+| Teilnehmende                 | Niklas Donhauser, Christoph Wührl                     |       |
 
+## Topic 1: Aktueller Stand
+- Sabrina: Figma Design Prototyp
+- Benedikt: Feste Punkte -> selber eintippen
+  - Trainingsdaten entfernen.
+
+- Christoph: Enddatum bei Filtern
+  - Code wird gepushed heute 
+- Niklas: Wiki und Studie
+
+## Topic 2: Nutzerstudie
+- Nutzerstudie: 24.10 - 26.10
+- Anwendung: Sonntag Abend: Alpha Version
+- Anpassen der Umfrage
+- Aufbau der Studie, was wird getestet
+
+<hr>
+
+## Meeting XVIII (23.10.2023) - Nutzerstudie
+
+|                              |                                     |
+| ---------------------------- | ----------------------------------- |
+| Datum                        | 23.10.2023                          |
+| Dauer                        | 18:00 - 19:00	-> 1h                |
+| Meeting-Leitung              | Benedikt Strasser
+| Schriftführer*in             | Sabrina Hößl                   |
+| Teilnehmende                 | Niklas Donhauser, Christoph Wührl                     |       |
+
+## Topic 1: Aktueller Stand
+
+- Probleme bei Statistik
+  - Bugfix und andere Lösungswege besprochen
+
+## Topic 2: Studie:
+- Daten mocken oder immer mehr als 2 Stück erzeugen
+- Mittwoch 2 Personen
+- Donnerstag 5 Personen
+- Freitag 3-4 Personen
+
+## Topic 3: Präsi
+- Benni übernimmt Folie
+- Folie für Studie
+<hr>
+
+## Meeting XIX (24.10.2023) - Endpräsentation und Nutzerstudie
+
+|                              |                                     |
+| ---------------------------- | ----------------------------------- |
+| Datum                        | 24.10.2023                          |
+| Dauer                        | 18:00 - 22:00	-> 4h                |
+| Meeting-Leitung              | Benedikt Strasser
+| Schriftführer*in             | Sabrina Hößl                   |
+| Teilnehmende                 | Niklas Donhauser, Christoph Wührl                     |       |
+
+## Topic 1: Aktueller Stand
+
+- Probleme bei Statistik
+  - Daten werden nicht geladen -> Fehler durch Funktionen zu früh aufgerufen wurden (Fix durch Arrowfunctions, etc.)
+- Fix von fehlerhafter Anzeige
+- Einbau des neuen Designs
+
+## Topic 2: Testlauf
+- Probleme bei Serien entdeckt
+- Daten sollen selbst eingetragen werden.
+- Small Layout fixes
+- Infotexte in Issue
+- Account mit Daten sollen für die Studie verwendet werden
+
+<hr>
 
 ## Projekt Meeting I (11.07.2023) - Thema Präsentation & Rücksprache
 
