@@ -201,8 +201,26 @@ Frage: "Welche der Farben verbindest du mit dem Sportschießen? | Which colour d
 
 ## Schießspiel-Umfrage
 
-Diese Umfrage wurde über Instagram mit dem Frage-Antwort-Sticker durchgeführt. Es nahmen 30 Personen teil, wobei mehrere Schießspiele gleichzeitig genannt werden konnten.
+Diese Umfrage wurde über Instagram mit dem Frage-Antwort-Sticker durchgeführt. Es nahmen 30 Personen teil, wobei mehrere Schießspiele gleichzeitig genannt werden konnten. Insgesamt wurden 41 Antworten gegeben.
 
 Frage: "Falls ihr im Training Schießspiele einbringt, welche sind eure Favoriten? | If you do some training/shooting games in your training, which ones are your favorite?"
 
-**ToDo: Auswertung**
+Einzelne Schießspiele wurden mit unterschiedlichen Namen genannt (z.B. "Pyramidenschießen", "Stufenschießen", "Nürburgring"). Deshalb wurden alle Antworten in der Auswertung codiert und unter einem einheitlichen Namen zusammengefasst. 
+
+| Schießspiel | Nennungen |
+| --- | --- |
+| Treppensteigen | 7 |
+| Tennis | 7 |
+| Treppensteigen | 7 |
+| Schusswert-Ansage | 6 |
+| Fuchs & Hase | 6 |
+| Equipment-Verlieren | 4 |
+| Mensch Ärgere Dich Nicht | 4 |
+| Schießopoly | 1 |
+| Autorennen | 1 |
+| Trainingsbuddy | 1 |
+| Uno | 1 |
+| Speed-Shooting | 1 |
+| Dart | 1 |
+| Mario Kart | 1 |
+
