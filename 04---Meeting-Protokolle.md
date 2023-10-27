@@ -631,7 +631,7 @@ Vorgestellt von Benni:
 
 <hr>
 
-## Meeting XXI (27.10.2023) - Ergebnisse Nutzerstudie
+## Meeting XXII (27.10.2023) - Ergebnisse Nutzerstudie
 
 |                              |                                     |
 | ---------------------------- | ----------------------------------- |
@@ -641,14 +641,14 @@ Vorgestellt von Benni:
 | Schriftführer*in             | Sabrina Hößl                   |
 | Teilnehmende                 | Niklas Donhauser, Christoph Wührl                     |       |
 
-### Nutzerstudie Ergebnisse 
+### Topic 1: Nutzerstudie Ergebnisse 
 - Probleme bei Verein hinzufügen.
 - Statistik 2 Leute, haben die falsche Kategorie gewählt.
 - Fehler als Zuschauer
 - Schriftgröße etwas zu klein für Restzeit
 - 
 
-### Readme
+### Topic 2: Readme
 Anmerkungen zum Wiki:
 - "02 Erste Schritte"
   - ist leer
@@ -669,6 +669,13 @@ Bennis Anmerkungen README:
 - CICD erklären
 - Development Sektion hinzufügen
 - License
+
+### Topic 3: Ausführlich Diskussion Gendern
+- Welche Methode ist die beste
+
+### Topic 4: Themenaufteilung
+- Verteilung der letzten Themen
+ 
 <hr>
 
 ## Projekt Meeting I (11.07.2023) - Thema Präsentation & Rücksprache
