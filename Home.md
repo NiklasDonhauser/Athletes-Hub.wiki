@@ -1,9 +1,5 @@
 # Welcome to the Athletes-Hub wiki!
 
-ToDo (Sabi):
-- [ ] Recap GSL
-- [ ] Update High Level Specification
-
 
 ## Fortschritt:
 
