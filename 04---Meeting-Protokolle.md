@@ -386,7 +386,7 @@ Vorgestellt von Benni:
 
 <hr>
 
-## Meeting XIV (11.09.2023) - Weiteres Vorgehen
+## Meeting XIV (11.09.2023) - Weiteres Vorgehen II
 
 |                              |                                     |
 | ---------------------------- | ----------------------------------- |
@@ -424,7 +424,7 @@ Vorgestellt von Benni:
 
 <hr>
 
-## Meeting XV (18.09.2023) - Weiteres Vorgehen
+## Meeting XV (18.09.2023) - Weiteres Vorgehen III
 
 |                              |                                     |
 | ---------------------------- | ----------------------------------- |
@@ -524,7 +524,7 @@ Vorgestellt von Benni:
 
 - E-Mail an Jakob Sprechstunde, Hinweis auf Abschlusspräsentation, da dort Kurs
 
-## Meeting XVII (08.10.2023) - Endpräsentation III
+## Meeting XVIII (08.10.2023) - Endpräsentation III
 
 |                              |                                     |
 | ---------------------------- | ----------------------------------- |
@@ -552,7 +552,7 @@ Vorgestellt von Benni:
 
 <hr>
 
-## Meeting XVII (20.10.2023) - Endpräsentation und Nutzerstudie
+## Meeting XIX (20.10.2023) - Endpräsentation und Nutzerstudie
 
 |                              |                                     |
 | ---------------------------- | ----------------------------------- |
@@ -579,7 +579,7 @@ Vorgestellt von Benni:
 
 <hr>
 
-## Meeting XVIII (23.10.2023) - Nutzerstudie
+## Meeting XX (23.10.2023) - Nutzerstudie
 
 |                              |                                     |
 | ---------------------------- | ----------------------------------- |
@@ -605,12 +605,12 @@ Vorgestellt von Benni:
 - Folie für Studie
 <hr>
 
-## Meeting XIX (24.10.2023) - Endpräsentation und Nutzerstudie
+## Meeting XXI (24.10.2023) - Endpräsentation und Nutzerstudie
 
 |                              |                                     |
 | ---------------------------- | ----------------------------------- |
 | Datum                        | 24.10.2023                          |
-| Dauer                        | 18:00 - 22:00	-> 4h                |
+| Dauer                        | 18:00 - 22:30	-> 4h 30min                |
 | Meeting-Leitung              | Benedikt Strasser
 | Schriftführer*in             | Sabrina Hößl                   |
 | Teilnehmende                 | Niklas Donhauser, Christoph Wührl                     |       |
