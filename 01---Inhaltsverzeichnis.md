@@ -4,7 +4,6 @@ Notiz: Reihenfolge kann/wird noch geändert
 
 0. [Home](Home)
 1. [Inhaltsverzeichnis](01---Inhaltsverzeichnis)
-2. [Erste Schritte](02---Erste-Schritte)
 3. [Sportschießen](03---Sportschießen)
     1. [Kurze Einführung in das Sportschießen](03---Sportschießen#kurze-einführung-in-das-sportschießen)
     2. [Luftgewehr und Luftpistole](03---Sportschießen#luftgewehr-und-luftpistole)
@@ -66,7 +65,7 @@ Notiz: Reihenfolge kann/wird noch geändert
     4. [Use Case 4: Trainingsdaten Hinzufügen](13---Use-Cases#use-case-4-trainingsdaten-hinzufügen)
     5. [Use Case 5: Neues Spiel beginnen](13---Use-Cases#use-case-5-neues-spiel-beginnen)
     6. [Use Case 6: Statistiken](13---Use-Cases#use-case-6-statistiken)
-14. [Figma Prototyp](14---Figma-Prototyp)
+14. [Prototypen](14---Figma-Prototypen)
 15. [Team und Aufgabenbereiche](15---Team-und-Aufgabenbereiche)
     1. [Team](15---Team-und-Aufgabenbereiche#team)
     2. [Aufgabenbereiche](15---Team-und-Aufgabenbereiche#aufgabenbereiche)
@@ -78,6 +77,5 @@ Notiz: Reihenfolge kann/wird noch geändert
     4. [Schießspiel-Umfrage](17---Umfragen-und-Interviews#schießspiel-umfrage)
 18. [Nutzerstudie](18---Nutzerstudie)
 19. [Glossar](19---Glossar)
-20. [Nutzerstudie](20---Zusammenfassung-und-Ausblick)
 21. [Abbildungsverzeichnis](21---Abbildungsverzeichnis)
 22. [Literaturverzeichnis](22---Literaturverzeichnis)

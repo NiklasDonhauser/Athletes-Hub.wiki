@@ -35,18 +35,12 @@
 | **Aufgabe**                    | **Beschreibung**                                                                                                          | **Zuständige Person** |
 |--------------------------------|---------------------------------------------------------------------------------------------------------------------------|-----------------------|
 | Datenbank                      | Erstellung, Erweiterung und Aufbau der Firebase Datenbank.                                                                | Benedikt Strasser     |
-| User Interface                 | Aussehen und Benutzerfreundlichkeit von Athletes Hub                                                                      | Christoph Wührl       |
-| Sicherheit                     | Einloggen, Speicherung der Daten, Kritische Systeme                                                                       |                       |
+| User Interface / Prototypen              | Aussehen und Benutzerfreundlichkeit von Athletes Hub und Entwicklung von Prototypen.                                                                     | Christoph Wührl & Sabrina Hößl       |
 | Projekt Management             | Meeting Protokolle, Planung und Dokumentation                                                                            | Niklas Donhauser      |
 | MIT GLS Aufarbeitung           | Aufarbeitung, Anpassung und Integration der Erkenntnisse aus dem MIT GLS                                                   | Sabrina Hößl          |
 | Einführung in den  Schießsport | Erklären von Regeln, Equipment und Turnieren im Schießsport                                                                | Sabrina Hößl          |
-| Prototypen                     | Erstellen der ersten Prototypen mit Axure/ Figma                                                                          | Christoph Wührl       |
 | Nutzeranforderungen            | Erstellen von Use Cases, Requirement Document, Personas,  Hierarchical Task Analysis, ER-diagram und Competition Analysis | Niklas Donhauser      |
-| Startseite und  Navigation     | Erstellen der Startseite und der Navigation in Athletes Hub                                                               |                       |
-| Nutzerprofil                   | Anlegen und Verwalten des eigenen Nutzerprofils                                                                           |                       |
-| Statistik                      | Erstellen einer Statistik, Darstellung der Daten und Datenverwaltung                                                      |                       |
-| Challenges                     | Erstellen, Spielen und Speicherung von Challenges                                                                         |                       |
-| Games                          | Erstellen, Spielen, Speicherung, Interaktionen mit anderen Spielern                                                       |                       |
-| Nutzerstudie                   | Planung, Umsetzung und Auswertung der Nutzerstudie um den finalen Prototypen zu bewerten                                   |                       |
+| Nutzerstudie                   | Planung, Umsetzung und Auswertung der Nutzerstudie um den finalen Prototypen zu bewerten                                   | Christoph Wührl & Sabrina Hößl|  
+| Programmierung | Entwicklung der Anwendung.  | Benedikt Strasser & Christoph Wührl  |                   
 
 **Notiz** Alle Aufgaben wurden als Team bearbeitet und die zuständige Person, stellt hierbei immer die oder den Hauptverantwortliche*n dar.

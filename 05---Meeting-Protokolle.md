@@ -631,6 +631,46 @@ Vorgestellt von Benni:
 
 <hr>
 
+## Meeting XXI (27.10.2023) - Ergebnisse Nutzerstudie
+
+|                              |                                     |
+| ---------------------------- | ----------------------------------- |
+| Datum                        | 27.10.2023                          |
+| Dauer                        | 13:00 - 15:00	-> 2h                |
+| Meeting-Leitung              | Benedikt Strasser
+| Schriftführer*in             | Sabrina Hößl                   |
+| Teilnehmende                 | Niklas Donhauser, Christoph Wührl                     |       |
+
+### Nutzerstudie Ergebnisse 
+- Probleme bei Verein hinzufügen.
+- Statistik 2 Leute, haben die falsche Kategorie gewählt.
+- Fehler als Zuschauer
+- Schriftgröße etwas zu klein für Restzeit
+- 
+
+### Readme
+Anmerkungen zum Wiki:
+- "02 Erste Schritte"
+  - ist leer
+- "03 Sportschießen"
+  - Spiele haben keine Beschreibungen (über Quellen)
+- "04 MIT GSL"
+  - Phase 5 ist leer
+- "05 Meeting Protokolle"
+  - Protokolle hören bei 7.9. auf
+- "09 Work Breakdown Structure"
+ - ist leer, finde ich auch nicht unbedingt nötig
+- "14 Figma Prototyp"
+  - Als SVG/PDF einfügen?
+
+Bennis Anmerkungen README:
+- Auf Wiki verweisen
+- Auf Kanban board verweisen
+- CICD erklären
+- Development Sektion hinzufügen
+- License
+<hr>
+
 ## Projekt Meeting I (11.07.2023) - Thema Präsentation & Rücksprache
 
 |                   |                                     |

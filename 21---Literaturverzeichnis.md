@@ -6,6 +6,8 @@
 
 [3] Stanton, N. A. (2006). Hierarchical task analysis: Developments, applications, and extensions. Applied ergonomics, 37(1), 55-79.
 
+[4] Tausworthe, R. C. (1979). The work breakdown structure in software project management. Journal of Systems and Software, 1, 181-186.
+
 
 # Softwareverzeichnis
 [a] gepser.(2022,December 05). markdown-progress. GitHub. https://github.com/gepser/markdown-progress
