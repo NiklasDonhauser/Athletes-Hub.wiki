@@ -365,7 +365,7 @@ Vorgestellt von Benni:
 
 <hr>
 
-## Meeting XIII (07.09.2023) - Weiteres Vorgehen
+## Meeting XIII (07.09.2023) - Wiki Fortschritt
 
 |                   |                                     |
 | ----------------- | ----------------------------------- |
@@ -386,7 +386,7 @@ Vorgestellt von Benni:
 
 <hr>
 
-## Meeting XIV (11.09.2023) - Weiteres Vorgehen II
+## Meeting XIV (11.09.2023) - Issues
 
 |                              |                                     |
 | ---------------------------- | ----------------------------------- |
@@ -424,7 +424,7 @@ Vorgestellt von Benni:
 
 <hr>
 
-## Meeting XV (18.09.2023) - Weiteres Vorgehen III
+## Meeting XV (18.09.2023) - ER - Diagram
 
 |                              |                                     |
 | ---------------------------- | ----------------------------------- |
@@ -457,7 +457,7 @@ Vorgestellt von Benni:
 
 <hr>
 
-## Meeting XVI (26.09.2023) - Endpräsentation
+## Meeting XVI (26.09.2023) - Stufenschießen
 
 |                              |                                     |
 | ---------------------------- | ----------------------------------- |
@@ -500,7 +500,7 @@ Vorgestellt von Benni:
 
 <hr>
 
-## Meeting XVII (02.10.2023) - Endpräsentation II
+## Meeting XVII (02.10.2023) - Statistik
 
 |                              |                                     |
 | ---------------------------- | ----------------------------------- |
@@ -524,7 +524,7 @@ Vorgestellt von Benni:
 
 - E-Mail an Jakob Sprechstunde, Hinweis auf Abschlusspräsentation, da dort Kurs
 
-## Meeting XVIII (08.10.2023) - Endpräsentation III
+## Meeting XVIII (08.10.2023) - Endpräsentation
 
 |                              |                                     |
 | ---------------------------- | ----------------------------------- |
@@ -605,7 +605,7 @@ Vorgestellt von Benni:
 - Folie für Studie
 <hr>
 
-## Meeting XXI (24.10.2023) - Endpräsentation und Nutzerstudie
+## Meeting XXI (24.10.2023) - Endpräsentation und Nutzerstudie II
 
 |                              |                                     |
 | ---------------------------- | ----------------------------------- |
@@ -717,7 +717,7 @@ Ideen für App:
 
 * asynchrone Challenge (ähnlich Quizduell)
 * Schießspiel: Tennis, Nürburgring/Stufenschießen
-* Trainingsdokumentatio: Ergebnis, Schusszahl, Kommentare
+* Trainingsdokumentation: Ergebnis, Schusszahl, Kommentare
 * Statistik: Challenge-Statistik (Win-Percentage), Trainings-Statistik (Ergebnis, Schussanzahl), Kommentare
 
 <hr>

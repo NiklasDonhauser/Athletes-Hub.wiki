@@ -101,7 +101,7 @@ Hier werden einige Use Cases erklärt und erläutert.
 
 <hr>
 
-## Use Case 7: Statistiken
+## Use Case 6: Statistiken
 
 | Schritt               | Beschreibung                                                                                                                      |
 | ------------------ | -------------------------------------------------------------------------------------------------------------------------------- |

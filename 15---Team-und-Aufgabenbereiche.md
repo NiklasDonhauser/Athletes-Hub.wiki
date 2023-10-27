@@ -1,4 +1,6 @@
-# Team
+# Team und Aufgabenbereiche
+
+## Team
 
 **Benedikt Strasser**
 
@@ -28,7 +30,7 @@
 
 <hr>
 
-# Aufgabenbereiche
+## Aufgabenbereiche
 
 | **Aufgabe**                    | **Beschreibung**                                                                                                          | **Zuständige Person** |
 |--------------------------------|---------------------------------------------------------------------------------------------------------------------------|-----------------------|

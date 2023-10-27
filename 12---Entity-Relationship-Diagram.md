@@ -79,7 +79,7 @@ Diese Werte sind in allen Entitäten enthalten.
 | updatedAt               | Date                                          | Nein        | Ja       |
 | seriesCount             | number                                        | Nein        | Ja       |
 | shootingTimeLimitMillis | number                                        | Nein        | Ja       |
-| dicipline               | Diciplines                                    | Nein        | Ja       |
+| discipline               | Disciplines                                    | Nein        | Ja       |
 | creatorId `FK`          | string                                        | Nein        | Ja       |
 | participantIds `FK`     | string[]                                      | Nein        | Ja       |
 | startTimeMillis         | number                                        | Nein        | Nein     |
@@ -100,7 +100,7 @@ Diese Werte sind in allen Entitäten enthalten.
 | updatedAt           | Date                                          | Nein        | Ja       |
 | creatorId `FK`      | string                                        | Nein        | Ja       |
 | participantIds `FK` | string[]                                      | Nein        | Ja       |
-| dicipline           | Diciplines                                    | Nein        | Ja       |
+| discipline           | Disciplines                                    | Nein        | Ja       |
 | shootingtimeMillis  | number                                        | Nein        | Ja       |
 | startTimeMillis     | number                                        | Nein        | Nein     |
 | steps               | stepGoals[]                                   | Nein        | Ja       |
