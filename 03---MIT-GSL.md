@@ -6,10 +6,10 @@ _Da dieses Projekt im MIT Global Startup Lab entwickelt wurde, möchten wir eine
 
 ### Idee & Total Adressable Market
 
-Die Idee für Athletes Hub entstand ursprünglich im Gespräch mit Athlet:innen und Trainer:innen des Schießsports. Bei Trainingslagern wird immer wieder zur Auflockerung ein Schießspiel gespielt, welches sich oft an Brettspielen oder Regeln anderer Sportarten orientiert. Zum Beispiel gibt es das sogenannte Stufenschießen, in dem eine Zeitbegrenzung vorgegeben wird und die teilnehmenden Athlet:innen Stufen (=Challenges) antreten. Eine Stufe könnte zum Beispiel sein: "Schieße fünf Schüsse, die eine 10 sind". Für dieses und viele andere Schießspiele braucht es immer eine Dritte Person, die den aktuellen Spielstand überprüft, aktualisiert und ansagt. Diese Dritte Person kann dann ihre eigentliche Tätigkeit (Training oder Coachen) nicht ausführen. Weiterhin müssen Athlet:innen an einem Ort sich versammeln. Somit entstand die Idee einer App für eine digitalisierte und remote ausführbare Trainingsmöglichkeit von Schießspielen. (Mehr Infos zum Sportschießen siehe [Einführung in das Sportschießen](02---Sportschießen))
+Die Idee für Athletes Hub entstand ursprünglich im Gespräch mit Athlet:innen und Trainer:innen des Schießsports. Bei Trainingslagern wird immer wieder zur Auflockerung ein Schießspiel gespielt, welches sich oft an Brettspielen oder Regeln anderer Sportarten orientiert. Zum Beispiel gibt es das sogenannte Stufenschießen, in dem eine Zeitbegrenzung vorgegeben wird und die teilnehmenden Athlet:innen Stufen erklimmen. Eine Stufe könnte zum Beispiel sein: "Schieße fünf Schüsse, die eine 10 sind". Für dieses und viele andere Schießspiele braucht es meist eine dritte Person, die den aktuellen Spielstand überprüft, aktualisiert und ansagt. Diese dritte Person kann dann ihre eigentliche Tätigkeit (Training oder Coachen) nicht ausführen. Weiterhin müssen sich Athlet:innen an einem Ort versammeln. Somit entstand die Idee einer App für eine digitalisierte und remote ausführbare Trainingsmöglichkeit von Schießspielen. (Mehr Infos zum Sportschießen siehe [Einführung in das Sportschießen](02---Sportschießen))
 
 Mit Brainstorming-Sessions konnte diese Idee mit folgenden möglichen Features ausgebaut werden:
-- asynchrone Challenges (User gegen User, individuelle Zeitbegrenzung, Wettkampfmodus nach (inter-)nationalen Regeln)
+- allgemeine Challenges (User gegen User, individuelle Zeitbegrenzung, Wettkampfmodus nach (inter-)nationalen Regeln)
 - Trainingsdokumenation (Datum, Schussanzahl, Kommentare)
 - Statistiken (Win-Lose-Percentage, Durchschnittsergebnise, Trainingsergebnisse, Überblick der abgegebenen Schüsse)
 
@@ -107,7 +107,10 @@ Weiterhin beträgt das Lifetime Value 425 $ für jeden zahlenden User (gerechnet
 
 ## Phase 5 - How do you design & build your product?
 
+Ein erstes Design wurde in Figma erstellt:
+
 ![](https://drive.google.com/uc?export=view&id=14RCPvILNN8BhppgX8HXNHF8Kn_ZWBu4R) 
+
 
 ## Phase 6 - How do you scale your business?
 
