@@ -44,7 +44,7 @@ Die höchste Priorität unserer Zielgruppe ist es, das Training effizienter zu g
 3. Trainingsdokumentation
         - Athlet:innen können ihre Trainingsdokumentation digitalisieren und somit besser einsehen und analysieren
 
-(Abbildung Value Proposition)
+
 ![](https://drive.google.com/uc?export=view&id=1fF8Ro3O3XHVuOQ5Ib1_Y5l20mWhEEHVF)
 
 ### Life Cycle Use Case
