@@ -23,23 +23,23 @@ Folgende Farben wurden im finalen Design verwendet:
 
 ## User Flow
 
-* Home 🠒 Nav-Bar
+* **Home 🠒 Nav-Bar**
 ![](https://drive.google.com/uc?export=view&id=1rgQfGRKH5gYDOMxg9fG99qxj2GJ67GOC)
 
-* Home 🠒 Profil
+* **Home 🠒 Profil**
 ![](https://drive.google.com/uc?export=view&id=1ov6CUXRasHtcS8PvgEQPdUw8z9vgx11U)
 
-* Home 🠒 Trainingsdoku
+* **Home 🠒 Trainingsdoku**
 ![](https://drive.google.com/uc?export=view&id=1IlGN-j4iLhgugyfUPWhMhF4zVkMQkzTi)
 
-* Home 🠒 Übersicht Wettbewerbe & Schießspiele
+* **Home 🠒 Übersicht Wettbewerbe & Schießspiele**
 ![](https://drive.google.com/uc?export=view&id=12YflRbrs5uRRwdpObINvhXslF0yafDZV)
 
-* Home 🠒 Neuer Wettbewerb
+* **Home 🠒 Neuer Wettbewerb**
 ![](https://drive.google.com/uc?export=view&id=1nI0C-UjCrXJcP88WpnJvIACZv9R7p0gu)
 
-* Home 🠒 Neues Schießspiel
+* **Home 🠒 Neues Schießspiel**
 ![](https://drive.google.com/uc?export=view&id=1Qt4MzXLtcIKUdZgJ612YQ3fFc7NMblZg)
 
-* Home 🠒 Statistiken
+* **Home 🠒 Statistiken**
 ![](https://drive.google.com/uc?export=view&id=1W_Frik2Oufx6E-uP0quhY_PyRzeqZbAs)
