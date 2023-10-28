@@ -11,7 +11,7 @@ Im Design wurden zwei Schriftarten verwendet:
 * Audiowide: Hauptschriftart
 * Anek Latin: Infotexte
 
-Folgende Farben wurdem im finalen Design verwendet:
+Folgende Farben wurden im finalen Design verwendet:
 | Farbe als Hexcode | Verwendung |
 | --- | --- |
 | #D46348 | Überschriften + Button |
