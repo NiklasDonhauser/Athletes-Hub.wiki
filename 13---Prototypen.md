@@ -30,29 +30,33 @@ Folgende Farben wurden im finalen Design verwendet:
 ## User Flow
 
 * **Home 🠒 Nav-Bar**
-![](https://drive.google.com/uc?export=view&id=1rgQfGRKH5gYDOMxg9fG99qxj2GJ67GOC)
 Darstellung User Flow vom Home-Screen zur Nav-Bar. Darstellung der Navbar ist für alle Screens gleich.
+![](https://drive.google.com/uc?export=view&id=1rgQfGRKH5gYDOMxg9fG99qxj2GJ67GOC)
+
 
 * **Home 🠒 Profil**
-![](https://drive.google.com/uc?export=view&id=1ov6CUXRasHtcS8PvgEQPdUw8z9vgx11U)
-Darstellung User Flow vom Home-Screen zur Profil-Seite.
+Darstellung User Flow vom Home-Screen zur Profil-Seite.!
+[](https://drive.google.com/uc?export=view&id=1ov6CUXRasHtcS8PvgEQPdUw8z9vgx11U)
+
 
 * **Home 🠒 Trainingsdoku**
-![](https://drive.google.com/uc?export=view&id=1IlGN-j4iLhgugyfUPWhMhF4zVkMQkzTi)
 Darstellung User Flow vom Home-Screen zur Trainingsdokumentation.
+![](https://drive.google.com/uc?export=view&id=1IlGN-j4iLhgugyfUPWhMhF4zVkMQkzTi)
 
 * **Home 🠒 Übersicht Wettbewerbe & Schießspiele**
-![](https://drive.google.com/uc?export=view&id=12YflRbrs5uRRwdpObINvhXslF0yafDZV)
 Darstellung User Flow vom Home-Screen zur Übersicht der Wettkämpfe und Schießspiele, inklusive Darstellung bereits abgeschlossener Wettbewerbe/Schießspiele.
+![](https://drive.google.com/uc?export=view&id=12YflRbrs5uRRwdpObINvhXslF0yafDZV)
 
 * **Home 🠒 Neuer Wettbewerb**
-![](https://drive.google.com/uc?export=view&id=1nI0C-UjCrXJcP88WpnJvIACZv9R7p0gu)
 Darstellung User Flow für die Erstellung und Durchführung eines neuen Wettbewerbs. Die zweite Reihe zeigt den User Flow, nachdem User:innen durch QR-Code oder geteiltem Link dem Wettbewerb beitreten. Der Wettbewerb wird entweder durch das Zeitlimit beendet oder nachdem alle Teilnehmenden ihr Ergebnis eingetragen haben.
+![](https://drive.google.com/uc?export=view&id=1nI0C-UjCrXJcP88WpnJvIACZv9R7p0gu)
+
 
 * **Home 🠒 Neues Schießspiel**
-![](https://drive.google.com/uc?export=view&id=1Qt4MzXLtcIKUdZgJ612YQ3fFc7NMblZg)
 Darstellung User Flow für die Erstellung und Durchführung eines neuen Schießspiels (Treppensteigen). Die zweite Reihe zeigt den User Flow, nachdem User:innen durch einen QR-Code oder geteiltem Link dem Schießspiel beitreten. Das Schießspiel wird entweder durch das Zeitlimit beendet oder nachdem eine teilnehmende Person alle Stufen erfolgreich abgeschlossen hat.
+![](https://drive.google.com/uc?export=view&id=1Qt4MzXLtcIKUdZgJ612YQ3fFc7NMblZg)
+
 
 * **Home 🠒 Statistiken**
-![](https://drive.google.com/uc?export=view&id=1W_Frik2Oufx6E-uP0quhY_PyRzeqZbAs)
 Darstellung User Flow vom Home-Screen zum Statisiken-Screen.
+![](https://drive.google.com/uc?export=view&id=1W_Frik2Oufx6E-uP0quhY_PyRzeqZbAs)
