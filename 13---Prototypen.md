@@ -2,7 +2,9 @@
 
 # Figma Prototyp
 
-[Zum Figma Prototypen](https://www.figma.com/file/hdfoxu2sdJda5zFpyOlXAZ/User-Flow---Athletes-Hub?type=design&node-id=0%3A1&mode=design&t=4olvUK7c4wGFyyzh-1)
+> Bilder für dieses Wiki werden auf eine bestimmte Größe skaliert, um das Design detailliert zu betrachten stellen wir das Figma-Prjekt hier zu Verfügung: [Zum Figma Prototypen](https://www.figma.com/file/hdfoxu2sdJda5zFpyOlXAZ/User-Flow---Athletes-Hub?type=design&node-id=0%3A1&mode=design&t=4olvUK7c4wGFyyzh-1)
+
+
 ## Design Palette
 
 ![](https://drive.google.com/uc?export=view&id=1m-7Y3UxBVXhyHq2pw2DEOI4vesRsyCf3)
