@@ -37,8 +37,8 @@ Darstellung User Flow vom Home-Screen zur Nav-Bar. Darstellung der Navbar ist f�
 
 * **Home 🠒 Profil**
 
-Darstellung User Flow vom Home-Screen zur Profil-Seite.!
-[](https://drive.google.com/uc?export=view&id=1ov6CUXRasHtcS8PvgEQPdUw8z9vgx11U)
+Darstellung User Flow vom Home-Screen zur Profil-Seite
+![](https://drive.google.com/uc?export=view&id=1ov6CUXRasHtcS8PvgEQPdUw8z9vgx11U)
 
 
 * **Home 🠒 Trainingsdoku**
