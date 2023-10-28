@@ -63,7 +63,7 @@ Bei nationalen Meisterschaften und internationalen Wettbewerben folgt auf die Qu
 
 ***
 ## Training
-Im Training versuchen Sportschütz:innen den individuellen Handlungsablauf (Rituale, Zielaufnahme, etc.) zu finden und zu festigen, damit sie in Stresssituationen, wie ein wichtiger Wettkampf, diesen sicher abrufen können. Neben diesen schießtechnischen Training, wird auch oft _Schießspiele_ durchgeführt.
+Im Training versuchen Sportschütz:innen den individuellen Handlungsablauf (Rituale, Zielaufnahme, etc.) zu finden und zu festigen, damit sie in Stresssituationen, wie ein wichtiger Wettkampf, diesen sicher abrufen können. Neben diesen schießtechnischen Training, werden auch oft _Schießspiele_ durchgeführt.
 
 ### Trainingsspiele
 **Mensch Ärgere Dich Nicht:**
@@ -86,9 +86,6 @@ Beispiel Luftgewehr:
 | ... | ... | ... |
 | 15 | Schusswert = 10,6 | Schusswert = 10,9 |
 
-**Mario Kart:**
-
-**Poker, Pyramidenschießen, Uno, ...**
 
 
 ***
