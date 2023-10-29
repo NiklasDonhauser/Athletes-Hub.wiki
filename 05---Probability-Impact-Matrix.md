@@ -20,9 +20,13 @@ Bei einer Probability-Risk-Matrix handelt es sich um eine Technik um Risiken zu 
 
 [1|5] **GitHub shutdown:** Der gesamte Code liegt auf GitHub vor, deshalb wäre es katastrophal wenn diese Seite nicht mehr verfügbar wäre. Dieser Fall ist jedoch sehr unwahrscheinlich.
 
+[1|5] **Deadlines:** Nicht einhalten von Deadlines, kann schnell eintreten. Daher ist es besonders wichtig, bereits in der Planung alles gut zu strukturieren. Ebenso sollte bei möglichen Problemen, früh mit Stakeholdern gesprochen werden. 
+
+[2|2] **Unschönes Design:** Da sich die Anwendung noch im Aufbau befindet, kann es leicht passieren das bestimmte Aspekte, wie das Design vernachlässigt wird. Daher sollte auf ein einheitliches Design bereits in frühen Phasen geachtet werden.
+
 [2|3] **Änderung der Softwarekosten:** Es kann eine preisliche Umgestaltung bei Firebase oder anderen Dienstleistungen wie GitHub geben. Dadurch könnten die Preise für die Anwendung immens steigen. Zum Beispiel könnte Firebase auch bereits ab einigen Anfragen einen Preis festlegen und keinen kostenlosen Bereich mehr abdecken.
 
-[2|4] **Fehlerhafte Anmeldung:** Da die Anmeldung über einen Drittanbieter läuft kann es hier zu Problemen kommen, die wir nicht kontrollieren können.
+[2|4] **Fehlerhafte Anmeldung:** Da die Anmeldung über einen Drittanbieter läuft kann es hier zu Problemen kommen, die wir nicht kontrollieren und lösen können.
 
 [2|5] **Firebase shutdown:** Firebase dient als unser Datenspeicherort. Bei einem Shutdown, würde dies katastrophale Auswirkungen auf unser System haben. Somit würde ein kompletter Dateiverlust entstehen. Da Firebase eine größere Anwendung ist, ist dieser Fall eher unwahrscheinlich.
 
@@ -42,10 +46,6 @@ Bei einer Probability-Risk-Matrix handelt es sich um eine Technik um Risiken zu 
 
 [5|1] **Falsche Nutzereingabe:** Nutzende können schnell falsche oder ungewollte Eingaben machen, daher sollte bei bestimmten Punkten, kontrolliert werden ob die Eingabe richtig war und gegebenenfalls müssen die Nutzenden ihre Eingaben per Hand überprüfen (Änderung Passwort durch doppelte Eingabe).
 
-[2|2] **Unschönes Design:** Da sich die Anwendung noch im Aufbau befindet, kann es leicht passieren das bestimmte Aspekte, wie das Design vernachlässigt wird. Daher sollte auf ein einheitliches Design bereits in frühen Phasen geachtet werden.
-
 [5|3] **Keine Teilnehenden für die Evaluation:** Da unsere initiale Nutzergruppe sehr wenig Zeit hat könnte es zu Problemen kommen Proband:innen zu finden.
 
 [5|4] **Coding Fehler:** Programmierfehler passieren sehr häufig, daher sollte Code in regelmäßigen Abständen, von anderen Teammitgliedern bewertet/kontrolliert werden (Code Reviews). Dadurch können Fehler schneller beseitigt werden und die Qualität des Codes wird verbessert. 
-
-[1|5] **Deadlines:** Nicht einhalten von Deadlines, kann schnell eintreten. Daher ist es besonders wichtig, bereits in der Planung alles gut zu strukturieren. Ebenso sollte bei möglichen Problemen, früh mit Stakeholdern gesprochen werden. 
