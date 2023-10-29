@@ -6,7 +6,11 @@ Zur Evaluation der App wurde eine Nutzer-Studie durchgeführt. Deren Ablauf und 
 
 Zunächst wurden Aufgaben generiert, die die typischen Use-Cases der Anwendung wieder spiegeln. Zusätzlich wurde eine Aufgabe zur freien Exploration erstellt, um Eindrücke der Nutzenden auch unabhängig der Tasks zu sammeln. Konkret waren die von uns definierten Aufgaben:
 
-[Bilder]
+![](https://drive.google.com/uc?export=view&id=1oNuhe-0E8Bguy1XWm7uaebpynZxKY31Z)
+![](https://drive.google.com/uc?export=view&id=1JqB1Ks0N1R8mVRbuIhFGLdqW7kylwbMN)
+![](https://drive.google.com/uc?export=view&id=1WNJEIZGFf_hwJuC1q3PUxV1Wtb_B-iV6)
+
+> Information: Bei Aufgabe 1 wurde die mail-Adresse jeweils mit der ID ergänzt, um die Accounts zu unterscheiden. Z.B. bei ID1: test01@hub.de
 
 Die Task-Success-Rate diente dabei als quantitative Metrik, um zu identifizieren bei welcher Aufgabe besonders häufig Userbility-Probleme auftreten. Zu qualitativen Evaluation während der Nutzung werden die Aussagen der Nutzenden während der Erfüllung der Aufgaben aufgezeichnet, um mögliche Probleme und Verbesserungen zu erkennen. Dafür wurde während der Studie die Think-Aloud-Methode verwendet. Um den Gesamteindruck der Anwendung zu untersuchen, wurde der User Experience Questionnaire (UEQ) in der kurzen Version \[1] nach Abschluss aller Aufgaben ausgefüllt. Dieser Fragebogen wurde genutzt, da für die Auswertung Benchmarks existieren, um eine bessere Einordung der Ergebnisse zu erreichen. Mit der Abschließenden Befragung sollen noch quantitative Daten über den Gesamteindruck der Nutzung erhoben werden.
 
