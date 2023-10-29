@@ -4,7 +4,7 @@ Bei einer Probability-Risk-Matrix handelt es sich um eine Technik um Risiken zu 
 
 |                  |  1 Insignificant            | 2 Minor                    | 3 Significant                 | 4 Major               | 5 Severe           |
 |------------------|-----------------------------|----------------------------|-------------------------------|-----------------------|--------------------|
-| 5 Almost Certain | Falsche Nutzereingabe       | Unschönes Design           | Keine Teilnehenden für die Evaluation               | Coding Fehler         | Deadlines |
+| 5 Almost Certain | Falsche Nutzereingabe       |            | Keine Teilnehenden für die Evaluation               | Coding Fehler         |  |
 | 4 Likely         | Abbruch eines Spiels        |    | | User mögen das Produkt nicht |    |
 | 3 Moderate       | Update von Libraries        | Neue Browser Versionen     | Krankheit von Teammitgliedern | Hacker        | Löschung von Files |
 | 2 Unlikely       |  | Unschönes Design  | Änderung der Softwarekosten  | Fehlerhafte Anmeldung | User mögen das Produkt nicht | Firebase shutdown  |
