@@ -54,10 +54,10 @@ Hier werden einige Use Cases erklärt und erläutert.
 | Voraussetzung 2:    |Hat bereits einen Account                                                                                              |
 | Beschreibung:       | Dieses Szenario beschreibt die Bearbeitung des eigenen Profils                                                                                          |
 | 1:                 | User öffnet die Athletes Hub Seite und meldet sich an.                                                                                              |
-| 2:                 | User klickt auf "Profil bearbeiten" auf der Hauptseite oder öffnet das Seitenmenü und klickt dort auf "Mein Profil" area                                                                           |
+| 2:                 | User klickt auf "Profil bearbeiten" auf der Hauptseite oder öffnet das Seitenmenü und klickt dort auf "Mein Profil"                                                                           |
 | 3:                 | User kann nun einen Verein und eine Disziplin hinzufügen.                                                                   |
 | 4:                 | User kann seinen Nutzernamen ändern.                                                                                  |
-| 5:               | User kann seine E-Mail und sein Passwort ändern. Dazu muss das alte Passwort angegeben werden. haben.                                                                                         |
+| 5:               | User kann seine E-Mail und sein Passwort ändern. Dazu muss das alte Passwort angegeben werden.                                                                                         |
 | 6:               | User bestätigt seine Eingabe durch das Klicken des entsprechenden Buttons. |
 
 <hr>
