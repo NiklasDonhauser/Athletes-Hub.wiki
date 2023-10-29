@@ -5,8 +5,8 @@ Bei einer Probability-Risk-Matrix handelt es sich um eine Technik um Risiken zu 
 |                  |  1 Insignificant            | 2 Minor                    | 3 Significant                 | 4 Major               | 5 Severe           |
 |------------------|-----------------------------|----------------------------|-------------------------------|-----------------------|--------------------|
 | 5 Almost Certain | Falsche Nutzereingabe       | Unschönes Design           | Keine Teilnehenden für die Evaluation               | Coding Fehler         | Deadlines |
-| 4 Likely         | Abbruch eines Spiels        |    | | User mögen das Produkt nicht | Ransomware         |
-| 3 Moderate       | Update von Libraries        | Neue Browser Versionen     | Krankheit von Teammitgliedern | DDoS \| Hacker        | Löschung von Files |
+| 4 Likely         | Abbruch eines Spiels        |    | | User mögen das Produkt nicht |    |
+| 3 Moderate       | Update von Libraries        | Neue Browser Versionen     | Krankheit von Teammitgliedern | Hacker        | Löschung von Files |
 | 2 Unlikely       |  | Unschönes Design  | Änderung der Softwarekosten  | Fehlerhafte Anmeldung | User mögen das Produkt nicht | Firebase shutdown  |
 | 1 Rare           |  | Änderung der Anforderungen | Verlust eines Teammitgliedes |  | GitHub shutdown \| Deadlines   |
 
@@ -33,7 +33,7 @@ Bei einer Probability-Risk-Matrix handelt es sich um eine Technik um Risiken zu 
 
 [3|3] **Krankheit von Teammitgliedern:** Teammitglieder können Erkranken, dies muss in der Planung bedacht werden. Somit kann auch gewährleistet werden, dass eine Person die Anwendung betreut oder Deadlines eingehalten werden.
 
-[3|4] **DDoS | Hacker:** Mit steigenden Nutzerzahlen, steigt auch die Wahrscheinlichkeit, dass die Anwendung Opfer von Hackerangriffen wird. Daher sollte bereits bei der Planung auf Cybersecurity geachtet werden.
+[3|4] ** Hacker:** Mit steigenden Nutzerzahlen, steigt auch die Wahrscheinlichkeit, dass die Anwendung Opfer von Hackerangriffen wird. Daher sollte bereits bei der Planung auf Cybersecurity geachtet werden.
 
 [3|5] **Löschung von Files:** Nutzer könnten unbeabsichtigt ihre Einträge löschen. Hier kann über eine Speicherung der Daten für einen gewissen Zeitraum nach dem löschen nachgedacht werden.
 
@@ -41,8 +41,6 @@ Bei einer Probability-Risk-Matrix handelt es sich um eine Technik um Risiken zu 
 [4|1] **Abbruch eines Spiels:** Sollten Nutzende ein Spiel abbrechen, muss die Anwendung fehlerfrei funktionieren, ebenfalls sollten keine unvollständigen Daten in die Statistik übernommen werden.
 
 [4|3] **User mögen das Produkt nicht:** Es kann passieren, dass das fertige Produkt bei der tatsächlichen Zielgruppe nicht angenommen wird. Daher ist es wichtig möglichst schnell den Grund herauszufinden und bereits im Vorfeld Nutzerstudien durchzuführen.
-
-[4|5] **Ransomware:** Ähnlich wie bei Hackerangriffen, wird hier versucht von außen auf das System zuzugreifen. Daher sollte die Cybersecurity immer beachtet werden.
 
 
 [5|1] **Falsche Nutzereingabe:** Nutzende können schnell falsche oder ungewollte Eingaben machen, daher sollte bei bestimmten Punkten, kontrolliert werden ob die Eingabe richtig war und gegebenenfalls müssen die Nutzenden ihre Eingaben per Hand überprüfen (Änderung Passwort durch doppelte Eingabe).
