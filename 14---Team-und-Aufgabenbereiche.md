@@ -9,11 +9,17 @@
 
 <img src="https://drive.google.com/uc?export=view&id=1U_WdFw1pXL7Mbp_SUEM672DF3uCla7-d" alt="Bennedikt Strasser" width="25%">
 
+
+***
+
+
 **Sabrina Hößl**
 - Master of Science Medieninformatik
 - Universität Regensburg 
 
 <img src="https://drive.google.com/uc?export=view&id=1S2CMX5GTd_YhBBkaTUxIzlF53cLc56Am" alt="Sabrina Hößl" width="25%">
+
+***
 
 **Niklas Donhauser**
 
@@ -21,6 +27,8 @@
 - Universität Regensburg 
 
 <img src="https://drive.google.com/uc?export=view&id=1_vpZvAMtoVEtLy5hmOUnFwM3wmNG_IIl" alt="Niklas Donhauser" width="25%">
+
+***
 
 **Christoph Wührl**
 - Master of Science Medieninformatik
