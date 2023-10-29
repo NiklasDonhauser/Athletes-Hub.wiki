@@ -34,9 +34,7 @@ Daraufhin wurde ein Minimum Value Product implementiert. Während der Implementi
 
 Abschließend wurde zur Evaluation des MVPs eine [Nutzerstudie](https://github.com/ValdrDarmir/Athletes-Hub/wiki/16---Nutzerstudie) durchgeführt.
 
-Eine Zusammenfassung aller verwe
-![Projektablauf](https://github.com/ValdrDarmir/Athletes-Hub/assets/54642327/73f0b156-723c-4764-97ce-95397958a47a)
-ndeten Technologien ist unter [Technologie](https://github.com/ValdrDarmir/Athletes-Hub/wiki/15---Technologie) zu finden.
+Eine Zusammenfassung aller verwendeten Technologien ist unter [Technologie](https://github.com/ValdrDarmir/Athletes-Hub/wiki/15---Technologie) zu finden.
 
 ## Projektmanagement
 Für das Projekt wurden den Teammitglidern verschiedene Aufgabenbereiche zugeteilt ([Team und Aufgabenbereiche](https://github.com/ValdrDarmir/Athletes-Hub/wiki/14---Team-und-Aufgabenbereiche)). Das Projekt wurde mit agilen Elementen umgesetzt …. Es fanden wöchentliche Teammeetings statt in denen diskutiert wurde, was bisher gemacht wurde, was der aktuelle Stand des Projekts ist, welche Probleme aufgetreten sind und was die nächsten Schritte sind ([Meeting Protokolle](https://github.com/ValdrDarmir/Athletes-Hub/wiki/04---Meeting-Protokolle)).
