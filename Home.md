@@ -28,7 +28,7 @@ Ergebnisse:
 
 Anschließend wurde die Implementierung vorbereitet. Dafür wurde ein [Entity Realtionship Diagram](https://github.com/ValdrDarmir/Athletes-Hub/wiki/11---Entity-Relationship-Diagram), ein initialer [Prototyp](https://github.com/ValdrDarmir/Athletes-Hub/wiki/13---Prototypen), [Use Cases](https://github.com/ValdrDarmir/Athletes-Hub/wiki/12---Use-Cases) und eine [Hierarchical Task Analysis](https://github.com/ValdrDarmir/Athletes-Hub/wiki/07---Hierarchical-Task-Analysis).
 
-Daraufhin wurde ein Minimum Value Product implementiert. Während der Implementierung wurden dabei die Funktionen konkret ausgearbeitet. Hierfür wurden auch immer wieder Befragungen der Nutzergruppe durchgeführt.
+Daraufhin wurde ein Minimum Value Product implementiert. Während der Implementierung wurden dabei die Funktionen konkret ausgearbeitet. Hierfür wurden auch immer wieder Befragungen der Nutzergruppe durchgeführt. Dabei wurde für das Design ein weiterer Prototyp in Figma erstellt ([Prototypen](https://github.com/ValdrDarmir/Athletes-Hub/wiki/13---Prototypen))
 
 Abschließend wurde zur Evaluation des MVPs eine [Nutzerstudie](https://github.com/ValdrDarmir/Athletes-Hub/wiki/16---Nutzerstudie) durchgeführt.
 
