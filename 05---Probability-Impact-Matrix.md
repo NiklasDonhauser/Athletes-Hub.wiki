@@ -5,7 +5,7 @@ Bei einer Probability-Risk-Matrix handelt es sich um eine Technik um Risiken zu 
 |                  |  1 Insignificant            | 2 Minor                    | 3 Significant                 | 4 Major               | 5 Severe           |
 |------------------|-----------------------------|----------------------------|-------------------------------|-----------------------|--------------------|
 | 5 Almost Certain | Falsche Nutzereingabe       |            | Keine Teilnehenden für die Evaluation               | Coding Fehler         |  |
-| 4 Likely         | Abbruch eines Spiels        |    | | User mögen das Produkt nicht |    |
+| 4 Likely         |         |    | | User mögen das Produkt nicht |    |
 | 3 Moderate       | Update von Libraries        | Neue Browser Versionen     | Krankheit von Teammitgliedern | Hacker        | Löschung von Files |
 | 2 Unlikely       |  | Unschönes Design  | Änderung der Softwarekosten  | Fehlerhafte Anmeldung | User mögen das Produkt nicht | Firebase shutdown  |
 | 1 Rare           |  | Änderung der Anforderungen | Verlust eines Teammitgliedes |  | GitHub shutdown \| Deadlines   |
@@ -22,7 +22,7 @@ Bei einer Probability-Risk-Matrix handelt es sich um eine Technik um Risiken zu 
 
 [2|3] **Änderung der Softwarekosten:** Es kann eine preisliche Umgestaltung bei Firebase oder anderen Dienstleistungen wie GitHub geben. Dadurch könnten die Preise für die Anwendung immens steigen. Zum Beispiel könnte Firebase auch bereits ab einigen Anfragen einen Preis festlegen und keinen kostenlosen Bereich mehr abdecken.
 
-[2|4] **Fehlerhafte Anmeldung:** Es kann theoretisch zu fehlerhaften Anmeldungen kommen, bzw. Nutzende können trotz richtigen Namen und Passwort, nicht auf die Anwendung zugreifen. Daher sollte ein Support eingerichtet werden. Außerdem sollte der Anmeldeprozess besonders gut umgesetzt werden, da dies den Einstieg in unsere Anwendung darstellt.
+[2|4] **Fehlerhafte Anmeldung:** Da die Anmeldung über einen Drittanbieter läuft kann es hier zu Problemen kommen, die wir nicht kontrollieren können.
 
 [2|5] **Firebase shutdown:** Firebase dient als unser Datenspeicherort. Bei einem Shutdown, würde dies katastrophale Auswirkungen auf unser System haben. Somit würde ein kompletter Dateiverlust entstehen. Da Firebase eine größere Anwendung ist, ist dieser Fall eher unwahrscheinlich.
 
@@ -33,12 +33,9 @@ Bei einer Probability-Risk-Matrix handelt es sich um eine Technik um Risiken zu 
 
 [3|3] **Krankheit von Teammitgliedern:** Teammitglieder können Erkranken, dies muss in der Planung bedacht werden. Somit kann auch gewährleistet werden, dass eine Person die Anwendung betreut oder Deadlines eingehalten werden.
 
-[3|4] ** Hacker:** Mit steigenden Nutzerzahlen, steigt auch die Wahrscheinlichkeit, dass die Anwendung Opfer von Hackerangriffen wird. Daher sollte bereits bei der Planung auf Cybersecurity geachtet werden.
+[3|4] **Hacker:** Mit steigenden Nutzerzahlen, steigt auch die Wahrscheinlichkeit, dass die Anwendung Opfer von Hackerangriffen wird. Daher sollte bereits bei der Planung auf Cybersecurity geachtet werden.
 
 [3|5] **Löschung von Files:** Nutzer könnten unbeabsichtigt ihre Einträge löschen. Hier kann über eine Speicherung der Daten für einen gewissen Zeitraum nach dem löschen nachgedacht werden.
-
-
-[4|1] **Abbruch eines Spiels:** Sollten Nutzende ein Spiel abbrechen, muss die Anwendung fehlerfrei funktionieren, ebenfalls sollten keine unvollständigen Daten in die Statistik übernommen werden.
 
 [4|3] **User mögen das Produkt nicht:** Es kann passieren, dass das fertige Produkt bei der tatsächlichen Zielgruppe nicht angenommen wird. Daher ist es wichtig möglichst schnell den Grund herauszufinden und bereits im Vorfeld Nutzerstudien durchzuführen.
 
