@@ -77,7 +77,7 @@ Hier werden einige Use Cases erklärt und erläutert.
 | 2:                 | User klickt auf "Trainingsdaten"                                                                            |
 | 3:                 | User sieht seine bisherigen Daten und kann neue Daten durch das Klicken von "Neue Daten Hinzufügen" eingeben.                                                               |
 | 4:                 | User kann nun Disziplin, Datum, Startzeit, Endzeit, Serie und Notizen hinzufügen.                                                                                  |
-| 5:               | User muss nun diese Daten durch das Klicken von "Speichern" die Daten sichern.                                                                                         |
+| 5:               | User muss nun diese Daten durch das Klicken von "Speichern" sichern.                                                                                         |
 
 <hr>
 
