@@ -50,7 +50,7 @@ Folgend werden die erhobenen quantitativen und qualitativen Daten ausgewertet un
 ![](https://drive.google.com/uc?export=view&id=1Ny_I404oKZDRkITZ09ta3cKoKAUY0_vp)
 
 
-Die erste Abbildung zeigt die Task Success Rate in der Aufteilung der Aufgaben, so wie sie den Testusern vorgelegt wurde. Hierbei ist zu erkennen, dass einige Aufgaben nur zum Teil abgeschlossen werden konnten (v.a. Task 3 - Trainingsdaten + Statistik und Task 5 - Wettbewerb erstellen und teilnehmen). Task 1 (Login + Profil ergänzen) wurde am häufigsten nicht abgeschlossen. 
+Die erste Abbildung zeigt die Task Success Rate in der Aufteilung der Aufgaben, so wie sie den Test-User:innen vorgelegt wurde. Hierbei ist zu erkennen, dass einige Aufgaben nur zum Teil abgeschlossen werden konnten (v.a. Task 3 - Trainingsdaten + Statistik und Task 5 - Wettbewerb erstellen und teilnehmen). Task 1 (Login + Profil ergänzen) wurde am häufigsten nicht abgeschlossen. 
 
 Für eine genauere Analyse der Task-Success-Rate wurden die Unteraufgaben einzeln betrachtet:
 
