@@ -1,5 +1,7 @@
 # Axure Prototyp
 
+Nach dem Abschluss des Requirements Engeneerings wurde ein einfacher Klick-Prototyp in Axure umgesetzt. Dieser diente als Diskussionsgrundlage über die initiale Anwendung und enthielt noch keine konkrete Umsetzung aller Funktionen. Für das konkrete Design wurde danach auf das Programm Figma gewechselt.
+
 # Figma Prototyp
 
 **Disclaimer:**
