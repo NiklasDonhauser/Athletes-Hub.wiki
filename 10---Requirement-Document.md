@@ -10,15 +10,15 @@ Im folgenden Abschnitt werden alle Anforderungen an Athletes Hub erläutert. Die
 | 2      |  Performance / Leistung           | Niedrig          | Team-Meeting       | Die Anwendung sollte kaum Wartezeiten haben und Informationen sollten schnell geladen werden.          |
 | 3      | Anmeldung / Account            | Hoch          | Team-Meeting       | Da die Daten online gespeichert werden, müssen Nutzende einen Account haben.          |
 | 4      | Webanwendung            | Hoch          | Team-Meeting       | Die Anwendung soll von mobilen Endgeräten aus erreichbar sein und für viele Betriebssysteme funktionieren (Android, IOS, etc)          |
-| 5      | Funktionsfähiger Prototyp            | Hoch          | Vorlesung / Projekt-Meeting       | Die Anwendung sollte alle Grundbedürfnisse abbilden und nicht nur ein Klick-Prototyp sein. Es sollten einige Features implementiert werden. Die gesamte Anwendung muss aber nicht vollständig implementiert werden. Es reichen einige Kern-Features und Funktionen          | 
+| 5      | MVP            | Hoch          | Vorlesung / Projekt-Meeting       | Die Anwendung sollte alle Grundbedürfnisse abbilden und nicht nur ein Klick-Prototyp sein. Es sollten einige Features implementiert werden. Die gesamte Anwendung muss aber nicht vollständig implementiert werden. Es reichen einige Kern-Features und Funktionen          | 
 
 ## 2 Usability
 
 | Nummer | Anforderung | Priorität | Quelle | Kommentar |
 |--------|-------------|-----------|--------|-----------|
-| 1      |  Scalability           |  Mittel         | Team-Meeting       | Die Anwendung soll auf verschiedene Endgeräten (Smartphone, Tablet) bedienbar sein und gut aussehen.          |
-| 2      | Einfachheit            | Hoch          | Fragebogen       | User wollen nicht viel Zeit verwenden, um Spiele zu planen. Daher soll die Anwendung diesen Vorgang vereinfachen.          |
-| 3      | Nutzbarkeit (Invites)            | Mittel          | Fragebögen       | Bei Spielen sollte man einfach Leute einladen können.           |
+| 1      |  Responsive Design           |  Mittel         | Team-Meeting       | Die Anwendung soll auf verschiedenen mobilen Endgeräten (Smartphone, Tablet) bedienbar sein und gut aussehen.          |
+| 2      | Effizienzoptimierung            | Hoch          | Fragebogen       | User wollen nicht viel Zeit verwenden, um Spiele zu planen. Daher soll die Anwendung diesen Vorgang vereinfachen.          |
+| 3      | Kollaborative Spielvernetzung            | Mittel          | Fragebögen       | In Bezug auf Schießspiele sollte die Einladung von Mitspieler:innen unkompliziert sein.           |
 | 4      | Benutzeroberfläche            | Mittel          | Fragebögen       | Mobile Anwendung, daher sollten Buttons und andere Felder möglichst groß sein, um eine einfache Benutzung zu gewährleisten.          |
 | 5      |  Sidebar            | Mittel          | Team-Meeting       | Die Anwendung sollte durch ein zentrales Element strukturiert werden. Daher wird ein Menü benötigt, was User von jedem Screen aus aufrufen können.           |
 | 6      | Home Button            | Mittel          | Team-Meeting       | Die Anwendung sollte einen Home-Button besitzen. Dadurch können User schnell und einfach zu ihrem Home-Screen zurückkommen.          |
@@ -28,7 +28,7 @@ Im folgenden Abschnitt werden alle Anforderungen an Athletes Hub erläutert. Die
 
 | Nummer | Anforderung | Priorität | Quelle | Kommentar |
 |--------|-------------|-----------|--------|-----------|
-| 1      | Spiele mit und gegen einander            |  Hoch         | Fragebogen       | Probanden fühlen sich alleine beim Training. Durch Athletes Hub soll eine stärkere Verbindung zwischen einzelnen Personen aufgebaut werden bzw. das Training wirkt nicht mehr so einsam.          |
+| 1      | Spiele mit und gegen einander            |  Hoch         | Fragebogen       | Sportschütz:innen können sich beim Training alleine fühlen. Durch Athletes Hub sollen Sportschütz:innen eine Möglichkeit haben remote miteinander zu trainieren.           |
 | 2      |  Auswahl: Disziplin           | Mittel          | Team-Meeting       | Man soll seine Disziplin beim Erstellen eines Spiels angeben. Dadurch soll gewährleistet werden, dass die gleichen Voraussetzungen für die Spielenden gelten.          |
 | 3      | Einladungen             | Mittel          | Team-Meeting        | Das Einladen von Leuten soll möglichst unkompliziert sein. Durch das Verwenden von QR-Codes, können Spielende schnell eingeladen werden. Ein Beitritt soll auch über herkömmliche Links funktionieren.          |
 | 4      |  Optionen           | Niedrig          |  Umfrage / Team-Meeting      | Bei dem Spiel Treppensteigen, sollen die User selbst auswählen, wie viele Stufen bewältigt werden sollen. Dadurch kann das Spiel individuell angepasst werden. (Andere Optionen / Features können später hinzugefügt werden.)          |
