@@ -32,15 +32,15 @@ Im folgenden Abschnitt werden alle Anforderungen an Athletes Hub erläutert. Die
 | 2      |  Auswahl: Disziplin           | Mittel          | Team-Meeting       | Man soll seine Disziplin beim Erstellen eines Spiels angeben. Dadurch soll gewährleistet werden, dass die gleichen Voraussetzungen für die Spielenden gelten.          |
 | 3      | Einladungen             | Mittel          | Team-Meeting        | Das Einladen von Leuten soll möglichst unkompliziert sein. Durch das Verwenden von QR-Codes, können Spielende schnell eingeladen werden. Ein Beitritt soll auch über herkömmliche Links funktionieren.          |
 | 4      |  Optionen           | Niedrig          |  Umfrage / Team-Meeting      | Bei dem Spiel Treppensteigen, sollen die User selbst auswählen, wie viele Stufen bewältigt werden sollen. Dadurch kann das Spiel individuell angepasst werden. (Andere Optionen / Features können später hinzugefügt werden.)          |
-| 5      | direktes Feedback            | Hoch          | Team-Meeting       | User sollen möglichst zeitnah vom Punktestand anderer Nutzenden informiert werden. Die Anwendung soll ein Spiel simulieren, das möglichst realitätsnah ist.          |
+| 5      | direktes Feedback            | Hoch          | Team-Meeting       | User sollen möglichst zeitnah vom Punktestand anderer Nutzenden informiert werden.         |
 | 6      |  Einfache Angabe der Daten           |  Hoch         |  Team-Meeting      | Die Daten sollen möglichst einfach eingetragen werden. User sollen nicht lange mit der App interagieren um Punkte einzutragen.          |
 
-## 4 Organisation und Auswertung
+## 4 Dokumentation und Auswertung
 
 | Nummer | Anforderung | Priorität | Quelle | Kommentar |
 |--------|-------------|-----------|--------|-----------|
-| 1      |  Dokumentation           | Hoch           |  Fragebogen      | Probanden gaben an, dass das Training dokumentiert wird. Athletes Hub soll diesen Aufwand verringern, indem eine Dokumentation innerhalb der App möglich ist.          |
+| 1      |  Dokumentation           | Hoch           |  Fragebogen      | Sportschütz:innen gaben an, dass das Training dokumentiert wird. Athletes Hub soll diesen Aufwand verringern, indem eine Dokumentation innerhalb der App möglich ist.          |
 | 2      | Struktur der Trainingsdaten            | Hoch          | Team-Meeting       | Die Dokumentation von Trainingsdaten soll alle wichtigen Daten erfassen. Dazu zählt die Serie, das Datum, die Uhrzeit, die Disziplin und Notizen.          |
-| 3      | Daten auswerten            | Hoch          | Team-Meeting / Fragebögen       | User sollen die eigenen Trainingsdaten ansehen können. Dadurch kann das eigene Training dokumentiert werden und Informationen können so zentral aufgeschrieben werden.           |
+| 3      | Daten auswerten            | Hoch          | Team-Meeting / Fragebögen       | User sollen die eigenen Trainingsdaten ansehen können. Dadurch kann das eigene Training analysiert werden.        |
 | 4      | Daten sortieren            |  Mittel         | Team-Meeting       | Die Daten sollen nach bestimmten Parametern sortiert werden. Dadurch kann man sich bestimmte Daten genauer anschauen und so besser Zeiträume vergleichen.          |
 | 5      | Daten visualisieren            | Mittel           | Team-Meeting       | Die Daten sollen visuell präsentiert werden. Somit kann der eigene Trainingserfolg direkt abgebildet werden bzw. Schwachstellen oder Misserfolge können so gezielt erkannt werden.          |
