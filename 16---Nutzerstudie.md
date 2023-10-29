@@ -66,7 +66,7 @@ Mit diesen Ergebnissen lassen sich hier erste klare Usability Probleme erkennen:
 
 | Unteraufgabe | Task Success Rate | aufgetretenes Problem | mögliche Lösung |
 | --- | --- | --- | --- |
-| Profil ergänzen | 25,00 % | Plus wurde nicht als nötig erkannt | Plus zu "Speichern"-Button ändern |
+| Profil ergänzen | 25,00 % | Plus wurde nicht als notwendig erkannt | Plus zu "Speichern"-Button ändern |
 | Trainingsdaten eingeben | 87,00 % | Leeres Serien-Eingabefeld kann nicht gespeichert werden | Feedback der App, dass jedes Feld augefüllt oder Leere gelöscht werden sollen |
 | Statistik | 37,50 % | Nach falschen Disziplin gefiltert | Bevor Statistiken angezeigt werden, soll User:in Disziplin auswählen |
 | Teilnahme Schießspiel | 75,00 % | Eigene Teilnahme nicht durchgeführt | "Bin dabei" zu "Ich möchte teilnehmen" ändern |
