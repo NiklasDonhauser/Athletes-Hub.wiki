@@ -16,7 +16,7 @@ Diese Werte sind in allen Entitäten enthalten.
 **Club Discipline:**
 
 - *string userId `FK` -* Einzigartiger Identifier für einen User. 
-- *string club -* Name des Schützenclubs.
+- *string club -* Name des Schützenvereins.
 - *Disciplines discipline -* Disziplin, die man als Schütze auswählen kann. Im Moment gibt es Luftgewehr und Pistole.
 
 | Element     | Typ         | Einzigartig | Benötigt |
