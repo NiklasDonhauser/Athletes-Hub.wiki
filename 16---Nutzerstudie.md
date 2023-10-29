@@ -35,7 +35,7 @@ Zu Beginn der Studie wurden die Proband:innen darauf hingewiesen das es sich um 
 * Was ist Ihnen negativ in Erinnerung geblieben?
 * Gibt es etwas, das Ihnen gefehlt hat?
 
-## Teilnehmende
+## Teilnehmende Personen
 
 Da die Applikation Athletes Hub für Sportschütz:innen gedacht ist, wurde der Usability-Test ausschließlich innerhalb dieser Zielgruppe durchgeführt. Es konnten acht Personen für diesen Test akquiriert werden (3 weiblich, 5 männlich). Das durchschnittliche Alter der Personen beträgt 23,5 Jahre (SD = 8,07; Min = 14; Max = 36). Auch bei den Angaben zu der Dauer der Ausübung des Schießsports konnte ein breites Spektrum erfasst werden (M = 12,5; SD = 9,17; Min = 2; Max = 27). Alle Personen gaben an ausschließlich die Disziplin Luftgewehr auszuführen. Als größter Erfolg wurde von Teilnahmen an Bezirksmeisterschaften bis hin zu Medaillen an Europameisterschaften und Teilnahmen an Weltmeisterschaften angegeben.
 
