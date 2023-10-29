@@ -115,5 +115,5 @@ Hier werden einige Use Cases erklärt und erläutert.
 | 1:                 | User öffnet die Athletes Hub Seite und meldet sich an.                                                                                              |
 | 2:                 | User klickt auf "Statistiken" auf der Hauptseite oder öffnet das Seitenmenü und klickt dort auf "Statistiken"                                                                           |
 | 3:                 | User kann nun seine Statistiken betrachten.                                                                    |
-| 4:                 | User kann mithilfe der Optionen, bestimmte Daten filtern.                                                                                  |
+| 4:                 | User kann mithilfe der Optionen bestimmte Daten filtern.                                                                                  |
 
