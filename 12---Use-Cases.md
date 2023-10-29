@@ -34,7 +34,7 @@ Hier werden einige Use Cases erklärt und erläutert.
 | Voraussetzung 2:    | Möchte die Anwendung benutzen                                                                                              |
 | Beschreibung:       | Dieses Szenario beschreibt das Erstellen eines Accounts                                                                                          |
 | 1:                 | User öffnet die Athletes Hub Seite                                                                                               |
-| 2:                 | User klickt auf das "Account Erstellen" Feld area                                                                           |
+| 2:                 | User klickt auf das "Account Erstellen" Feld                                                                           |
 | 3:                 | User gibt Namen, E-Mail und Passwort ein                                                                    |
 | 4:                 | User bestätigt seine Daten und klickt auf "Account Erstellen"                                                                                  |
 | 5.a:               | User tauscht falsche Daten aus, falls diese bei der Anmeldung einen Fehler hervorgerufen haben.                                                                                         |
