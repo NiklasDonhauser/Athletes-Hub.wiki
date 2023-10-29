@@ -28,7 +28,7 @@ Zu Beginn der Studie wurden die Proband:innen darauf hingewiesen das es sich um 
 * Was ist Ihr größter Erfolg im Schießsport?
 
 **User Experience Questionnaire (UEQ-S)**
-*siehe \[1]
+* siehe \[1]
 
 **Freies Feedback (nach Usability Test)**
 * Was ist Ihnen positiv in Erinnerung geblieben?
