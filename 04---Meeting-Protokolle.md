@@ -678,6 +678,23 @@ Bennis Anmerkungen README:
  
 <hr>
 
+## Meeting XXIII (30.10.2023) - Abschlussmeeting
+
+|                              |                                     |
+| ---------------------------- | ----------------------------------- |
+| Datum                        | 30.10.2023                          |
+| Dauer                        | 10:00 - 12:00	-> 2h                |
+| Meeting-Leitung              | Christoph Wührl
+| Schriftführer*in             | Niklas Donhauser                   |
+| Teilnehmende                 | Sabrina Hößl, Benedikt Strasser                     |       |
+
+### Topic 1: Wiki
+- Disclaimer: Bilder werden nicht immer geladen
+- Logo Startseite
+- Quelle Cindy
+
+<hr>
+
 ## Projekt Meeting I (11.07.2023) - Thema Präsentation & Rücksprache
 
 |                   |                                     |
