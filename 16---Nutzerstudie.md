@@ -92,7 +92,7 @@ Sechs Probanden äußerten Wünsche bezüglich zusätzlicher Funktionen bzw. der
 
 ## User Experience Questionnaire (UEQ-S)
 
-Mit Hilfe des UEQ-S wurde die Nutzererfahrung hinsichtlich der hedonischen und pragmatischen Qualität analysiert. Die durchschnittlichen Werte für die hedonische Qualität belaufen sich auf 1.813 (SD = 0.23),  die der pragmatischen Qualität auf 1.750 (SD = 0.26). Der Overall-Score beträgt 1.781 (SD = 0.23). Werte über 0.8 repräsentieren dabei eine positive Evaluation. Das Ergebnis lässt darauf schließen, dass die Usability der Applikation eine sehr gute User Experience hervorgerufen hat. Dies lässt sich auch mittels des UEQ-S Benchmark-Graphen darstellen:
+Mit Hilfe des UEQ-S wurde die Nutzererfahrung hinsichtlich der hedonischen und pragmatischen Qualität analysiert. Die durchschnittlichen Werte für die hedonische Qualität belaufen sich auf 1,813 (SD = 0,23),  die der pragmatischen Qualität auf 1,750 (SD = 0,26). Der Overall-Score beträgt 1,781 (SD = 0,23). Werte über 0,8 repräsentieren dabei eine positive Evaluation. Das Ergebnis lässt darauf schließen, dass die Usability der Applikation eine sehr gute User Experience hervorgerufen hat. Dies lässt sich auch mittels des UEQ-S Benchmark-Graphen darstellen:
 
 ![Abbildung: Auswertung UEQ-S](https://drive.google.com/uc?export=view&id=1lb1kUVblJAqEY9TijoNJ46fsKg_NEAeX)
 
