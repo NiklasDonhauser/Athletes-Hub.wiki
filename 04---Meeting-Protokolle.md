@@ -690,6 +690,8 @@ Bennis Anmerkungen README:
 
 ### Topic 1: Wiki
 - Disclaimer: Bilder werden nicht immer geladen
+- Mehr Seiten anzeigen (Seite) verweis auf Issues und Project board
+- Drei Punkte auf Home?
 - Logo Startseite
 - Quelle Cindy
 

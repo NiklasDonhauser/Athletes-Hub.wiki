@@ -26,9 +26,9 @@ Um aktuelle und spezifische Einblicke in die Bedürfnisse und Ziele unserer Ziel
 
 Da diese Inhalte mit dem MIT-GSL-Kurs verbunden waren, musste der Fragebogen in wenigen Tagen erstellt, verteilt und ausgewertet werden. In dieser kurzen Zeit konnten wir sieben Personen aus dem Schießsport erreichen und befragen. Nachfolgend haben wir vier Personen detaillierter interviewt und Sie spezifisch auf unsere Idee befragt. Hierfür wurde eine High Level Product Specification erstellt. Die Ergebnisse wurden anschließend in Customer Forms zusammengefasst. Siehe: [Customer Forms](50---Umfragen-und-Interviews.md#pmr---feedback-umfrage)
 
-Aus diesen Erkenntnissen konnten wir einen typischen User für unserere App erstellen:
+Aus diesen Erkenntnissen konnten wir einen typischen User für unsere App erstellen:
 
-Cindy Schmidt ist 20 Jahre alt, studiert in Regensburg Psychologie und ist Mitglied der Bayernkaders. Ihre Motivation zieht sie aus dem Wunsch an einem Finale mit dem Luftgewehr teilzunehmen und einen höheren Kader-Status zu erreichen. Sie möchte effizienter trainieren, ein Training mit Wettkampf-Feeling durchführen, ihren Forschritt speichern und einsehen, sowie allgemein eine gute Life-Sport-Balance zu haben. 
+Cindy Schmidt ist 20 Jahre alt, studiert in Regensburg Psychologie und ist Mitglied der Bayernkaders. Ihre Motivation zieht sie aus dem Wunsch an einem Finale mit dem Luftgewehr teilzunehmen und einen höheren Kader-Status zu erreichen. Sie möchte effizienter trainieren, ein Training mit Wettkampf-Feeling durchführen, ihren Fortschritt speichern und einsehen, sowie allgemein eine gute Life-Sport-Balance zu haben. 
 Für mehr Informationen zu dieser Persona siehe: [Persona Cindy Schmidt](09---Personas)
 
 
@@ -38,7 +38,7 @@ Für mehr Informationen zu dieser Persona siehe: [Persona Cindy Schmidt](09---Pe
 
 Die höchste Priorität unserer Zielgruppe ist es, das Training effizienter zu gestalten. Es konnten drei Hauptkomponenten identifiziert werden, in denen Athletes Hub dieses Ziel unterstützen kann:
 1. Finden eines Trainingspartners:
-        - Athlet:innen müssen nicht mehr zwingeng an einem Ort sein für eine gemeinsames Training
+        - Athlet:innen müssen nicht mehr zwingend an einem Ort sein für eine gemeinsames Training
 2. Vorbereitung und Durchführung des Trainings
         - Athlet:innen benötigen keinen Trainer mehr, der das Schießspiel überwacht und unterstützt
 3. Trainingsdokumentation
@@ -49,13 +49,13 @@ Die höchste Priorität unserer Zielgruppe ist es, das Training effizienter zu g
 
 ### Life Cycle Use Case
 
-Folgende sechs Schritte konnten für den Lify Cycle Use Case identifiziert werden:
+Folgende sechs Schritte konnten für den Life Cycle Use Case identifiziert werden:
 
 1. Customer Acquisition: Werbung bei Wettbewerben (z.B. Deutsche Meisterschaft), Empfehlung von Trainer:innen und Athlet:innen
 2. App-Aktivierung: Athletes Hub im Web finden (oder per QR-Code) und Account erstellen
 3. Test-Phase: Kostenlose Features testen, Challenges durchführen und Ergebnisse dokumentieren
 4. Premium-Phase: Ausführliche Features nutzen (z.B. detailliertere Statistik-Auswertung) 
-5. Athletes-Hub-Tournaments: Teilnahme an offizielenen Athletes-Hub-Competitions
+5. Athletes-Hub-Tournaments: Teilnahme an offiziellen Athletes-Hub-Competitions
 6. Empfehlung: Empfehlung von Athletes Hub an andere Schütz:innen
 
 ### Competitive Position
@@ -84,10 +84,10 @@ Eine genauere Beschreibung der Rollen ist in folgender Tabelle zu sehen:
 
 ### Business Model
 
-Die Marktstrategie für Athlets Hub wird in zwei Phasen unterteilt:
+Die Marktstrategie für Athletes Hub wird in zwei Phasen unterteilt:
 In der ersten Phase wird Field Sales und Product Led Growth (PLG) verwendet. Athletes Hub wird zu Beginn auf Wettbewerben und Trainingslagern beworben, um eine erste Kundenbasis zu schaffen. In der späteren Phase wird die Marktstrategie auf Product Led Growth umgestellt.  
 
-Athlet:innen können sich immer kostenlos auf der Plattform registieren und einzelne Features nutzen, wobei Werbung auf der Web-App angezeigt wird. Für die Nutzung aller Features ohne Werbung wird ein monatliches Abonnement von 5 $ fällig. Eine weitere Einnahmequelle sind die Athletes-Hub-Tournaments, die von Athletes Hub organisiert werden, wobei eine Teilnahmegebühr erhoben wird. Somit sind die Business Models für Athletes Hub folgende:
+Athlet:innen können sich immer kostenlos auf der Plattform registrieren und einzelne Features nutzen, wobei Werbung auf der Web-App angezeigt wird. Für die Nutzung aller Features ohne Werbung wird ein monatliches Abonnement von 5 $ fällig. Eine weitere Einnahmequelle sind die Athletes-Hub-Tournaments, die von Athletes Hub organisiert werden, wobei eine Teilnahmegebühr erhoben wird. Somit sind die Business Models für Athletes Hub folgende:
 
 ![](https://drive.google.com/uc?export=view&id=1_ezhjHPq3it46-32TuqtSfkjrzyXfTHj) 
 
@@ -95,15 +95,15 @@ Athlet:innen können sich immer kostenlos auf der Plattform registieren und einz
 
 ![](https://drive.google.com/uc?export=view&id=1TtHddMIy_uWYPKZ24ttRQQFLWLP6k1Iw) 
 
-In unserer Revenue-Berechnung beziehung wir uns auf die beiden Business-Models Freemium und Advertisments. Demnach sind bis zu 784.723 $ Umsatz möglich. 
-Die Berechnung dazu sieht folgender Maßen aus - es werden je die Useranzahl der beiden Modelle angezeigt. Die User des Freemium-Models zeigt diejenigen an, die für die Premium-Featurs ein Abonnement von 5 $ pro Monat zahlen. Die Advertisment-Einnahmen werden auf 0.18 $ pro 1000 User berechnet. Unsere Churn-Rate ( = User, die wir pro Quartal verlieren) beträgt 3 %. 
+In unserer Revenue-Berechnung beziehen wir uns auf die beiden Business-Models Freemium und Advertisments. Demnach sind bis zu 784.723 $ Umsatz möglich. 
+Die Berechnung dazu sieht folgender Maßen aus - es werden je die Useranzahl der beiden Modelle angezeigt. Die User des Freemium-Models zeigt diejenigen an, die für die Premium-Features ein Abonnement von 5 $ pro Monat zahlen. Die Advertisment-Einnahmen werden auf 0.18 $ pro 1000 User berechnet. Unsere Churn-Rate ( = User, die wir pro Quartal verlieren) beträgt 3 %. 
 
 | Source | Y1 - Q1 | Y1 - Q2 | Y1 - Q3 | Y1 - Q4 | Y2 - Q1 | Y2 - Q2 | Y2 - Q3 | Y2- Q4 | Y3 - Q1 | Y3 - Q2 | Y3 - Q3 | Y3 - Q4 | Y4 - Q1 | Y4 - Q2 | Y4 - Q3 | Y4 - Q4  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Advertisment-Model | 100 | 1.000 | 5.000 | 10.000 | 15.000 | 20.000 | 25.000 | 30.000 | 35.000 | 40.000 | 45.000 | 50.000 | 60.000 | 80.000 | 100.000 | 130.000  |
 | Freemium/Premium-Model | 10 | 100 | 500 | 1.000 | 1.500 | 2.000 | 2.500 | 3.000 | 3.500 | 4.000 | 4.500 | 5.000 | 6.000 | 8.000 | 10.000 | 13.000 |
 
-Weiterhin beträgt das Lifetime Value 425 $ für jeden zahlenden User (gerechnet auf 7 Jahre). Die Kosten für die Acquirierung von 1000 zahlenden Usern (Cost of Customer Acquisition) beträgt 15 $.
+Weiterhin beträgt das Lifetime Value 425 $ für jeden zahlenden User (gerechnet auf 7 Jahre). Die Kosten für die Akquirierung von 1000 zahlenden Usern (Cost of Customer Acquisition) beträgt 15 $.
 
 ## Phase 5 - How do you design & build your product?
 
@@ -114,4 +114,4 @@ Ein erstes Design wurde in Figma erstellt:
 
 ## Phase 6 - How do you scale your business?
 
-Der direkte Follow-On Market zu unserem Beachhead Market ist zunächst der gesamte Deutsche Schützenbund mit 1,3 Millionen Mitgliedern. Mit der Annahme, dass 10% der Personen die Permiumversion von Athletes Hub nutzen, ergibt sich ein TAM des Follow-On Marktes von 7,8 Millionen $. Weitere Märkte, die in Frage kommen, sind zunächst die Sportschütz:innen der DACH-Region, in Europa und weltweit. Athletes Hub könnte jedoch auch für andere Sportarten angepasst werden, wie zum Beispiel Darts, Leichtathletik, etc.
+Der direkte Follow-On Market zu unserem Beachhead Market ist zunächst der gesamte Deutsche Schützenbund mit 1,3 Millionen Mitgliedern. Mit der Annahme, dass 10% der Personen die Premiumversion von Athletes Hub nutzen, ergibt sich ein TAM des Follow-On Marktes von 7,8 Millionen $. Weitere Märkte, die in Frage kommen, sind zunächst die Sportschütz:innen der DACH-Region, in Europa und weltweit. Athletes Hub könnte jedoch auch für andere Sportarten angepasst werden, wie zum Beispiel Darts, Leichtathletik, etc.

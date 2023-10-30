@@ -49,7 +49,7 @@ Ein Wettkampf ist in drei Phasen unterteilt:
 In dieser Phase dürfen die Schütz:innen den ihnen zugewiesenen Schießstand belegen, also ihr Sportgerät und weiteres Equipment (Munition, Trinkflasche, Meterstab, etc.) auszupacken. Diese Phase dauert zehn Minuten. 
 
 *  Probeschießen:
-Die Schütz:innen haben hier 15 Minuten Zeit sich auf die Schießstand-Umgebung zu gewöhnen. In dieser Phase dürfen beliebg viele Schüsse abgegeben werden. Diese werden nicht zum Gesamtergebnis gezählt.
+Die Schütz:innen haben hier 15 Minuten Zeit sich auf die Schießstand-Umgebung zu gewöhnen. In dieser Phase dürfen beliebig viele Schüsse abgegeben werden. Diese werden nicht zum Gesamtergebnis gezählt.
 
 * Wettkampf:
 In dieser Phase geben die Sportschütz:innen eine gewisse Anzahl von Schüssen ab, die zum Gesamtergebnis zusammengezählt werden. Diese müssen in der disziplinspezifischen Zeitangabe abgegeben werden. Nach Ablauf der Zeit oder Abgabe der vorgegebenen Schussanzahl gilt der Wettkampf als beendet. Folgend eine Übersicht der abzugebenden Schüsse der jeweiligen Disziplinen:
