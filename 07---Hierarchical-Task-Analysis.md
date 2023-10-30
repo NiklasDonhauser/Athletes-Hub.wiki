@@ -2,9 +2,8 @@
 
 Im folgenden Abschnitt wird, die hierachische Task Analyse [3] vorgestellt.
 
-![Hierarchical Task Analysis made with PlantText](http://www.plantuml.com/plantuml/svg/dLN1Zjj63BtFLp3gpSYs0ThqP0InrqvJr75JUvEWG81YBD5ZGX9bp52xY8kzzHjwxMK_epV_M4VZMSahQB5jRnRuIBxtoA5VEz5MIkAir7lrJ7PO8bpJnceMfLnE3BPogDJOoPS2Nwa8dP4sLfVmkmBuMhJBmo-0gKvpOwkQiykgg2nyzUR5zo-_-zR7RXkaiVZbCUJynUpDx6L0tghnDx6VUfRXbXXXCVdrvmzNltsShwv-l9mi5AWHpAgyBf552rKCdzaNWqyeakjol_NVLC8wtH4U_tBxoWgCnms1LxxgQ0GhDEJ44bfa7sb4-CZ8Huv_RhUC31bQNsxZa0Hzm4T-AYZDVKJNJVbaagPUWC3SEi6YG4u2R0HpOgCttabFA_dWqB8kCNdUvCmltcag4cYu9k-rSpUUMSph6WoLLe7seZBqh_bw7cAryR7hOD2fUUXztze3-ygIqAFbD6639HOP2X33H7O52ZfuMsy6SZzpAmgkqHfq3hjInp_OawpPUAwkfO0knaSmHIV7Eo5pmjWk8yf_RwkjLx11RJT8qX-T5rnKnY0FpYicJsDoDw-tn8TwU_oxSogPaJlGleW-39cPV4IBn76KPtXrBhP5Bsivn4K8W0U3Sx1g25dt40d7kr0ZQGrQOeqCIn_ZZf2Fzlr3VeH6N859Pj6vfwZqqCDq88B-1vrkMPuWqkA6ANIxz1IBi4HNLXCJ6vTfGUwc_z-swM6LPFWn18Dc_JOUt3iK_QLx3edFgilcnrgqbOkmPdFE3aYIDE0rMiAuVSjAw81dhgptIEaExUagn3RX3KN7F8AmUKY6c7l2euXx3U-G64_uk30zm0_OM3Sbvnl2ah3Kd7MEJ6ftetT5cEZfoRZkJ1OwYm_gKnYs_rXWBSZjHQnyNniNOa6Skw3u9g0B9AdPT35rBp_L77D-MLrSLXc6qD24JZu4Z_7qU9iF8IUKd_a2Zsz4MwbDQxLFKQnETnAlSnWP1m6DHJOSR2ker6laBFwt_WC0)
+![Hierarchical Task Analysis made with PlantText](http://www.plantuml.com/plantuml/svg/dLR1Rjj64BtpAoRiJOZRe6rwA8mWigKWHLKdjPm41GmKIt543KGEXTsXZQZ8hT_GQo_-ZDxqOnqk5ro5e64dDzdpPkQzDxCZlNHYh5J4UMLsoHFPO8LmGvarB4dYjiHWQuT9SkhaOualaW2TaIcigU2l1E1RCMxhFm6ScTMsi7N3-NbTrXQ-UVNif-S__g2nJosoiFZnFkJysUpLxBb7VafElmlzaYSvheaH5jC_thox-lFz_FBgb_Ff8e5a0hDwsrJ8OeHgXclMOl01HRQcsgtrRwfWkTeG7lvrkzeAd9ws15verSa4Bh4W9vRG8cka5Q6HYKOE_wpNZ0mvMYsNEIH13MZarv9MMusOfYsVJbSh5I0mjqwmB95J3vl0dBWmcJgfjD9t3YsR2jEdRSxyv3T3PGejr_IjSUvMcOMys62iTE9fB-g27irNUOWrXSPkl45TSzyxj1O53fMblaVFQSe5LbZcA40CKzcKAEZWTPEDv5vpBmfkq1Re7CPIXxzPIJPSA5VNKq0NuXCuGoU7Ew6YmzYO4UI_jVLQ5MHeR8Oamz6fuB8kLF3el4BoMKYEytfDl6_MX_-YK-cCt9vsPV1XpCpqFLea3gCymYV7OdlqHIFxi0WTu7Xm3YvRGjPzZeJ3dQ-HzWPTOAC95nhZI4YZG_-Gxw4HLc2QMtJk8Ie3z3WT2A2le1ENvG4YFMwSGjobXrZu9RgoXfYuSBaHv3ZzBzkcpwkauu_16pGRjb7mu50Cb-uff9hLLEs7fHWh9txDvfplaIHjmKkqX67xBcgXFHwvijmXhJPekwiGshJgWs4A86pVKK7C0zr1mx44rnrIvroRrhM1QUDkpQRK3g6SY-UlD7buA1_y495XWOqWzvUkrWmR1hqWtZglvDQZIoHfk8YnaAKi38UStozFpkiSGmZUx8HgDkNFiCGoGwkOUFs3LXABWZnsyZexlDEexbypk3epPGuLiJOHP0VVTohHHXzRUI8PtgBD7cscFKeQMgd1VWcIXytyUY_ljNBSoVYrEhInku9WLC7XRbE6_m_zZOeVRt9BKeoG4zeUkGhtlSteSfyMt-KPYZMhZOJlIVzusDjajBVrGx62IV8IEG-_Slu7)
 <!--
-
 @startmindmap
 !theme vibrant
 
@@ -23,7 +22,7 @@ mindmapDiagram {
 
 !define LAYOUT_VERTICAL
  
-* Dokumentation \nund Wettkampf \nim Schiesßsport <<grey>>
+* Dokumentation \nund Wettkampf \nim Schießsport <<grey>>
 
 ** Registrieren <<task>>
 *** Öffnen der Webseite
@@ -74,15 +73,25 @@ mindmapDiagram {
 ******* Speichern der Eingabe
 
 
-
 ** Neues Spiel beginnen <<task>>
-*** Klicke auf \n"Meine Spiele"
-**** Klicke auf \n"Gegen Bisher Niemanden"
-***** Auswahl des Vereins
+*** Klicke auf \n"Neues Schiessspiel"
+**** Auswahl des Spiels
 ***** Einladen von Weiteren Leuten
 ****** Kopieren des Links und weiterleitung des Links
 ****** Scanen des QR-Codes
-******* Klicken auf \n"Spiel Starten
+***** Optional: Selber dem Schießspiel beitreten
+***** Klicken auf "Spiel Starten",\n sobald mindestens 2 Spieler
+
+
+** Neuen Wettbewerb beginnen <<task>>
+*** Klicke auf \n"Neuer Wettbewerb"
+**** Auswahl der Disziplin
+**** Einladen von Weiteren Leuten
+***** Kopieren des Links und weiterleitung des Links
+***** Scanen des QR-Codes
+**** Optional: Selber dem Wettkampf beitreten
+***** Verein auswählen
+****** Klicken auf "Wettbewerb Starten",\n sobald mindestens 2 Spieler
 
 ** Statistiken <<task>> 
 *** Einloggen
