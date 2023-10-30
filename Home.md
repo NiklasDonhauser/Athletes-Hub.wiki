@@ -20,7 +20,6 @@ Die initiale Idee und Ausarbeitung entstanden während des MIT Global Startup La
 Ergebnisse:
 * [Sportschießen](https://github.com/ValdrDarmir/Athletes-Hub/wiki/02---Sportschie%C3%9Fen)
 * [MIT GSL](https://github.com/ValdrDarmir/Athletes-Hub/wiki/03---MIT-GSL)
-* [Competition Analysis](https://github.com/ValdrDarmir/Athletes-Hub/wiki/06---Competition-Analysis)
 * [Personas](https://github.com/ValdrDarmir/Athletes-Hub/wiki/09---Personas)
 * [Umfragen und Interviews](https://github.com/ValdrDarmir/Athletes-Hub/wiki/18---Umfragen-und-Interviews)
 
