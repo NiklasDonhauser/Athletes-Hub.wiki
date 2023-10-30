@@ -1,5 +1,4 @@
 # Welcome to the Athletes-Hub wiki!
-<img align="right" style="width: 100px" src="https://github.com/ValdrDarmir/Athletes-Hub/blob/main/logo.png"></img>    
 
 # Athletes Hub Projektdokumentation
 
