@@ -692,13 +692,13 @@ Bennis Anmerkungen README:
 
 ### Topic 1: Wiki
 - Disclaimer: Bilder werden nicht immer geladen
-  - wird gemacht
+  - wird gemacht Chris
 - Mehr Seiten anzeigen (Seite) verweis auf Issues und Project board
   - Macht Chris
 - Drei Punkte auf Home?
   - Macht Benni
 - Logo Startseite
-  - Wird gemacht
+  - Wird gemacht Chris
 - Quelle Cindy
   - von pexels
 - TODOS in code
