@@ -1,4 +1,4 @@
-# Requirement Document
+# Requirements Document
 
 Im folgenden Abschnitt werden alle Anforderungen an Athletes Hub erläutert. Diese Anforderungen wurden im MIT GSL erarbeitet und stammen aus Nutzerumfragen, sowie Nutzerinterviews und Fragebögen. Die Priorität kann Niedrig, Mittel oder Hoch sein und stellt die Wichtigkeit der Funktion dar. Die Quelle gibt an, woher dieses Feature stammt. In den meisten Fällen sind diese Informationen aus Nutzerumfragen, Fragebögen, Interviews und aus dem internen Team-Meeting.
 
