@@ -12,7 +12,7 @@
 | Evaluation                   | ![](https://geps.dev/progress/100)  |
 | **Gesamt**                   | ![](https://geps.dev/progress/98) |
 
-\* Dokumentationsfortschritt über *markdown-progress [gepser, 2022](20---Literaturverzeichnis#softwareverzeichnis)*
+\* Dokumentationsfortschritt über *markdown-progress [gepser, 2022](Literaturverzeichnis#softwareverzeichnis)*
 
 # Athletes Hub Projektdokumentation
 Dieses Wiki dient als Dokumentation zum Projekt Athletes-Hub. Athletes-Hub ist eine Anwendung die Sportschützen bei ihrem Training unterschützen soll. Es handelt sich dabei um eine Webapp: [Link zur Seite](https://valdrdarmir.github.io/Athletes-Hub/). Die Anwendung bietet die Möglichkeit Training zu dokumentieren und mit Statistiken auszuwerten. Außerdem können über Athletes-Hub Schießspiele und Wettkämpfe remote über die App ausgetragen werden.
@@ -37,4 +37,8 @@ Abschließend wurde zur Evaluation des MVPs eine [Nutzerstudie](https://github.c
 Eine Zusammenfassung aller verwendeten Technologien ist unter [Technologie](https://github.com/ValdrDarmir/Athletes-Hub/wiki/15---Technologie) zu finden.
 
 ## Projektmanagement
-Für das Projekt wurden den Teammitgliedern verschiedene Aufgabenbereiche zugeteilt ([Team und Aufgabenbereiche](https://github.com/ValdrDarmir/Athletes-Hub/wiki/14---Team-und-Aufgabenbereiche)). Das Projekt wurde mit agilen Elementen umgesetzt …. Es fanden wöchentliche Team Meetings statt in denen diskutiert wurde, was bisher gemacht wurde, was der aktuelle Stand des Projekts ist, welche Probleme aufgetreten sind und was die nächsten Schritte sind ([Meeting Protokolle](https://github.com/ValdrDarmir/Athletes-Hub/wiki/04---Meeting-Protokolle)).
+Für das Projekt wurden den Teammitgliedern verschiedene Aufgabenbereiche zugeteilt ([Team und Aufgabenbereiche](https://github.com/ValdrDarmir/Athletes-Hub/wiki/14---Team-und-Aufgabenbereiche)).
+
+Zu Beginn wurden Meilensteine definiert, welche lose Aufgaben umfassen, die bis zu bestimmten Zeitpunkten umgesetzt werden sollten. Zusätzlich wurden anfängliche Tickets erstellt und Teammitgliedern zugeordnet. Ihr aktueller Stand wird in einem [Kanban Board](https://github.com/users/ValdrDarmir/projects/8) festgehalten. Weiter wurde mit einem agil angelehntem Ansatz gearbeitet. Dabei wurde in wöchentlichen Team-Meetings der Fortschritt und Probleme zu aktuellen Tickets besprochen und das weitere Vorgehen geplant. Weitere Tickets konnten frei von jedem Teammitglied erstellt werden, diese wurden auch wöchentlich besprochen.
+
+Die Ergebnisse der Meetings wurde unter [Meeting Protokolle](https://github.com/ValdrDarmir/Athletes-Hub/wiki/04---Meeting-Protokolle) festgehalten.

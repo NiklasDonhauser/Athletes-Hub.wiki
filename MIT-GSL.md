@@ -6,7 +6,7 @@ _Da dieses Projekt im MIT Global Startup Lab entwickelt wurde, möchten wir eine
 
 ### Idee & Total Adressable Market
 
-Die Idee für Athletes Hub entstand ursprünglich im Gespräch mit Athlet:innen und Trainer:innen des Schießsports. Bei Trainingslagern wird immer wieder zur Auflockerung ein Schießspiel gespielt, welches sich oft an Brettspielen oder Regeln anderer Sportarten orientiert. Zum Beispiel gibt es das sogenannte Stufenschießen, in dem eine Zeitbegrenzung vorgegeben wird und die teilnehmenden Athlet:innen Stufen erklimmen. Eine Stufe könnte zum Beispiel sein: "Schieße fünf Schüsse, die eine 10 sind". Für dieses und viele andere Schießspiele braucht es meist eine dritte Person, die den aktuellen Spielstand überprüft, aktualisiert und ansagt. Diese dritte Person kann dann ihre eigentliche Tätigkeit (Training oder Coachen) nicht ausführen. Weiterhin müssen sich Athlet:innen an einem Ort versammeln. Somit entstand die Idee einer App für eine digitalisierte und remote ausführbare Trainingsmöglichkeit von Schießspielen. (Mehr Infos zum Sportschießen siehe [Einführung in das Sportschießen](02---Sportschießen))
+Die Idee für Athletes Hub entstand ursprünglich im Gespräch mit Athlet:innen und Trainer:innen des Schießsports. Bei Trainingslagern wird immer wieder zur Auflockerung ein Schießspiel gespielt, welches sich oft an Brettspielen oder Regeln anderer Sportarten orientiert. Zum Beispiel gibt es das sogenannte Stufenschießen, in dem eine Zeitbegrenzung vorgegeben wird und die teilnehmenden Athlet:innen Stufen erklimmen. Eine Stufe könnte zum Beispiel sein: "Schieße fünf Schüsse, die eine 10 sind". Für dieses und viele andere Schießspiele braucht es meist eine dritte Person, die den aktuellen Spielstand überprüft, aktualisiert und ansagt. Diese dritte Person kann dann ihre eigentliche Tätigkeit (Training oder Coachen) nicht ausführen. Weiterhin müssen sich Athlet:innen an einem Ort versammeln. Somit entstand die Idee einer App für eine digitalisierte und remote ausführbare Trainingsmöglichkeit von Schießspielen. (Mehr Infos zum Sportschießen siehe [Einführung in das Sportschießen](Sportschießen))
 
 Mit Brainstorming-Sessions konnte diese Idee mit folgenden möglichen Features ausgebaut werden:
 - allgemeine Challenges (User gegen User, individuelle Zeitbegrenzung, Wettkampfmodus nach (inter-)nationalen Regeln)
@@ -24,12 +24,12 @@ Athletes Hub sieht als Beachhead Market die 260.000 junge Schütz:innen des Deut
 
 Um aktuelle und spezifische Einblicke in die Bedürfnisse und Ziele unserer Zielgruppe zu erhalten, wurde Primary Market Research betrieben. Hierbei haben wir Interviews und Online-Fragebögen verwendet, welche Fragen über die Demographie, das Trainingsverhalten, Hilfsmittel/Tools im/für das Sportschießen und das Kaufverhalten beinhalteten. 
 
-Da diese Inhalte mit dem MIT-GSL-Kurs verbunden waren, musste der Fragebogen in wenigen Tagen erstellt, verteilt und ausgewertet werden. In dieser kurzen Zeit konnten wir sieben Personen aus dem Schießsport erreichen und befragen. Nachfolgend haben wir vier Personen detaillierter interviewt und Sie spezifisch auf unsere Idee befragt. Hierfür wurde eine High Level Product Specification erstellt. Die Ergebnisse wurden anschließend in Customer Forms zusammengefasst. Siehe: [Customer Forms](50---Umfragen-und-Interviews.md#pmr---feedback-umfrage)
+Da diese Inhalte mit dem MIT-GSL-Kurs verbunden waren, musste der Fragebogen in wenigen Tagen erstellt, verteilt und ausgewertet werden. In dieser kurzen Zeit konnten wir sieben Personen aus dem Schießsport erreichen und befragen. Nachfolgend haben wir vier Personen detaillierter interviewt und Sie spezifisch auf unsere Idee befragt. Hierfür wurde eine High Level Product Specification erstellt. Die Ergebnisse wurden anschließend in Customer Forms zusammengefasst. Siehe: [Customer Forms](Umfragen-und-Interviews.md#pmr---feedback-umfrage)
 
 Aus diesen Erkenntnissen konnten wir einen typischen User für unsere App erstellen:
 
 Cindy Schmidt ist 20 Jahre alt, studiert in Regensburg Psychologie und ist Mitglied der Bayernkaders. Ihre Motivation zieht sie aus dem Wunsch an einem Finale mit dem Luftgewehr teilzunehmen und einen höheren Kader-Status zu erreichen. Sie möchte effizienter trainieren, ein Training mit Wettkampf-Feeling durchführen, ihren Fortschritt speichern und einsehen, sowie allgemein eine gute Life-Sport-Balance zu haben. 
-Für mehr Informationen zu dieser Persona siehe: [Persona Cindy Schmidt](09---Personas)
+Für mehr Informationen zu dieser Persona siehe: [Persona Cindy Schmidt](Personas)
 
 
 ## Phase 2 - What can you do for your customer?
