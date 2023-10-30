@@ -50,7 +50,7 @@
     2. [IDA](06---Competition-Analysis#ida)
     3. [shoot report](06---Competition-Analysis#shoot-report)
 7. [Hierarchical Task Analysis](07---Hierarchical-Task-Analysis)
-8. [Work Breakdown Structure](08---Work-Breakdown-Structure)
+8. [Projektablauf](08---Projektablauf)
 9. [Personas](09---Personas)
     1. [Cindy Schmidt](09---Personas#cindy-schmidt)
 10. [Requirement Document](10---Requirement-Document)

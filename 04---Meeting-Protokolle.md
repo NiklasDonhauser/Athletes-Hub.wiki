@@ -524,6 +524,8 @@ Vorgestellt von Benni:
 
 - E-Mail an Jakob Sprechstunde, Hinweis auf Abschlusspräsentation, da dort Kurs
 
+<hr>
+
 ## Meeting XVIII (08.10.2023) - Endpräsentation
 
 |                              |                                     |
@@ -694,6 +696,7 @@ Bennis Anmerkungen README:
 - Drei Punkte auf Home?
 - Logo Startseite
 - Quelle Cindy
+- TODOS in code
 
 <hr>
 
