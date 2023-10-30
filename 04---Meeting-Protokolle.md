@@ -692,12 +692,29 @@ Bennis Anmerkungen README:
 
 ### Topic 1: Wiki
 - Disclaimer: Bilder werden nicht immer geladen
+  - wird gemacht
 - Mehr Seiten anzeigen (Seite) verweis auf Issues und Project board
+  - Macht Chris
 - Drei Punkte auf Home?
+  - Macht Benni
 - Logo Startseite
+  - Wird gemacht
 - Quelle Cindy
+  - von pexels
 - TODOS in code
+  - Wird entfernt
 - Abgabe machen
+  - Macht Sabrina
+
+- Fotos und Videos von Abschlusspräsi
+  - Wird in Grips hochgeladen
+- Reihenfolge ändern
+  - Macht Benni
+- Quellen 
+  - Macht Niklas
+- Use Case Competition
+  - Macht Niklas
+  - Auslöser ändern
 
 <hr>
 
