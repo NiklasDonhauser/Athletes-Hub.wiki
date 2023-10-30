@@ -7,9 +7,10 @@
 Dieses Wiki dient als Dokumentation zum Projekt Athletes-Hub. Athletes-Hub ist eine Anwendung die Sportschützen bei ihrem Training unterschützen soll. Es handelt sich dabei um eine Webapp: [Link zur Seite](https://valdrdarmir.github.io/Athletes-Hub/). Die Anwendung bietet die Möglichkeit Training zu dokumentieren und mit Statistiken auszuwerten. Außerdem können über Athletes-Hub Schießspiele und Wettkämpfe remote über die App ausgetragen werden.
 
 _Disclaimer:_
-_* Eventuell kann es manchmal kurz dauern, bis Bilder im Wiki geladen werden. Es kann auch vorkommen das Bilder nicht geladen werden, in diesem Fall sollte die Seite refreshed werden._
 
-_* Leider kann die Naviagionsleiste auf der rechten Seite nicht komplett angezeigt werden, diese kann durch einen Klick auf "show X more pages" ausgeklappt werden_
+_ * Eventuell kann es manchmal kurz dauern, bis Bilder im Wiki geladen werden. Es kann auch vorkommen das Bilder nicht geladen werden, in diesem Fall sollte die Seite refreshed werden._
+
+_ * Leider kann die Naviagionsleiste auf der rechten Seite nicht komplett angezeigt werden, diese kann durch einen Klick auf "show X more pages" ausgeklappt werden_
 
 ## Projektablauf
 ![Projektablauf](https://github.com/ValdrDarmir/Athletes-Hub/assets/54642327/73f0b156-723c-4764-97ce-95397958a47a)
