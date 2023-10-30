@@ -53,7 +53,7 @@ Hier werden einige Use Cases erklärt und erläutert.
 
 | Schritt               | Beschreibung                                                                                                                      |
 | ------------------ | -------------------------------------------------------------------------------------------------------------------------------- |
-| 1:                 | User öffnet die Athletes Hub Seite und meldet sich an.                                                                                              |
+| 1:                 | User öffnet die Athletes Hub Seite.                                                                                              |
 | 2:                 | User klickt auf "Profil bearbeiten" auf der Hauptseite oder öffnet das Seitenmenü und klickt dort auf "Mein Profil"                                                                           |
 | 3:                 | User kann nun einen Verein und eine Disziplin hinzufügen.                                                                   |
 | 4:                 | User kann seinen Nutzernamen ändern.                                                                                  |
@@ -73,7 +73,7 @@ Hier werden einige Use Cases erklärt und erläutert.
 
 | Schritt               | Beschreibung                                                                                                                      |
 | ------------------ | -------------------------------------------------------------------------------------------------------------------------------- |
-| 1:                 | User öffnet die Athletes Hub Seite und meldet sich an.                                                                                              |
+| 1:                 | User öffnet die Athletes Hub Seite.                                                                                              |
 | 2:                 | User klickt auf "Trainingsdaten"                                                                            |
 | 3:                 | User sieht seine bisherigen Daten und kann neue Daten durch das Klicken von "Neue Daten Hinzufügen" eingeben.                                                               |
 | 4:                 | User kann nun Disziplin, Datum, Startzeit, Endzeit, Serie und Notizen hinzufügen.                                                                                  |
@@ -92,7 +92,7 @@ Hier werden einige Use Cases erklärt und erläutert.
 
 | Schritt               | Beschreibung                                                                                                                      |
 | ------------------ | -------------------------------------------------------------------------------------------------------------------------------- |
-| 1:                 | User öffnet die Athletes Hub Seite und meldet sich an.                                                                                              |
+| 1:                 | User öffnet die Athletes Hub Seite.                                                                                              |
 | 2:                 | User klickt auf "Neues Spiel starten" oder öffnet das seitliche Menü und klickt dort auf "Neues Spiel".                                                                           |
 | 3:                 | User kann nun das Spiel auswählen, die Disziplin auswählen und im Fall von "Treppensteigen" die Anzahl an Stufen eingeben.                                                                   |
 | 4:                 | User bestätigt seine Eingaben mit dem Klick auf "Los geht's"                                                                                  |
@@ -112,7 +112,7 @@ Hier werden einige Use Cases erklärt und erläutert.
 
 | Schritt               | Beschreibung                                                                                                                      |
 | ------------------ | -------------------------------------------------------------------------------------------------------------------------------- |
-| 1:                 | User öffnet die Athletes Hub Seite und meldet sich an.                                                                                              |
+| 1:                 | User öffnet die Athletes Hub Seite.                                                                                              |
 | 2:                 | User klickt auf "Neuer Wettbewerb" oder öffnet das seitliche Menü und klickt dort auf "Neuer Wettbewerb".                                                                           |
 | 3:                 | User kann nun die Disziplin (Luftgewehr oder Luftpistole) wählen.                                                                |
 | 4:                 | User bestätigt seine Eingaben mit dem Klick auf "Los geht's"                                                                                  |
@@ -133,7 +133,7 @@ Hier werden einige Use Cases erklärt und erläutert.
 
 | Schritt               | Beschreibung                                                                                                                      |
 | ------------------ | -------------------------------------------------------------------------------------------------------------------------------- |
-| 1:                 | User öffnet die Athletes Hub Seite und meldet sich an.                                                                                              |
+| 1:                 | User öffnet die Athletes Hub Seite.                                                                                              |
 | 2:                 | User klickt auf "Statistiken" auf der Hauptseite oder öffnet das Seitenmenü und klickt dort auf "Statistiken"                                                                           |
 | 3:                 | User kann nun seine Statistiken betrachten.                                                                    |
 | 4:                 | User kann mithilfe der Optionen bestimmte Daten filtern.                                                                                  |
