@@ -11,7 +11,7 @@ skin rose
 <style>
   wbsDiagram {
     .arrowCond{
-      FontSize 24
+      FontSize 25
     }
   }
 </style>
@@ -55,14 +55,24 @@ skin rose
 @endwbs
 -->
 
-![Projektablauf II](http://www.plantuml.com/plantuml/svg/JPB1JkGm38RlVGhl3T3kYk60j3UGO7QH640QU82qTPkehJDod1d1io1nuHdsnAqlXfDs1cvn7F_-_3iNGGpBhWp53x4u86nToOQaA4Bd2DW7B8eJk1JRes20Vx7K-0IkCBYMzAIv64eJeTRiqhM3WGVsukLvaxDBmoNIJrXNbbqZBO__npU4IFN-Ill3-4urCcNfHmpYg8MZnVdlnUbnLXbVI-GDZnyDadPYM4Rgn7d2YI7Lr94hsvlOG3D-CDGEuIxA2tAGgC74IXiJGbJrhQSzG8QP1qe0twjc2lW5PtyED0-z8LAHUVocDJeYf1Bi-vbe7IkBGAQooO_Iw7nJuYfXAg7bBuMmGvOKPcjz5mSaCMa-EBhMIdtInY1AaQFxJhpwCS5SEzghmNhZMK9b7Qh7KxiLOdOpBwNpohUdJejngIkiRXxXx_es9wRX3JMUrMVD7XokBFdUj-vmOOPyU1eQDleistX3Whnrk0lVrEO5N23L-jC-0G00)
+![Projektablauf II](http://www.plantuml.com/plantuml/svg/LP7VQjH05CRlynJ7krgqseA2i2mLjwi5guNKQpb9Jf8XoPdbp9aDhVWcWZTz1F6gTtaJdyIPsUoMNWHo_dmVl_FDkLCK7GkNFTEM1eAjAGHPiynrXa6ieonREBtjQPa1XCMLmKPmW1-X13X14Jj-i5pD3O2rPStD7S7PczJvcSLlyMesoOxXlROzAJduv8jG7t-7V_T_5ek3rN8Pkx0YPneEVq7XNO4Ugg1PcsP0k1QhLcytQRf6AOXVG5wsOcfjPFex_IRmNErRA0hJFLSadAnloAdX1evEtvwSldwUNAPV1Sb6feUQ6C8ch3rtQYnJOaYQoalPzkXhgAS7WSeGVF5wH-BKXsB7oXjqpWVthUKzG8991oM09wgP0bx2sRi3pNMFpC5aFhzkC9m8KK9zFnFblcm96Cisvb4WL_DW5J43OIkF3cuaqLYcQ6td1sB5U1ySNGHbM6cyqq2Hgg-Tse9a1tDXUEy6-SQAkh8r53BcDBuYIcccH-biuDjJnuSn6cLNbpVmCV-S1hlZaMih5KNJGy9boxQtZJaqS4W_tuPQCAob62zPIRQ6HfTcJnxWdBWQ2_SV)
 <!--
 @startwbs
 !theme vibrant
 
 skin rose
 
+<style>
+  wbsDiagram {
+    .arrowCond {
+      FontSize 25
+    }
+  }
+</style>
+
 * Athletes Hub
+
+**_ ⤴<<arrowCond>>
 
 ** Design
 *** Ausbau des Figma Prototyp
