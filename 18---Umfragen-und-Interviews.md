@@ -211,7 +211,6 @@ Einzelne Schießspiele wurden mit unterschiedlichen Namen genannt (z.B. "Pyramid
 | --- | --- |
 | Treppensteigen | 7 |
 | Tennis | 7 |
-| Treppensteigen | 7 |
 | Schusswert-Ansage | 6 |
 | Fuchs & Hase | 6 |
 | Equipment-Verlieren | 4 |
