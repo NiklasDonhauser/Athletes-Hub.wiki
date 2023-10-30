@@ -1,12 +1,20 @@
 # Projektablauf
 
 Die beiden nachfolgenden Abbildungen, stellen den Projektverlauf dar. 
-![Projektablauf I](http://www.plantuml.com/plantuml/svg/LLF1Sjf03BtxAzGRPQQ48JEP7aCXfEw4DXD83nakQoo3nelMNUsIqk_fP-J6ZrLUauOSBJqzFRstlfPWV7Wk9FiGjhX3s5FX3OSiaveOl1FCiZwCmzPYG86liSZwVSXBHAw8oyWRMF6Y9O5vleJRnHtqHbU3uTLWD1nTVbHm7svzR1haWcoBJwKROkCBfD0IwABI22nLW87K7aTvQvVeMmekIRTcxVgvyNKmREn14BG13_WhabVz72GHB5qm5iQbHn5JM4mZ658lvu1-J_WiK1rVFDoZ5ySczPu8xIR9XG8bq4ufquOLlzDqFlFJs8XmxrtZX08vJjKxgX0c1xl6xgI9spKOjBzNx3bmYciI_L29Qla67fb2kdAc7l4Vx51V8WdhCJ1t9TfKUi0zSkmScVdZopQ922uScjFGZ3Rgw6knS_Ptz6-uD3ikPBsriUL-JN1uEHX-FalmFwJnnx-YBfjMFgJnVDVOv7nNMt5lp9NHGxv5ImYVu8PBX1zrS0Nw4rsi18EU1dkTG69DU6g2FX73DVHc6cLX13lm9B-OJA6X1gq2JvURTKYnJ0t90HxpLFuUbTFNJlFjGjCpA-hCMhJoDD3wPCsYqQJnVJAE9SkkaKlz7_u1)
+![Projektablauf I](http://www.plantuml.com/plantuml/svg/LLF1JXjB4BplL_IxyIp5M2P2ELW8nyR44IG8GmuHKZJhBTijp_PifcTDJ1GfohVm3xbmuq_uaioEBGm77xggkborhJdMO7oupJNxBonGWbQSUoCXotJ9GjufigodOMrnb155uP3Dt9kIViQHg6syTxS39yLc9Xev2HE-0tNV9kHNrlnw-rkFh4NziB08KFfGvrchHUC2a1bBKSkSRcJI9ABpyHMTJivehtlOxXoskvtkmVzHtA9JNrSL96VRw1Dqmc9y3WuH81OgZD9LR6CeqVrQTtG1trX8mGMGHPxEZLy68yQk5HG9kiJtcZrAID1aSEM2iTGlF5HDRf5M418tbW2_OjmgpHuVF5t0gnEJkAyCEqznAOS6BgDb-eSRUPNfvSuNOslGXNULKmxi9A5dF0CDrdOAIlF0bHL2v5TH-r8un9Gr3Z7YagFrjN18BKSiHkwmKRslMGMgTEuAs0HTOWMfiT7wnuT52X5SM5VRfH7FI_CCRhxiZzhlT6ctd-jqOMlLtGKx1-tEkzq5TvBAFzuh99WcFgNrSLbPbC_OZUprPMPYaO-rPT0REf42z7aPN0w_jQjdYX2hqIfkW0MUXYP0SYDBsXknHsuK6_5Wl3yOKiKLR1HkcvjfI6SP6jOrNOyJ_AcEddxf96oF5clEs2PkqiJJm4l8PguO5gyluqIRHj_ewVUVf_k_lTxpIpcAh-0OKiJ7z0y0)
 <!--
 @startwbs
 !theme vibrant
 
 skin rose
+
+<style>
+  wbsDiagram {
+    .arrowCond{
+      FontSize 24
+    }
+  }
+</style>
 
 * Athletes Hub
 ** Ideenfindung \nStart MIT GSL (26.06.2023)
@@ -43,6 +51,7 @@ skin rose
 *** Spiele
 *** Competitions
 
+**_  ⤷<<arrowCond>>
 @endwbs
 -->
 
