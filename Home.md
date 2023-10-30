@@ -8,9 +8,9 @@ Dieses Wiki dient als Dokumentation zum Projekt Athletes-Hub. Athletes-Hub ist e
 
 _Disclaimer:_
 
-_ * Eventuell kann es manchmal kurz dauern, bis Bilder im Wiki geladen werden. Es kann auch vorkommen das Bilder nicht geladen werden, in diesem Fall sollte die Seite refreshed werden._
+* _Eventuell kann es manchmal kurz dauern, bis Bilder im Wiki geladen werden. Es kann auch vorkommen das Bilder nicht geladen werden, in diesem Fall sollte die Seite refreshed werden._
 
-_ * Leider kann die Naviagionsleiste auf der rechten Seite nicht komplett angezeigt werden, diese kann durch einen Klick auf "show X more pages" ausgeklappt werden_
+* _Leider kann die Naviagionsleiste auf der rechten Seite nicht komplett angezeigt werden, diese kann durch einen Klick auf "show X more pages" ausgeklappt werden_
 
 ## Projektablauf
 ![Projektablauf](https://github.com/ValdrDarmir/Athletes-Hub/assets/54642327/73f0b156-723c-4764-97ce-95397958a47a)
