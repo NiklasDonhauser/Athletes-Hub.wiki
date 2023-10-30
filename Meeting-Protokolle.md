@@ -715,8 +715,11 @@ Bennis Anmerkungen README:
 - Use Case Competition
   - Macht Niklas
   - Auslöser ändern
-
-<hr>
+- Matrix in Home verlinken
+- Axure Video
+- Entfernen vom Projektfortschritt
+- Abbildungen pro Seite angeben Quelle
+  - Quelle
 
 ## Projekt Meeting I (11.07.2023) - Thema Präsentation & Rücksprache
 
