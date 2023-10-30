@@ -63,10 +63,10 @@ Für eine genauere Analyse der Task-Success-Rate wurden die Unteraufgaben einzel
 
 Hierbei ist zu erkennen, dass die Fehler bei Task 1 ausschließlich mit der Unteraufgabe “Profil ergänzen” auftraten. Die Teilnehmenden haben dabei zwar ihr Verein und Disziplin eingetragen, diese aber nicht gespeichert. 
 Bei der Unteraufgabe “Siehe dir die Statistik an” wurde teils nur die Übersicht der vorher getätigten Trainingseingaben eingesehen oder die Statistik nicht auf die richtige Disziplin gefiltert. 
-Die Unteraufgabe “nehme am Wettbewerb selbst teil” ist verknüpft mit der Aufgabe “Profil ergänzen”, da ohne gespeicherten Verein keine Teilnahme am Wettbewerb möglich ist. ID8 ging dabei zurück in das Profil um einen Verein zu ergänzen und konnte deshalb diese Aufgabe trotz fehgeschlagener Aufgabe “Profil ergänzen” abschließen.
+Die Unteraufgabe “nehme am Wettbewerb selbst teil” ist verknüpft mit der Aufgabe “Profil ergänzen”, da ohne gespeicherten Verein keine Teilnahme am Wettbewerb möglich ist. ID8 ging dabei zurück in das Profil um einen Verein zu ergänzen und konnte deshalb diese Aufgabe trotz fehlgeschlagener Aufgabe “Profil ergänzen” abschließen.
 ID2 verzeichnete die geringste Task-Succession-Rate. Während des Tests schien die Testperson von der Testumgebung verunsicher zu sein.
 
-Mit diesen Ergebnissen lassen sich hier erste klare Usability Probleme erkennen:
+Mit diesen Ergebnissen lassen sich hier erste Usability Probleme erkennen:
 
 | Unteraufgabe | Task Success Rate | aufgetretenes Problem | mögliche Lösung |
 | --- | --- | --- | --- |
