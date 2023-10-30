@@ -53,7 +53,7 @@
 8. [Projektablauf](08---Projektablauf)
 9. [Personas](09---Personas)
     1. [Cindy Schmidt](09---Personas#cindy-schmidt)
-10. [Requirement Document](10---Requirement-Document)
+10. [Requirements Document](10---Requirements-Document)
     1. [1 Allgemeine Anforderungen](10---Requirement-Document#1-allgemeine-anforderungen)
     2. [2 Usability](10---Requirement-Document#2-usability)
     3. [3 Spiele](10---Requirement-Document#3-spiele)
