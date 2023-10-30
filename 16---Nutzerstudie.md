@@ -123,6 +123,7 @@ Durch den Test konnten auch einige Schwachstellen der Applikation identifiziert 
 | Schrift etwas klein                                                   | Alle                                 | Schriftgröße ändern, v.a. für Countdown-Anzeige                               |
 | Serieneingabefelder müssen immer manuell selektiert werden            | Trainingsdoku - Neue Session         | “Neue Serie”-Buttoninput fügt Serie hinzu und selektiert das Feld automatisch |
 | Schwierigkeit des Schießspiels zu hoch                                | Schießspiel - Treppensteigen         | Neue Evaluation mit Trainern der Stufen; Indiviualisierbarkeit der Stufen     |
+| Notiz des vorherigen Trainingseintrages wird in die neue Session übertragen | Trainingsdoku - Neue Session | Inputfield "Notizen" nach Speichern leeren |
 | Fehlende Möglichkeit nur ein Gesamtergebnis einzutragen               | Trainingsdoku - Neue Session         | Neben Serieneingabe auch ein Feld für Gesamtergebnis hinzufügen               |
 | Fehlende Unterscheidungen des Trainings                               | Trainingsdoku - Neue Session         | Trockentraining als Möglichkeit hinzufügen                                    |
 | Unauffällige Anzeige des aktuellen Rankings                           | Schießspiel / Wettbewerb             | Größere Schriftart                                                            |
