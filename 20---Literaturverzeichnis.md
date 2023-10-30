@@ -6,29 +6,27 @@
 
 [3] Stanton, N. A. (2006). Hierarchical task analysis: Developments, applications, and extensions. Applied ergonomics, 37(1), 55-79.
 
-[4] Tausworthe, R. C. (1979). The work breakdown structure in software project management. Journal of Systems and Software, 1, 181-186.
+[4] Deutscher Olympischer Sportbund (2022). Bestandserhebung 2022. Retrieved from https://www.dosb.de/medienservice/statistiken.
 
-[5] Deutscher Olympischer Sportbund (2022). Bestandserhebung 2022. Retrieved from https://www.dosb.de/medienservice/statistiken.
+[5] Deutscher Schützenbund e.V. (2022). Sportordnung des Deutschen Schützenbundes e.V
 
-[6] Deutscher Schützenbund e.V. (2022). Sportordnung des Deutschen Schützenbundes e.V
+[6] ISSF (2022). 10m AIR RIFLE an 10m AIR PISTOL. Individual events. Retrieved from https://www.issf-sports.org/theissf/rules_and_regulations/ristol_rules.ashx Statista (2023).
 
-[7] ISSF (2022). 10m AIR RIFLE an 10m AIR PISTOL. Individual events. Retrieved from https://www.issf-sports.org/theissf/rules_and_regulations/ristol_rules.ashx Statista (2023).
+[7] Abbildungen Abbildung 1a, 1b und 2: ISSF 10 meter air rifle (n.d.) In Wikipedia. Retrieved from https://en.wikipedia.org/w/index.php?title=ISSF_10_meter_air_rifle&oldid=1150799968.
 
-[8] Abbildungen Abbildung 1a, 1b und 2: ISSF 10 meter air rifle (n.d.) In Wikipedia. Retrieved from https://en.wikipedia.org/w/index.php?title=ISSF_10_meter_air_rifle&oldid=1150799968.
+[8] Abbildung 2b: ISSF 10 meter air pistol (n.d.) In Wikipedia. Retrieved from https://en.wikipedia.org/w/index.php?title=ISSF_10_meter_air_pistol&oldid=1085958421.
 
-[9] Abbildung 2b: ISSF 10 meter air pistol (n.d.) In Wikipedia. Retrieved from https://en.wikipedia.org/w/index.php?title=ISSF_10_meter_air_pistol&oldid=1085958421.
+[9] Abbildung 3: Diabolo (Projektil) (n.d.). In Wikipedia. Retrieved from https://de.wikipedia.org/w/index.php?title=Diabolo_(Projektil)&oldid=220629048.
 
-[10] Abbildung 3: Diabolo (Projektil) (n.d.). In Wikipedia. Retrieved from https://de.wikipedia.org/w/index.php?title=Diabolo_(Projektil)&oldid=220629048.
+[10] Trainingsbuddy: https://www.trainingsbuddy.com/
 
-[11] Trainingsbuddy: https://www.trainingsbuddy.com/
+[11] IDA: https://sport-iat.de/iat-hub/sportinformatik/fachbereich
 
-[12] IDA: https://sport-iat.de/iat-hub/sportinformatik/fachbereich
+[12] Shoot report: https://www.burkhardt-sport.solutions/
 
-[13] Shoot report: https://www.burkhardt-sport.solutions/
+[13] Schrepp, M.. User experience questionnaire. User Experience Questionnaire (UEQ). https://www.ueq-online.org/
 
-[14] Schrepp, M.. User experience questionnaire. User Experience Questionnaire (UEQ). https://www.ueq-online.org/
-
-[15] Philipp Mayring. 2015. Qualitative Content Analysis: Theoretical Background and Procedures. In Approaches to Qualitative Research in Mathematics Education: Examples of Methodology and Methods, Angelika Bikner-Ahsbahs, Christine Knipping, and Norma Presmeg (Eds.). Springer Netherlands, Dordrecht, 365–380. https://doi.org/10.1007/978-94-017-9181-6_1
+[14] Philipp Mayring. 2015. Qualitative Content Analysis: Theoretical Background and Procedures. In Approaches to Qualitative Research in Mathematics Education: Examples of Methodology and Methods, Angelika Bikner-Ahsbahs, Christine Knipping, and Norma Presmeg (Eds.). Springer Netherlands, Dordrecht, 365–380. https://doi.org/10.1007/978-94-017-9181-6_1
 
 # Softwareverzeichnis
 [1] gepser.(2022,December 05). markdown-progress. GitHub. https://github.com/gepser/markdown-progress

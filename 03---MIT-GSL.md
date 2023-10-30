@@ -17,7 +17,7 @@ Somit soll Athletes Hub eine App für Schütz:innen werden, die es ermöglicht, 
 
 Athletes Hub sieht als Beachhead Market die 260.000 junge Schütz:innen des Deutschen Schützenbundes (unter 26 Jahre). Mit der Annahme einer App, für dessen Funktionen ein monatliches Abonnement von 5 $ ausgegeben wird, wird der TAM auf 1,56 Millionen $ berechnet. 
 
-![](https://drive.google.com/uc?export=view&id=1PjfbSLump0whyai1nRmDI6pVFXGjvx2R) 
+![Abbildung: Market Size](https://drive.google.com/uc?export=view&id=1PjfbSLump0whyai1nRmDI6pVFXGjvx2R) 
 
 
 ### Zielgruppe & Persona
@@ -45,7 +45,7 @@ Die höchste Priorität unserer Zielgruppe ist es, das Training effizienter zu g
         - Athlet:innen können ihre Trainingsdokumentation digitalisieren und somit besser einsehen und analysieren
 
 
-![](https://drive.google.com/uc?export=view&id=1fF8Ro3O3XHVuOQ5Ib1_Y5l20mWhEEHVF)
+![Abbildung: Value Proposition](https://drive.google.com/uc?export=view&id=1fF8Ro3O3XHVuOQ5Ib1_Y5l20mWhEEHVF)
 
 ### Life Cycle Use Case
 
@@ -68,17 +68,17 @@ Um die Markposition von Athletes Hub zu untersuchen, wurde eine Konkurrenzanalys
 
 Zwei Features von Athletes Hub sind die Gamification des Trainings und die Dokumentation der Schießspiele und Ergebnisse. Die genannten Konkurrenzprodukte bieten jeweils nur eines dieser Features. Somit kann Athletes Hub eine einzigartige Position im Markt einnehmen.
 
-![](https://drive.google.com/uc?export=view&id=1l9V6BbHs6KrBkdeBfrnNnH9AVNK76dVm) 
+![Abbildung: Competitive positioning](https://drive.google.com/uc?export=view&id=1l9V6BbHs6KrBkdeBfrnNnH9AVNK76dVm) 
 
 ## Phase 3 - How does your customer acquire your product?
 
 Die Decision-Making-Unit (DMU) für Athletes Hub besteht aus den folgenden Rollen:
 
-![](https://drive.google.com/uc?export=view&id=1qd18oEf8X_Koy2LROEZmkRUhxt1s3ZA4) 
+![Abbildung: Decision Making Unit](https://drive.google.com/uc?export=view&id=1qd18oEf8X_Koy2LROEZmkRUhxt1s3ZA4) 
 
 Eine genauere Beschreibung der Rollen ist in folgender Tabelle zu sehen:
 
-![](https://drive.google.com/uc?export=view&id=14wu8SsTRNv7PQO1zeV5QmsNZzdj-256o)
+![Abbildung: Determine DMU](https://drive.google.com/uc?export=view&id=14wu8SsTRNv7PQO1zeV5QmsNZzdj-256o)
 
 ## Phase 4 - How do you make money off your product?
 
@@ -89,11 +89,11 @@ In der ersten Phase wird Field Sales und Product Led Growth (PLG) verwendet. Ath
 
 Athlet:innen können sich immer kostenlos auf der Plattform registrieren und einzelne Features nutzen, wobei Werbung auf der Web-App angezeigt wird. Für die Nutzung aller Features ohne Werbung wird ein monatliches Abonnement von 5 $ fällig. Eine weitere Einnahmequelle sind die Athletes-Hub-Tournaments, die von Athletes Hub organisiert werden, wobei eine Teilnahmegebühr erhoben wird. Somit sind die Business Models für Athletes Hub folgende:
 
-![](https://drive.google.com/uc?export=view&id=1_ezhjHPq3it46-32TuqtSfkjrzyXfTHj) 
+![Abbildung: Business Model](https://drive.google.com/uc?export=view&id=1_ezhjHPq3it46-32TuqtSfkjrzyXfTHj) 
 
 ### Revenue
 
-![](https://drive.google.com/uc?export=view&id=1TtHddMIy_uWYPKZ24ttRQQFLWLP6k1Iw) 
+![Abbildung: Revenue](https://drive.google.com/uc?export=view&id=1TtHddMIy_uWYPKZ24ttRQQFLWLP6k1Iw) 
 
 In unserer Revenue-Berechnung beziehen wir uns auf die beiden Business-Models Freemium und Advertisments. Demnach sind bis zu 784.723 $ Umsatz möglich. 
 Die Berechnung dazu sieht folgender Maßen aus - es werden je die Useranzahl der beiden Modelle angezeigt. Die User des Freemium-Models zeigt diejenigen an, die für die Premium-Features ein Abonnement von 5 $ pro Monat zahlen. Die Advertisment-Einnahmen werden auf 0.18 $ pro 1000 User berechnet. Unsere Churn-Rate ( = User, die wir pro Quartal verlieren) beträgt 3 %. 
@@ -109,7 +109,7 @@ Weiterhin beträgt das Lifetime Value 425 $ für jeden zahlenden User (gerechnet
 
 Ein erstes Design wurde in Figma erstellt:
 
-![](https://drive.google.com/uc?export=view&id=14RCPvILNN8BhppgX8HXNHF8Kn_ZWBu4R) 
+![Abbildung: Erster Figma Prototyp](https://drive.google.com/uc?export=view&id=14RCPvILNN8BhppgX8HXNHF8Kn_ZWBu4R) 
 
 
 ## Phase 6 - How do you scale your business?

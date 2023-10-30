@@ -1,7 +1,7 @@
 # Personas
 
 ## Cindy Schmidt
-![](https://drive.google.com/uc?export=view&id=1pLeKx3R_7u6RRGkdkMfVLF2qT6HeUWBH)
+![Abbildung: Cindy Schmidt](https://drive.google.com/uc?export=view&id=1pLeKx3R_7u6RRGkdkMfVLF2qT6HeUWBH)
 
 20 Jahre | Studentin (Psychologie) | Luckenpaint, Regensburg
 

@@ -6,9 +6,9 @@ Zur Evaluation der App wurde eine Nutzer-Studie durchgeführt. Deren Ablauf und 
 
 Zunächst wurden Aufgaben generiert, die die typischen Use-Cases der Anwendung wieder spiegeln. Zusätzlich wurde eine Aufgabe zur freien Exploration erstellt, um Eindrücke der Nutzenden auch unabhängig der Tasks zu sammeln. Konkret waren die von uns definierten Aufgaben:
 
-![](https://drive.google.com/uc?export=view&id=1oNuhe-0E8Bguy1XWm7uaebpynZxKY31Z)
-![](https://drive.google.com/uc?export=view&id=1JqB1Ks0N1R8mVRbuIhFGLdqW7kylwbMN)
-![](https://drive.google.com/uc?export=view&id=1WNJEIZGFf_hwJuC1q3PUxV1Wtb_B-iV6)
+![Abbildung: Aufgaben I](https://drive.google.com/uc?export=view&id=1oNuhe-0E8Bguy1XWm7uaebpynZxKY31Z)
+![Abbildung: Aufgaben II](https://drive.google.com/uc?export=view&id=1JqB1Ks0N1R8mVRbuIhFGLdqW7kylwbMN)
+![Abbildung: Aufgaben III](https://drive.google.com/uc?export=view&id=1WNJEIZGFf_hwJuC1q3PUxV1Wtb_B-iV6)
 
 > Information: Bei Aufgabe 1 wurde die mail-Adresse jeweils mit der ID ergänzt, um die Accounts zu unterscheiden. Z.B. bei ID1: test01@hub.de
 
@@ -51,14 +51,14 @@ Folgend werden die erhobenen quantitativen und qualitativen Daten ausgewertet un
 
 ## Task Success Rate
 
-![](https://drive.google.com/uc?export=view&id=1Ny_I404oKZDRkITZ09ta3cKoKAUY0_vp)
+![Abbildung: Task Success Rate I](https://drive.google.com/uc?export=view&id=1Ny_I404oKZDRkITZ09ta3cKoKAUY0_vp)
 
 
 Die erste Abbildung zeigt die Task Success Rate in der Aufteilung der Aufgaben, so wie sie den Test-User:innen vorgelegt wurde. Hierbei ist zu erkennen, dass einige Aufgaben nur zum Teil abgeschlossen werden konnten (v.a. Task 3 - Trainingsdaten + Statistik und Task 5 - Wettbewerb erstellen und teilnehmen). Task 1 (Login + Profil ergänzen) wurde am häufigsten nicht abgeschlossen. 
 
 Für eine genauere Analyse der Task-Success-Rate wurden die Unteraufgaben einzeln betrachtet:
 
-![](https://drive.google.com/uc?export=view&id=1uzN0vYJO5-usdgjFF4OYRljGzOhc-lbs)
+![Abbildung: Task Success Rate II](https://drive.google.com/uc?export=view&id=1uzN0vYJO5-usdgjFF4OYRljGzOhc-lbs)
 
 
 Hierbei ist zu erkennen, dass die Fehler bei Task 1 ausschließlich mit der Unteraufgabe “Profil ergänzen” auftraten. Die Teilnehmenden haben dabei zwar ihr Verein und Disziplin eingetragen, diese aber nicht gespeichert. 
@@ -94,7 +94,7 @@ Sechs Probanden äußerten Wünsche bezüglich zusätzlicher Funktionen bzw. der
 
 Mit Hilfe des UEQ-S wurde die Nutzererfahrung hinsichtlich der hedonischen und pragmatischen Qualität analysiert. Die durchschnittlichen Werte für die hedonische Qualität belaufen sich auf 1.813 (SD = 0.23),  die der pragmatischen Qualität auf 1.750 (SD = 0.26). Der Overall-Score beträgt 1.781 (SD = 0.23). Werte über 0.8 repräsentieren dabei eine positive Evaluation. Das Ergebnis lässt darauf schließen, dass die Usability der Applikation eine sehr gute User Experience hervorgerufen hat. Dies lässt sich auch mittels des UEQ-S Benchmark-Graphen darstellen:
 
-![](https://drive.google.com/uc?export=view&id=1lb1kUVblJAqEY9TijoNJ46fsKg_NEAeX)
+![Abbildung: Auswertung UEQ-S](https://drive.google.com/uc?export=view&id=1lb1kUVblJAqEY9TijoNJ46fsKg_NEAeX)
 
 
 ## Abschlussbefragung

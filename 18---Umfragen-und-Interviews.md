@@ -101,7 +101,7 @@ Fünf Personen gaben an für bis zu drei Dienstleistungen, eine Person für mehr
 
 Es wurden insgesamt vier Personen (3 w / 1 m) befragt. Diese Umfrage ähnelt sich hinsichtlich der Demographie und Psychographie mit der PMR-Fragebogen-Umfrage, jedoch wurde zusätzlich nach Feedback zu unserer Idee (High Level Product Specification, Quantified Value und Full Life Cycle Use Case) gefragt. Die Umfrage wurde über WhatsApp-VoiceCalls und Discord-Voicecalls durchgeführt, wobei Notizen in Form von Customer Forms erstellt wurden. Die Customer Forms können hier als PDF eingesehen werden: [Customer Forms PDF](https://drive.google.com/file/d/1xwiEEkwn_O-ZEHeXgtdumN2Y2rjg2Opa/view?usp=drive_link)
 
-![](https://drive.google.com/uc?export=view&id=1iuDhiWZRxImMVrLHNbbOONgJR09cKlGJ)
+![Abbildung: Umfrage Feedback Zusammenfassung](https://drive.google.com/uc?export=view&id=1iuDhiWZRxImMVrLHNbbOONgJR09cKlGJ)
 
 
 ### Fragen
@@ -188,7 +188,7 @@ Als zusätzliche Erkenntnis zu den bisherigen PMR-Ergebnissen konnten wir die je
 
 Diese Umfrage wurde über Instagram mit dem Umfrage-Sticker durchgeführt. Es nahmen 192 Personen teil.
 
-![](https://drive.google.com/uc?export=view&id=1mnIrdlScjS3-gdXvTZ7mdX9-mM6hDZEH)
+![Abbildung: Umfrage Farbwahl](https://drive.google.com/uc?export=view&id=1mnIrdlScjS3-gdXvTZ7mdX9-mM6hDZEH)
 
 Frage: "Welche der Farben verbindest du mit dem Sportschießen? | Which colour do you associate most with sportshooting?"
 
