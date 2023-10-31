@@ -1,6 +1,9 @@
 # Personas
 
 ## Cindy Schmidt
+
+Die Persona basiert auf dem Ergebnissen von Nutzerbefragungen die für das PMR (primary market research) im Zuge des MIT Global Start-Up Labs durchgeführt wurden.
+
 ![Abbildung: Cindy Schmidt](https://drive.google.com/uc?export=view&id=1pLeKx3R_7u6RRGkdkMfVLF2qT6HeUWBH)
 
 20 Jahre | Studentin (Psychologie) | Luckenpaint, Regensburg
