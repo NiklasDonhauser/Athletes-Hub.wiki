@@ -27,3 +27,5 @@
 [13] Schrepp, M.. User experience questionnaire. User Experience Questionnaire (UEQ). https://www.ueq-online.org/
 
 [14] Philipp Mayring. 2015. Qualitative Content Analysis: Theoretical Background and Procedures. In Approaches to Qualitative Research in Mathematics Education: Examples of Methodology and Methods, Angelika Bikner-Ahsbahs, Christine Knipping, and Norma Presmeg (Eds.). Springer Netherlands, Dordrecht, 365–380. https://doi.org/10.1007/978-94-017-9181-6_1
+
+[15] Bill, A. (2017). Disciplined Entrepreneurship-24 Steps to a Successful Startup.

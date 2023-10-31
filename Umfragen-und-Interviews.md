@@ -223,3 +223,12 @@ Einzelne Schießspiele wurden mit unterschiedlichen Namen genannt (z.B. "Pyramid
 | Dart | 1 |
 | Mario Kart | 1 |
 
+<hr>
+
+### Quellen
+
+**Abbildungen**
+
+Abbildung 37: Feedback Umfrage (eigene Darstellung)
+
+Abbildung 38: Design Umfrage: Farben (eigene Darstellung)

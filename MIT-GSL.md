@@ -1,6 +1,6 @@
 # MIT Global Startup Lab
 
-_Da dieses Projekt im MIT Global Startup Lab entwickelt wurde, möchten wir einen kurzen Überblick über die Fortschritte im Kurs geben. Im GSL wurden die einzelnen Schritte nach Bill Aulet vorgestellt und erarbeitet._
+_Da dieses Projekt im MIT Global Startup Lab entwickelt wurde, möchten wir einen kurzen Überblick über die Fortschritte im Kurs geben. Im GSL wurden die einzelnen Schritte nach Bill Aulet [15] vorgestellt und erarbeitet._
 
 ## Phase 1 - Who is your customer?
 
@@ -115,3 +115,26 @@ Ein erstes Design wurde in Figma erstellt:
 ## Phase 6 - How do you scale your business?
 
 Der direkte Follow-On Market zu unserem Beachhead Market ist zunächst der gesamte Deutsche Schützenbund mit 1,3 Millionen Mitgliedern. Mit der Annahme, dass 10% der Personen die Premiumversion von Athletes Hub nutzen, ergibt sich ein TAM des Follow-On Marktes von 7,8 Millionen $. Weitere Märkte, die in Frage kommen, sind zunächst die Sportschütz:innen der DACH-Region, in Europa und weltweit. Athletes Hub könnte jedoch auch für andere Sportarten angepasst werden, wie zum Beispiel Darts, Leichtathletik, etc.
+
+<hr>
+
+### Quellen
+
+[15] Bill, A. (2017). Disciplined Entrepreneurship-24 Steps to a Successful Startup.
+
+**Abbildungen**
+
+Abbildung 6: GSL: Market Size (in Anlehnung an die Folien aus dem MIT GSL)
+
+Abbildung 7:  GSL: Value Proposition (in Anlehnung an die Folien aus dem MIT GSL)
+
+Abbildung 8:  GSL: Competitive positioning (in Anlehnung an die Folien aus dem MIT GSL)
+
+Abbildung 10:  GSL: Determining the Decision Making Unit (DMU) (in Anlehnung an die Folien aus dem MIT GSL)
+
+Abbildung 11:  GSL: Business Model (in Anlehnung an die Folien aus dem MIT GSL)
+
+Abbildung 12:  GSL: Revenue (in Anlehnung an die Folien aus dem MIT GSL)
+
+Abbildung 13:  GSL: Figma Prototyp (Design) (eigene Darstellung)
+

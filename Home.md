@@ -10,7 +10,7 @@ _Disclaimer:_
 
 * _Eventuell kann es manchmal kurz dauern, bis Bilder im Wiki geladen werden. Es kann auch vorkommen das Bilder nicht geladen werden, in diesem Fall sollte die Seite refreshed werden._
 
-* _Leider kann die Naviagionsleiste auf der rechten Seite nicht komplett angezeigt werden, diese kann durch einen Klick auf "show X more pages" ausgeklappt werden_
+* _Leider kann die Navigationsleiste auf der rechten Seite nicht komplett angezeigt werden, diese kann durch einen Klick auf "show X more pages" ausgeklappt werden_
 
 ## Projektablauf
 ![Projektablauf](https://github.com/ValdrDarmir/Athletes-Hub/assets/54642327/73f0b156-723c-4764-97ce-95397958a47a)
@@ -39,3 +39,15 @@ Für das Projekt wurden den Teammitgliedern verschiedene Aufgabenbereiche zugete
 Zu Beginn wurden Meilensteine definiert, welche lose Aufgaben umfassen, die bis zu bestimmten Zeitpunkten umgesetzt werden sollten. Zusätzlich wurden anfängliche Tickets erstellt und Teammitgliedern zugeordnet. Ihr aktueller Stand wird in einem [Kanban Board](https://github.com/users/ValdrDarmir/projects/8) festgehalten. Weiter wurde mit einem agil angelehntem Ansatz gearbeitet. Dabei wurde in wöchentlichen Team-Meetings der Fortschritt und Probleme zu aktuellen Tickets besprochen und das weitere Vorgehen geplant. Weitere Tickets konnten frei von jedem Teammitglied erstellt werden, diese wurden auch wöchentlich besprochen. Die Ergebnisse der Meetings wurde unter [Meeting Protokolle](https://github.com/ValdrDarmir/Athletes-Hub/wiki/Meeting-Protokolle) festgehalten. 
 
 Zur Analyse möglicher Risiken wurde eine [Probability-Impact-Matrix](https://github.com/ValdrDarmir/Athletes-Hub/wiki/Probability-Impact-Matrix) erstellt.
+
+<hr>
+
+### Quellen
+
+**Abbildungen**
+
+Abbildung 1: Athletes Hub Logo (eigene Darstellung)
+
+Abbildung 2: Projektablauf (eigene Darstellung)
+
+

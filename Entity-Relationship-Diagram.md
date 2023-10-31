@@ -110,6 +110,14 @@ Diese Werte sind in allen Entitäten enthalten.
 
 ![Entity Relationship Diagram made with PlantText](http://www.plantuml.com/plantuml/svg/pLHDJyCm3BttL_WE_Gz30qsJ025jd127RB70KZwgn96OrlvtqjAIDXjIkGnsQPONEyz-Vbbu5ew3LWKQ9Zx0rWaoPDxk3Bi370iO_QuykmW1a9pib-NqsArW1DWxZ5zvm-V0KCaCB8VamQDRoo85aDzJfSYW1v3VVueiOrT8kym1D7AwVUnlgi44fHe0OnbzmatGEtGlhm2H2VL8KnJTjs_JKeLT8lOl-ZJixoErMTtBQtgE2IzOIKeUQLLA71w5nbCGjI1rLWAhAumhikPYhDDu3CEnjC6S0z-jvSXXInhlIHC_a5BaP-YIozpHir7f76e7j1AEAOOAmsjvCiAzALeENzVt8p-o0Zob3EDirp2ueA-poQxR_6YD3MErLAHtaUDAwBynn_okpTTalhfp-z-TRVkria9r3qvS-r_8qmMiZSIF4tqYC9MditTJb-NqZKzONPUXAhEdBGiTcIv3SjcB1HePjFe4)
 
+<hr>
+
+### Quellen
+
+**Abbildungen**
+
+Abbildung 18: Entity Relationship Diagram (eigene Darstellung)
+
 <!---
     Source code für das Diagram:
 

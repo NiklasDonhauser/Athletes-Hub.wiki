@@ -49,3 +49,11 @@ Bei einer Probability-Risk-Matrix handelt es sich um eine Technik um Risiken zu 
 [5|3] **Keine Teilnehenden für die Evaluation:** Da unsere initiale Nutzergruppe sehr wenig Zeit hat könnte es zu Problemen kommen Proband:innen zu finden.
 
 [5|4] **Coding Fehler:** Programmierfehler passieren sehr häufig, daher sollte Code in regelmäßigen Abständen, von anderen Teammitgliedern bewertet/kontrolliert werden (Code Reviews). Dadurch können Fehler schneller beseitigt werden und die Qualität des Codes wird verbessert. 
+
+<hr>
+
+### Quellen
+
+[1] Ahmed, A., Kayis, B., & Amornsawadwatana, S. (2007). A review of techniques for risk management in projects. Benchmarking: An International Journal, 14(1), 22-36.
+
+[2] Royer, P. S. (2000). Risk management: The undiscovered dimension of project management. Project Management Journal, 31(1), 6-13.

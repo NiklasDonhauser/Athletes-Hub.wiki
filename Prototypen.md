@@ -75,3 +75,26 @@ Darstellung User Flow für die Erstellung und Durchführung eines neuen Schießs
 
 Darstellung User Flow vom Home-Screen zum Statisiken-Screen.
 ![Abbildung: User Flow Home -> Statistiken](https://drive.google.com/uc?export=view&id=1W_Frik2Oufx6E-uP0quhY_PyRzeqZbAs)
+
+
+<hr>
+
+### Quellen
+
+**Abbildungen**
+
+Abbildung 19: Prototypen: Farbpalette (eigene Darstellung)
+
+Abbildung 20: User Flow: Home -> Nav Bar (eigene Darstellung)
+
+Abbildung 21: User Flow: Home -> Profil (eigene Darstellung)
+
+Abbildung 22: User Flow: Home -> Trainingsdoku (eigene Darstellung)
+
+Abbildung 23: User Flow: Home -> Übersicht Wettbewerb & Schießspiele (eigene Darstellung)
+
+Abbildung 24: User Flow: Home -> Neuer Wettbewerb (eigene Darstellung)
+
+Abbildung 25: User Flow: Home -> Neues Schießspiel (eigene Darstellung)
+
+Abbildung 26: User Flow: Home -> Statistiken (eigene Darstellung)

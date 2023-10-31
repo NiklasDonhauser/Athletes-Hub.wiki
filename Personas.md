@@ -28,3 +28,11 @@ Nach ihren Kursen an der Universität Regensburg fährt sie nach München (ca. 1
 1. Instagram
 2. Snapchat
 3. Schießstand
+
+<hr>
+
+### Quellen
+
+**Abbildungen**
+
+Abbildung 17: Cindy Schmidt (Persona) (von https://www.pexels.com/de-de/foto/frau-die-mantel-tragt-762020/)

@@ -52,3 +52,17 @@
 | Programmierung | Entwicklung der Anwendung.  | Benedikt Strasser & Christoph Wührl  |                   
 
 **Notiz** Alle Aufgaben wurden als Team bearbeitet und die zuständige Person, stellt hierbei immer die oder den Hauptverantwortliche*n dar.
+
+<hr>
+
+### Quellen
+
+**Abbildungen**
+
+Abbildung 27: Team: Benedikt Strasser (eigene Darstellung)
+
+Abbildung 28: Team: Sabrina Hößl (eigene Darstellung)
+
+Abbildung 29: Team: Niklas Donhauser (eigene Darstellung)
+
+Abbildung 30: Team: Christoph Wührl (eigene Darstellung)

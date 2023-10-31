@@ -136,3 +136,17 @@ Durch den Test konnten auch einige Schwachstellen der Applikation identifiziert 
 \[2] Philipp Mayring. 2015. Qualitative Content Analysis: Theoretical Background and Procedures. In Approaches to Qualitative Research in Mathematics
 Education: Examples of Methodology and Methods, Angelika Bikner-Ahsbahs, Christine Knipping, and Norma Presmeg (Eds.). Springer Netherlands,
 Dordrecht, 365–380. https://doi.org/10.1007/978-94-017-9181-6_1
+
+**Abbildungen**
+
+Abbildung 31: Nutzerstudie: Aufgaben I (eigene Darstellung)
+
+Abbildung 32: Nutzerstudie: Aufgaben II (eigene Darstellung)
+
+Abbildung 33: Nutzerstudie: Aufgaben III (eigene Darstellung)
+
+Abbildung 34: Nutzerstudie: Task Success Rate I (eigene Darstellung)
+
+Abbildung 35: Nutzerstudie: Task Success Rate II (eigene Darstellung)
+
+Abbildung 36: Nutzerstudie: UEQ-S Ergebnisse (in Anlehnung an Schrepp [1])

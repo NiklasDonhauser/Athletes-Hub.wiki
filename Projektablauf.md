@@ -56,6 +56,17 @@ skin rose
 -->
 
 ![Projektablauf II](http://www.plantuml.com/plantuml/svg/LP7VQjH05CRlynJ7krgqseA2i2mLjwi5guMjrp99Jf9XapFBcJCRMX74vn2ywIE8LxtBc_H9F3DD8hq8vFpvFdxdcrClXgNFVVP46kmGzZPdGv9bVci9s7dCieMNwnQN6O0khgofsNJmJKk08yFi-dUEoh41i7Oa6tk3SF8gTRvdyLky64soGtWhJOk27Zw4NEl3ht1_--V-ny_5OdPRBkC0LkXjJVgdek1p4w1KsThMdO5BTkBaUfUcQyCvqZFO50tRIceU_Ww_4GALKykmm71B9J8bwolqOgc6W-FNHySldoQNuLUElEFXha82tOHreArOHwWCewOCN3Ij2HLKmnr3QH4-1Rb1zXAqU62bdV4-gFlUqGGGOQQ3TEkHQgI0vt3oPgQvR0sHcepdLxN9aI1Ai6r7eaqe6WGoHHFpo0sLus0LCPMmuVyElaUMMAPetJPqI6BYVN1mfafTgOCNfKZLvwsu7Fa1vipIv0QRdMFnHMDHCwOqla1CQQP7sJhbcwZZmrY9ielpAtY_-QY3wNX3bUCIe-cSSD6GQrrjvuRfqi-NhcAZQod6SnBalSNUpsxp0vmYbNtk_m40)
+
+<hr>
+
+### Quellen
+
+**Abbildungen**
+
+Abbildung 15: Projektablauf I (eigene Darstellung)
+
+Abbildung 16: Projektablauf II (eigene Darstellung)
+
 <!--
 @startwbs
 !theme vibrant

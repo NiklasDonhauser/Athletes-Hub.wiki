@@ -104,3 +104,4 @@ Abbildung 1a, 1b und 2: ISSF 10 meter air rifle (n.d.) In Wikipedia. Retrieved f
 Abbildung 2b: ISSF 10 meter air pistol (n.d.) In Wikipedia. Retrieved from https://en.wikipedia.org/w/index.php?title=ISSF_10_meter_air_pistol&oldid=1085958421.
 
 Abbildung 3: Diabolo (Projektil) (n.d.). In Wikipedia. Retrieved from https://de.wikipedia.org/w/index.php?title=Diabolo_(Projektil)&oldid=220629048.
+

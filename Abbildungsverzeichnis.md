@@ -1,6 +1,6 @@
 # Abbildungsverzeichnis
 
-- [Abbildung 1: Projektfortschritt](Home#fortschritt)
+- [Abbildung 1: Athletes Hub Logo](Home#welcome-to-the-athletes-hub-wiki)
 - [Abbildung 2: Projektablauf](Home#projektablauf)
 - [Abbildung 3: Zielscheiben: Treffer](Sportschießen#luftgewehr-und-luftpistole)
 - [Abbildung 4: Zielscheiben: Luftgewehr und Luftpistole](Sportschießen#luftgewehr-und-luftpistole)
@@ -39,6 +39,7 @@
 - [Abbildung 36: Nutzerstudie: UEQ-S Ergebnisse](Nutzerstudie#user-experience-questionnaire-ueq-s)
 - [Abbildung 37: Feedback Umfrage](Umfragen-und-Interviews#pmr---feedback-umfrage)
 - [Abbildung 38: Design Umfrage: Farben](Umfragen-und-Interviews#design-umfrage)
+
 
 <hr>
 
