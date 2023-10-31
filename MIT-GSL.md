@@ -24,7 +24,7 @@ Athletes Hub sieht als Beachhead Market die 260.000 junge Schütz:innen des Deut
 
 Um aktuelle und spezifische Einblicke in die Bedürfnisse und Ziele unserer Zielgruppe zu erhalten, wurde Primary Market Research betrieben. Hierbei haben wir Interviews und Online-Fragebögen verwendet, welche Fragen über die Demographie, das Trainingsverhalten, Hilfsmittel/Tools im/für das Sportschießen und das Kaufverhalten beinhalteten. 
 
-Da diese Inhalte mit dem MIT-GSL-Kurs verbunden waren, musste der Fragebogen in wenigen Tagen erstellt, verteilt und ausgewertet werden. In dieser kurzen Zeit konnten wir sieben Personen aus dem Schießsport erreichen und befragen. Nachfolgend haben wir vier Personen detaillierter interviewt und Sie spezifisch zu unserer Idee befragt. Hierfür wurde eine High Level Product Specification erstellt. Die Ergebnisse wurden anschließend in Customer Forms zusammengefasst. Siehe: [Customer Forms und High Level Product Specification](Umfragen-und-Interviews.md#pmr---feedback-umfrage)
+Da diese Inhalte mit dem MIT-GSL-Kurs verbunden waren, musste der Fragebogen in wenigen Tagen erstellt, verteilt und ausgewertet werden. In dieser kurzen Zeit konnten wir sieben Personen aus dem Schießsport erreichen und befragen. Nachfolgend haben wir vier Personen detaillierter interviewt und Sie spezifisch zu unserer Idee befragt. Hierfür wurde eine High Level Product Specification erstellt. Die Ergebnisse wurden anschließend in Customer Forms zusammengefasst. Siehe: [Customer Forms und High Level Product Specification](https://github.com/ValdrDarmir/Athletes-Hub/wiki/Umfragen-und-Interviews#pmr---feedback-umfrage)
 
 Aus diesen Erkenntnissen konnten wir einen typischen User für unsere App erstellen:
 
