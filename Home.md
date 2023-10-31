@@ -2,7 +2,7 @@
 
 <img style="height: 200px" src="https://github.com/ValdrDarmir/Athletes-Hub/blob/main/logo.png"></img>  
 
-[![Athletes Hub Trailer](https://youtu.be/2_yob2c3B1Y/0.jpg)](https://youtu.be/2_yob2c3B1Y "Athletes Hub Trailer")  
+[![Athletes Hub Trailer](img.youtube.com/vi/2_yob2c3B1Y/0.jpg)](https://youtu.be/2_yob2c3B1Y "Athletes Hub Trailer")  
 
 # Athletes Hub Projektdokumentation
 
