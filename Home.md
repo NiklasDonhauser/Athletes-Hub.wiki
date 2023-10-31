@@ -2,7 +2,14 @@
 
 <img style="height: 200px" src="https://github.com/ValdrDarmir/Athletes-Hub/blob/main/logo.png"></img>  
 
-[![Athletes Hub Trailer](img.youtube.com/vi/2_yob2c3B1Y/0.jpg)](https://youtu.be/2_yob2c3B1Y "Athletes Hub Trailer")  
+# Projektvideos
+[Trailer zur Anwendung Athletes-Hub](https://youtu.be/2_yob2c3B1Y "Athletes Hub Trailer")  
+
+[Video zur Veranschaulichung des Features Schießspiel](https://youtu.be/-un5tlW0ppw)
+
+[Video zur Veranschaulichung des Features Wettbewerb](https://youtu.be/F07Hw_p_QM8)
+
+[Video zur Veranschaulichung der Features Trainingseintrag und Statistik](https://youtu.be/DpvjhsVDHtM)
 
 # Athletes Hub Projektdokumentation
 
