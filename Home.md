@@ -14,6 +14,8 @@ _Disclaimer:_
 
 * _Leider kann die Navigationsleiste auf der rechten Seite nicht komplett angezeigt werden, diese kann durch einen Klick auf "show X more pages" ausgeklappt werden_
 
+* _Die Anwendung ist für mobile Endgeräte optimiert, wir empfehlen daher auf dem Computer den Browser auf eine mobile Ansicht umzustellen._
+
 ## Projektablauf
 ![Projektablauf](https://github.com/ValdrDarmir/Athletes-Hub/assets/54642327/73f0b156-723c-4764-97ce-95397958a47a)
 
