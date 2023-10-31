@@ -16,7 +16,20 @@ Die Task-Success-Rate diente dabei als quantitative Metrik, um zu identifizieren
 
 ## Ablauf
 
-Zu Beginn der Studie wurden die Proband:innen darauf hingewiesen das es sich um eine Usability-Evaluation handelt und das Prinzip Think-Aloud erklärt. Nach Unterzeichnung der Einverständniserklärung (u.a. auch durch Erziehungsberechtigte) wurde ein demographischer Fragebogen vorgelegt. Während der Testdurchführung wurden den Teilnehmenden die Aufgabenbeschreibungen zunächst vorgelesen und dann in ausgedruckter Form vorgelegt. Während der Aufgaben eins bis fünf wurde der Bildschirm des Smartphones und der Ton aufgezeichnet und zusätzlich Notizen erstellt. Da Aufgaben 6 und 7 direkt am Schießstand stattfinden mussten hier auf das Aufzeichnen von Bildschirm und Ton verzichtet werden, allerdings wurden hier auch wieder Notizen erstellt. Abschließend füllten die Teilnehmenden den UEQ und die abschließende Befragung aus.
+Zu Beginn der Studie wurden die Proband:innen darauf hingewiesen das es sich um eine Usability-Evaluation handelt und das Prinzip Think-Aloud erklärt. Dafür haben wir folgendes Handout erstellt, den Proband:innen vorgelegt und vorgelesen:
+
+> Im Folgenden werden Sie einen Usability-Test zu unserer App Athletes Hub durchführen. Der Zweck des Tests ist, dass wir Stärken und Schwächen der App erkennen können. Die heutige Sitzung wird ca. 75 Minuten dauern. 
+Das Wichtigste vorab: Wir testen die Anwendung, und nicht Sie. Sie können nichts falsch machen. Während Sie die App benutzen, werden wir Sie bitten Ihre Gedanken laut auszuprechen: Sagen Sie, was Sie gerade sehen, was Sie zu erreichen versuchen und was Sie denken. Damit helfen Sie uns sehr. Machen Sie sich außerdem keine Gedanken unsere Gefühle zu verletzen. Wir wollen die Applikation verbessern und sind daher auf Ihr ehrliches Feedback angewiesen.
+> 
+> Falls Sie irgendwelche Fragen während der Sitzung haben, fragen Sie einfach. Sollten Sie eine Pause benötigen, geben Sie uns jederzeit Bescheid. 
+Mit ihrer Erlaubnis werden wir unser Gespräch und das was auf dem Bildschirm passiert aufnehmen. Diese Aufnahmen werden nur dazu benutzt, um uns zu helfen herauszufinden, wie wir die Applikation verbessern können und um uns. Niemand außer dem Team, welches an diesem Projekt mitarbeitet, wird Ihre Aufnahme sehen. Außerdem hilft uns die Aufnahme, da wir weniger schriftliche Notizen in Echtzeit tätigen müssen.
+>
+> Die Applikation, die wir heute testen, ist dazu gedacht, Sportschütz:innen beim Training zu unterstützen und Wettbewerbe & Schießspiele remote und digital durchzuführen. 
+> 
+> Zu Beginn der Studie möchten wir Sie bitten einen demographischen Fragebogen auszufüllen. Anschließend werden wir Ihnen kleine Aufgaben stellen, mit denen Sie die Applikation erkunden und testen können. Wenn Sie denken, dass sie die Aufgabe erfüllt haben, geben Sie uns bescheid. Nochmals zur Erinnerung: Wir testen dabei nicht Sie, sondern die Applikation.
+
+
+Nach Unterzeichnung der Einverständniserklärung (u.a. auch durch Erziehungsberechtigte) wurde ein demographischer Fragebogen vorgelegt. Während der Testdurchführung wurden den Teilnehmenden die Aufgabenbeschreibungen zunächst vorgelesen und dann in ausgedruckter Form vorgelegt. Während der Aufgaben eins bis fünf wurde der Bildschirm des Smartphones und der Ton aufgezeichnet und zusätzlich Notizen erstellt. Da Aufgaben 6 und 7 direkt am Schießstand stattfinden mussten hier auf das Aufzeichnen von Bildschirm und Ton verzichtet werden, allerdings wurden hier auch wieder Notizen erstellt. Abschließend füllten die Teilnehmenden den UEQ und die abschließende Befragung aus.
 
 ## Fragebögen
 
