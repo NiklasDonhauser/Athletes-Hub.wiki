@@ -99,6 +99,7 @@ ISSF (2022). 10m AIR RIFLE an 10m AIR PISTOL. Individual events. Retrieved from 
 Statista (2023).
 
 **Abbildungen**
+
 Abbildung 1a, 1b und 2: ISSF 10 meter air rifle (n.d.) In Wikipedia. Retrieved from https://en.wikipedia.org/w/index.php?title=ISSF_10_meter_air_rifle&oldid=1150799968.
 
 Abbildung 2b: ISSF 10 meter air pistol (n.d.) In Wikipedia. Retrieved from https://en.wikipedia.org/w/index.php?title=ISSF_10_meter_air_pistol&oldid=1085958421.
